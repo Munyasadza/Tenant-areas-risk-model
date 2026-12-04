@@ -1,0 +1,1201 @@
+lease_id,province,age,employment_status,monthly_income_zar,monthly_rent_zar,income_to_rent_ratio,lease_type,lease_tenure_months,deposit_months,bedrooms,property_age_years,area_vacancy_rate,first_payment_late,late_payments_12m,partial_payments_12m,current_arrears_zar,has_debit_order,has_guarantor,default_next_12m
+HLG-PROP-00000,KwaZulu-Natal,52,Employed,10500.0,3100.0,3.39,Residential,39,0.0,2,6,0.049,0,0,0,0.0,1,0,0
+HLG-PROP-00001,Western Cape,34,Unemployed,11200.0,2300.0,4.87,Residential,19,1.0,2,14,0.123,0,4,0,6500.0,1,0,0
+HLG-PROP-00002,Eastern Cape,49,Employed,69500.0,16500.0,4.21,Residential,7,1.5,2,14,0.056,1,3,1,26900.0,1,0,1
+HLG-PROP-00003,KwaZulu-Natal,40,Unemployed,48500.0,14900.0,3.26,Residential,80,1.0,2,0,0.028,0,0,0,0.0,0,0,0
+HLG-PROP-00004,Gauteng,41,Unemployed,14400.0,2800.0,5.14,Commercial,17,1.5,2,5,0.088,0,1,3,0.0,1,0,0
+HLG-PROP-00005,Mpumalanga,23,Employed,14700.0,5900.0,2.49,Residential,71,1.5,1,3,0.116,0,4,1,14300.0,0,0,0
+HLG-PROP-00006,KwaZulu-Natal,45,Employed,9600.0,2000.0,4.8,Residential,12,2.0,2,1,0.084,1,2,2,2500.0,1,1,0
+HLG-PROP-00007,Eastern Cape,33,Pensioner,6300.0,1500.0,4.2,Residential,3,0.0,1,11,0.048,1,0,0,600.0,0,0,0
+HLG-PROP-00008,Gauteng,45,Employed,16900.0,6100.0,2.77,Residential,6,1.5,1,3,0.119,0,0,2,0.0,0,0,0
+HLG-PROP-00009,Western Cape,28,Self-employed,10400.0,2100.0,4.95,Residential,30,1.5,3,11,0.027,0,1,1,0.0,1,0,0
+HLG-PROP-00010,Gauteng,38,Employed,17200.0,6800.0,2.53,Commercial,15,1.0,4,9,0.092,0,1,0,0.0,1,0,0
+HLG-PROP-00011,Limpopo,40,Employed,7500.0,2700.0,2.78,Commercial,3,2.0,3,5,0.074,0,0,0,0.0,1,0,0
+HLG-PROP-00012,KwaZulu-Natal,34,Employed,11800.0,2300.0,5.13,Residential,39,1.0,4,4,0.037,0,1,0,0.0,1,1,0
+HLG-PROP-00013,Eastern Cape,40,Student,19500.0,6700.0,2.91,Residential,5,2.0,2,1,0.036,0,4,0,10600.0,1,0,0
+HLG-PROP-00014,Western Cape,33,Employed,22000.0,7300.0,3.01,Residential,34,1.0,2,1,0.016,0,4,0,5000.0,1,0,0
+HLG-PROP-00015,Gauteng,30,Unemployed,22600.0,8200.0,2.76,Residential,1,1.0,3,6,0.028,0,1,1,0.0,1,0,0
+HLG-PROP-00016,Western Cape,52,Self-employed,8700.0,3300.0,2.64,Residential,24,1.0,1,5,0.028,0,3,2,7200.0,1,1,0
+HLG-PROP-00017,Gauteng,46,Employed,28800.0,10100.0,2.85,Commercial,1,2.0,1,6,0.016,0,1,1,0.0,1,1,0
+HLG-PROP-00018,Eastern Cape,28,Employed,11600.0,3700.0,3.14,Residential,18,1.0,4,9,0.058,0,3,1,2700.0,0,0,0
+HLG-PROP-00019,KwaZulu-Natal,42,Employed,25500.0,6600.0,3.86,Residential,8,0.0,3,9,0.041,0,1,0,0.0,1,0,0
+HLG-PROP-00020,KwaZulu-Natal,29,Employed,17900.0,6200.0,2.89,Residential,44,0.0,4,21,0.115,0,2,0,0.0,1,0,1
+HLG-PROP-00021,Gauteng,24,Self-employed,8400.0,3400.0,2.47,Residential,10,1.5,1,23,0.069,0,0,1,0.0,1,0,0
+HLG-PROP-00022,Mpumalanga,46,Employed,15100.0,4800.0,3.15,Commercial,43,1.0,3,13,0.072,1,4,2,7000.0,1,0,0
+HLG-PROP-00023,Limpopo,19,Employed,22000.0,7500.0,2.93,Residential,13,1.0,2,2,0.07,0,4,1,9600.0,1,0,1
+HLG-PROP-00024,KwaZulu-Natal,45,Self-employed,25200.0,7200.0,3.5,Residential,1,1.5,2,7,0.103,0,5,0,12700.0,1,0,0
+HLG-PROP-00025,Gauteng,33,Self-employed,16700.0,6000.0,2.78,Residential,5,1.0,3,4,0.073,0,2,0,0.0,1,0,0
+HLG-PROP-00026,Western Cape,34,Employed,41800.0,17500.0,2.39,Commercial,11,1.0,2,3,0.036,0,5,0,25800.0,1,0,0
+HLG-PROP-00027,Gauteng,40,Self-employed,31300.0,6800.0,4.6,Residential,51,1.0,3,24,0.076,1,3,2,12600.0,0,0,0
+HLG-PROP-00028,Gauteng,42,Employed,15600.0,3600.0,4.33,Residential,5,2.0,3,4,0.041,1,1,2,10000.0,1,0,0
+HLG-PROP-00029,KwaZulu-Natal,28,Self-employed,27200.0,8400.0,3.24,Residential,36,2.0,3,1,0.01,0,3,4,13500.0,1,1,0
+HLG-PROP-00030,KwaZulu-Natal,43,Employed,52100.0,15400.0,3.38,Residential,20,1.0,1,1,0.023,1,6,0,37100.0,0,0,1
+HLG-PROP-00031,Mpumalanga,37,Employed,52900.0,16800.0,3.15,Commercial,31,1.0,1,8,0.058,0,3,1,29900.0,0,0,0
+HLG-PROP-00032,Gauteng,23,Employed,9200.0,1800.0,5.11,Residential,13,1.0,4,55,0.112,1,2,0,3600.0,1,1,0
+HLG-PROP-00033,Gauteng,34,Self-employed,10800.0,3000.0,3.6,Residential,5,2.0,2,1,0.055,1,2,1,8500.0,1,0,1
+HLG-PROP-00034,Western Cape,50,Self-employed,40700.0,13000.0,3.13,Residential,6,1.0,2,20,0.104,0,2,3,0.0,1,0,0
+HLG-PROP-00035,Gauteng,53,Employed,10100.0,3200.0,3.16,Residential,14,1.0,1,19,0.059,0,1,0,0.0,0,0,0
+HLG-PROP-00036,Gauteng,43,Student,8700.0,2900.0,3.0,Residential,29,2.0,1,4,0.065,0,0,0,0.0,0,0,0
+HLG-PROP-00037,Western Cape,24,Unemployed,13800.0,4900.0,2.82,Commercial,17,1.0,4,4,0.045,0,1,1,0.0,1,1,0
+HLG-PROP-00038,Gauteng,41,Employed,22700.0,7600.0,2.99,Residential,44,1.0,2,26,0.075,1,2,2,11500.0,0,1,0
+HLG-PROP-00039,KwaZulu-Natal,45,Self-employed,17000.0,6300.0,2.7,Residential,1,1.0,3,11,0.062,0,2,1,0.0,1,0,0
+HLG-PROP-00040,Western Cape,43,Employed,12600.0,4200.0,3.0,Residential,2,1.0,2,60,0.023,0,2,1,0.0,1,0,0
+HLG-PROP-00041,Eastern Cape,44,Pensioner,12400.0,3800.0,3.26,Commercial,12,1.0,2,18,0.172,1,3,3,10800.0,0,1,1
+HLG-PROP-00042,KwaZulu-Natal,40,Employed,12200.0,4000.0,3.05,Residential,5,2.0,2,37,0.079,0,2,0,0.0,1,0,0
+HLG-PROP-00043,Gauteng,35,Employed,11100.0,2300.0,4.83,Residential,24,1.0,3,13,0.085,0,4,4,6100.0,0,0,1
+HLG-PROP-00044,Eastern Cape,30,Employed,63100.0,15500.0,4.07,Residential,10,1.0,2,11,0.093,0,3,0,16800.0,1,1,0
+HLG-PROP-00045,Eastern Cape,18,Employed,21200.0,6500.0,3.26,Residential,33,1.5,2,16,0.038,1,3,2,6800.0,1,0,1
+HLG-PROP-00046,Western Cape,39,Self-employed,29300.0,11400.0,2.57,Mixed-use,25,1.5,2,7,0.066,0,4,1,13800.0,1,0,0
+HLG-PROP-00047,Gauteng,38,Employed,13800.0,4700.0,2.94,Residential,46,1.5,1,14,0.016,0,3,0,4300.0,1,0,0
+HLG-PROP-00048,KwaZulu-Natal,42,Employed,16300.0,3300.0,4.94,Residential,2,1.5,2,2,0.055,0,0,0,0.0,0,0,0
+HLG-PROP-00049,Gauteng,23,Employed,12200.0,3900.0,3.13,Residential,9,1.0,2,16,0.09,1,5,4,11000.0,1,0,1
+HLG-PROP-00050,Gauteng,42,Student,4200.0,1500.0,2.8,Residential,3,1.0,1,6,0.029,0,0,1,0.0,0,0,0
+HLG-PROP-00051,Gauteng,57,Unemployed,8400.0,3000.0,2.8,Residential,22,0.0,3,4,0.07,0,1,0,0.0,1,0,1
+HLG-PROP-00052,Eastern Cape,37,Employed,6600.0,2500.0,2.64,Residential,4,1.0,1,3,0.007,1,4,2,3100.0,0,0,1
+HLG-PROP-00053,KwaZulu-Natal,35,Employed,5200.0,1700.0,3.06,Residential,13,2.0,3,10,0.052,0,2,1,0.0,1,0,0
+HLG-PROP-00054,KwaZulu-Natal,39,Employed,9300.0,3000.0,3.1,Commercial,23,1.5,3,37,0.07,0,3,0,5900.0,0,0,0
+HLG-PROP-00055,Eastern Cape,56,Student,37300.0,9700.0,3.85,Commercial,14,1.0,3,4,0.072,0,3,1,20800.0,1,0,0
+HLG-PROP-00056,Western Cape,26,Self-employed,17600.0,5100.0,3.45,Residential,19,1.0,3,8,0.059,0,1,0,0.0,0,0,0
+HLG-PROP-00057,Western Cape,38,Self-employed,36600.0,14200.0,2.58,Mixed-use,1,2.0,2,14,0.054,0,3,0,5300.0,0,0,1
+HLG-PROP-00058,Gauteng,28,Student,22600.0,8000.0,2.82,Mixed-use,12,1.0,2,5,0.149,0,1,0,0.0,0,0,0
+HLG-PROP-00059,Gauteng,31,Employed,27700.0,8400.0,3.3,Residential,7,1.0,2,0,0.104,0,0,1,0.0,0,0,0
+HLG-PROP-00060,KwaZulu-Natal,36,Self-employed,11000.0,3000.0,3.67,Residential,7,1.0,1,4,0.079,0,2,1,0.0,1,0,0
+HLG-PROP-00061,Western Cape,49,Employed,24000.0,4600.0,5.22,Residential,17,0.0,3,9,0.116,0,1,1,0.0,1,0,0
+HLG-PROP-00062,Western Cape,54,Employed,26900.0,5800.0,4.64,Residential,24,1.0,1,6,0.041,0,0,2,0.0,0,1,0
+HLG-PROP-00063,KwaZulu-Natal,40,Employed,13100.0,3000.0,4.37,Residential,6,2.0,2,1,0.056,0,1,1,0.0,1,1,0
+HLG-PROP-00064,KwaZulu-Natal,32,Employed,24500.0,6600.0,3.71,Residential,23,1.0,2,10,0.038,1,2,2,7700.0,1,0,1
+HLG-PROP-00065,Western Cape,61,Pensioner,24600.0,10000.0,2.46,Mixed-use,25,1.0,3,29,0.047,1,2,0,27500.0,0,0,1
+HLG-PROP-00066,Western Cape,32,Employed,13300.0,4000.0,3.32,Residential,2,1.5,2,19,0.075,0,0,0,0.0,1,0,0
+HLG-PROP-00067,Gauteng,30,Unemployed,9700.0,2300.0,4.22,Commercial,56,1.0,2,2,0.048,1,3,0,5000.0,1,0,0
+HLG-PROP-00068,Gauteng,18,Unemployed,9400.0,1900.0,4.95,Residential,29,1.5,2,1,0.064,1,3,0,1500.0,1,1,1
+HLG-PROP-00069,Western Cape,50,Self-employed,18900.0,4900.0,3.86,Residential,44,1.5,4,1,0.073,0,1,1,0.0,1,0,0
+HLG-PROP-00070,Gauteng,46,Student,21500.0,8100.0,2.65,Commercial,11,1.0,3,37,0.109,1,2,2,5800.0,1,0,0
+HLG-PROP-00071,Western Cape,60,Employed,11600.0,3200.0,3.62,Residential,5,1.0,2,0,0.048,1,4,0,5500.0,1,0,1
+HLG-PROP-00072,Eastern Cape,22,Employed,18300.0,6700.0,2.73,Residential,1,1.5,3,1,0.037,0,0,0,0.0,1,0,0
+HLG-PROP-00073,Gauteng,51,Employed,24600.0,9200.0,2.67,Residential,31,1.5,1,6,0.03,0,1,1,0.0,1,0,0
+HLG-PROP-00074,Gauteng,37,Employed,25300.0,5200.0,4.87,Residential,65,1.5,2,4,0.123,0,3,0,10300.0,1,0,0
+HLG-PROP-00075,Gauteng,44,Student,42300.0,13800.0,3.07,Residential,16,1.0,1,1,0.056,0,1,2,0.0,1,1,0
+HLG-PROP-00076,Gauteng,20,Employed,36300.0,14900.0,2.44,Residential,11,1.5,2,16,0.048,0,4,2,36100.0,1,0,1
+HLG-PROP-00077,KwaZulu-Natal,51,Employed,10400.0,2900.0,3.59,Residential,19,1.5,3,12,0.083,0,1,0,0.0,1,1,0
+HLG-PROP-00078,Western Cape,44,Employed,45400.0,8700.0,5.22,Residential,2,1.0,2,11,0.029,0,2,1,0.0,0,0,1
+HLG-PROP-00079,Eastern Cape,36,Employed,13400.0,5400.0,2.48,Residential,4,2.0,3,2,0.118,0,1,1,0.0,0,0,0
+HLG-PROP-00080,KwaZulu-Natal,42,Self-employed,32000.0,12500.0,2.56,Residential,14,1.0,2,3,0.049,1,3,4,21600.0,0,1,0
+HLG-PROP-00081,Western Cape,28,Employed,18700.0,5700.0,3.28,Residential,12,1.0,2,3,0.092,0,2,0,0.0,0,0,0
+HLG-PROP-00082,Eastern Cape,30,Unemployed,14300.0,4500.0,3.18,Residential,49,2.0,2,1,0.045,0,3,0,3800.0,1,0,0
+HLG-PROP-00083,Gauteng,31,Self-employed,6700.0,1500.0,4.47,Residential,13,1.0,3,6,0.074,0,2,1,0.0,1,1,0
+HLG-PROP-00084,Gauteng,18,Unemployed,16400.0,6200.0,2.65,Commercial,7,1.0,2,6,0.063,0,1,0,0.0,0,0,1
+HLG-PROP-00085,Gauteng,45,Employed,7600.0,2300.0,3.3,Residential,8,1.0,2,0,0.06,0,1,1,0.0,1,1,0
+HLG-PROP-00086,KwaZulu-Natal,48,Self-employed,30600.0,5800.0,5.28,Residential,17,2.0,2,25,0.078,0,2,0,0.0,0,0,1
+HLG-PROP-00087,Western Cape,29,Employed,41500.0,14300.0,2.9,Residential,2,1.0,2,30,0.038,0,0,2,0.0,1,0,0
+HLG-PROP-00088,Gauteng,39,Employed,11600.0,4700.0,2.47,Mixed-use,7,1.5,2,1,0.062,0,1,0,0.0,1,0,0
+HLG-PROP-00089,Western Cape,33,Self-employed,21300.0,8100.0,2.63,Residential,6,1.5,3,37,0.078,0,3,2,9500.0,0,0,0
+HLG-PROP-00090,Gauteng,39,Self-employed,12100.0,3000.0,4.03,Residential,46,1.0,2,60,0.041,0,0,2,0.0,1,0,1
+HLG-PROP-00091,KwaZulu-Natal,30,Employed,12700.0,2400.0,5.29,Residential,7,2.0,1,16,0.094,0,2,0,0.0,1,1,0
+HLG-PROP-00092,Western Cape,27,Student,27600.0,11200.0,2.46,Residential,5,1.5,3,2,0.059,0,0,1,0.0,1,0,0
+HLG-PROP-00093,Western Cape,47,Employed,17600.0,7100.0,2.48,Residential,3,1.0,3,30,0.033,0,0,0,0.0,1,0,0
+HLG-PROP-00094,Gauteng,35,Self-employed,46900.0,14400.0,3.26,Residential,10,2.0,3,0,0.061,0,1,0,0.0,1,1,0
+HLG-PROP-00095,KwaZulu-Natal,56,Pensioner,13800.0,4600.0,3.0,Residential,1,1.0,2,10,0.029,0,1,1,0.0,0,0,0
+HLG-PROP-00096,Gauteng,36,Employed,31200.0,9100.0,3.43,Residential,17,0.0,4,27,0.058,0,6,2,25400.0,1,0,1
+HLG-PROP-00097,Gauteng,27,Unemployed,19000.0,5300.0,3.58,Residential,19,1.0,2,16,0.062,0,1,2,0.0,0,0,1
+HLG-PROP-00098,Gauteng,48,Self-employed,27900.0,5800.0,4.81,Commercial,2,1.0,2,1,0.008,0,1,3,0.0,1,0,0
+HLG-PROP-00099,Mpumalanga,42,Unemployed,14100.0,2900.0,4.86,Residential,1,1.0,2,37,0.066,1,2,2,8400.0,1,0,1
+HLG-PROP-00100,Limpopo,43,Self-employed,17500.0,4100.0,4.27,Commercial,7,1.0,2,22,0.041,0,1,0,0.0,0,0,1
+HLG-PROP-00101,KwaZulu-Natal,48,Self-employed,16900.0,6400.0,2.64,Commercial,59,1.0,2,5,0.037,0,0,1,0.0,1,0,0
+HLG-PROP-00102,Gauteng,29,Employed,11400.0,2500.0,4.56,Commercial,35,1.0,4,5,0.065,0,0,0,0.0,1,0,0
+HLG-PROP-00103,Mpumalanga,35,Unemployed,25900.0,6100.0,4.25,Commercial,24,0.0,2,3,0.023,0,1,0,0.0,1,1,0
+HLG-PROP-00104,KwaZulu-Natal,34,Employed,25700.0,8000.0,3.21,Residential,30,1.5,1,14,0.035,0,0,2,0.0,1,0,1
+HLG-PROP-00105,KwaZulu-Natal,23,Pensioner,24900.0,5800.0,4.29,Residential,36,1.0,2,7,0.116,0,0,0,0.0,1,0,1
+HLG-PROP-00106,Western Cape,33,Employed,41900.0,9200.0,4.55,Residential,7,1.0,2,4,0.02,0,1,0,0.0,0,0,0
+HLG-PROP-00107,Gauteng,49,Employed,39900.0,12600.0,3.17,Residential,11,1.0,3,10,0.05,0,0,0,0.0,1,1,0
+HLG-PROP-00108,Gauteng,38,Student,14600.0,3900.0,3.74,Residential,22,1.0,4,3,0.036,0,2,1,0.0,1,1,0
+HLG-PROP-00109,Limpopo,23,Employed,22100.0,7300.0,3.03,Residential,5,1.0,3,9,0.063,1,2,1,14900.0,0,1,1
+HLG-PROP-00110,Western Cape,20,Employed,12800.0,5100.0,2.51,Residential,43,1.0,4,5,0.034,0,1,0,0.0,1,0,0
+HLG-PROP-00111,Gauteng,53,Self-employed,18200.0,3900.0,4.67,Mixed-use,17,0.0,2,1,0.044,0,3,1,4300.0,1,0,0
+HLG-PROP-00112,Gauteng,35,Employed,12900.0,5100.0,2.53,Residential,15,2.0,2,2,0.036,0,3,0,9700.0,1,0,0
+HLG-PROP-00113,Western Cape,30,Employed,43900.0,17400.0,2.52,Residential,8,1.0,2,0,0.102,0,4,0,40400.0,0,0,0
+HLG-PROP-00114,Gauteng,33,Employed,22000.0,8300.0,2.65,Residential,2,0.0,3,1,0.067,0,3,1,14000.0,1,0,1
+HLG-PROP-00115,Eastern Cape,21,Employed,16000.0,5300.0,3.02,Residential,20,1.5,1,2,0.024,0,0,3,0.0,1,0,0
+HLG-PROP-00116,KwaZulu-Natal,50,Employed,34700.0,11400.0,3.04,Commercial,22,1.5,1,23,0.017,0,0,2,0.0,0,0,0
+HLG-PROP-00117,KwaZulu-Natal,32,Employed,5500.0,1800.0,3.06,Residential,40,1.0,2,0,0.026,0,2,2,0.0,0,0,1
+HLG-PROP-00118,Western Cape,50,Employed,5900.0,2000.0,2.95,Residential,15,1.0,2,3,0.107,0,2,1,0.0,1,1,0
+HLG-PROP-00119,KwaZulu-Natal,37,Employed,27900.0,5100.0,5.47,Residential,19,1.0,3,14,0.025,0,0,1,0.0,1,0,0
+HLG-PROP-00120,Western Cape,50,Employed,18600.0,7600.0,2.45,Residential,22,1.0,3,14,0.052,0,1,0,0.0,1,0,0
+HLG-PROP-00121,KwaZulu-Natal,39,Self-employed,20700.0,6600.0,3.14,Residential,16,0.0,1,22,0.058,0,0,0,0.0,1,0,1
+HLG-PROP-00122,Gauteng,45,Self-employed,8700.0,3200.0,2.72,Mixed-use,8,1.0,2,15,0.062,0,3,0,9100.0,0,0,0
+HLG-PROP-00123,Western Cape,43,Employed,17800.0,4800.0,3.71,Residential,14,2.0,1,7,0.009,0,0,0,0.0,1,0,0
+HLG-PROP-00124,Gauteng,42,Employed,54200.0,9900.0,5.47,Residential,4,1.5,2,0,0.014,0,0,0,0.0,1,0,0
+HLG-PROP-00125,Western Cape,39,Student,28300.0,8600.0,3.29,Residential,3,1.0,2,0,0.058,1,0,2,22600.0,0,0,1
+HLG-PROP-00126,Gauteng,34,Self-employed,19800.0,6000.0,3.3,Residential,51,1.0,2,1,0.047,0,0,2,0.0,1,0,0
+HLG-PROP-00127,Gauteng,55,Employed,14100.0,4000.0,3.52,Mixed-use,4,1.5,2,43,0.044,0,1,0,0.0,1,1,0
+HLG-PROP-00128,Gauteng,27,Employed,14500.0,3800.0,3.82,Residential,11,1.0,3,6,0.024,0,1,0,0.0,0,1,0
+HLG-PROP-00129,Western Cape,36,Employed,5600.0,1500.0,3.73,Residential,11,1.0,3,30,0.09,0,0,0,0.0,1,0,0
+HLG-PROP-00130,Gauteng,36,Unemployed,20700.0,6300.0,3.29,Residential,14,1.0,1,19,0.014,0,0,1,0.0,1,0,0
+HLG-PROP-00131,Limpopo,40,Student,28700.0,7800.0,3.68,Residential,65,1.5,3,29,0.004,0,3,1,16500.0,1,0,0
+HLG-PROP-00132,Western Cape,32,Student,7600.0,3100.0,2.45,Residential,5,1.0,3,7,0.054,0,2,1,0.0,0,0,0
+HLG-PROP-00133,Gauteng,39,Employed,12500.0,2800.0,4.46,Residential,1,0.0,1,10,0.05,0,0,2,0.0,0,0,0
+HLG-PROP-00134,Western Cape,34,Employed,9500.0,2400.0,3.96,Commercial,8,1.0,2,7,0.098,1,0,3,4300.0,1,0,1
+HLG-PROP-00135,Gauteng,20,Employed,10600.0,2700.0,3.93,Residential,8,1.0,1,1,0.047,0,0,0,0.0,1,0,0
+HLG-PROP-00136,Mpumalanga,36,Employed,18500.0,5700.0,3.25,Residential,3,1.0,1,6,0.074,0,2,1,0.0,0,0,1
+HLG-PROP-00137,Western Cape,25,Employed,5700.0,1700.0,3.35,Commercial,1,1.5,2,24,0.047,0,2,0,0.0,1,0,0
+HLG-PROP-00138,Eastern Cape,19,Self-employed,25200.0,8400.0,3.0,Residential,6,1.0,2,39,0.093,0,0,1,0.0,0,0,1
+HLG-PROP-00139,Gauteng,37,Employed,27200.0,11100.0,2.45,Residential,16,1.5,4,10,0.023,1,1,1,6800.0,1,0,0
+HLG-PROP-00140,Western Cape,41,Student,15700.0,3900.0,4.03,Residential,1,2.0,3,13,0.092,1,2,2,11100.0,1,0,1
+HLG-PROP-00141,Western Cape,41,Employed,4600.0,1600.0,2.88,Residential,9,1.0,2,14,0.032,1,4,1,3300.0,0,0,1
+HLG-PROP-00142,Limpopo,42,Employed,10400.0,1900.0,5.47,Commercial,10,1.0,3,4,0.012,0,1,0,0.0,1,0,0
+HLG-PROP-00143,Western Cape,18,Student,35500.0,8600.0,4.13,Residential,38,1.5,4,11,0.054,0,3,2,12400.0,1,0,1
+HLG-PROP-00144,Western Cape,22,Self-employed,3900.0,1500.0,2.6,Residential,41,1.0,2,1,0.074,0,2,3,0.0,1,0,0
+HLG-PROP-00145,Gauteng,56,Employed,14900.0,2800.0,5.32,Residential,26,0.0,2,1,0.022,0,1,0,0.0,1,0,0
+HLG-PROP-00146,Gauteng,26,Self-employed,9400.0,3100.0,3.03,Residential,8,1.0,3,37,0.051,1,5,2,7400.0,0,0,1
+HLG-PROP-00147,Western Cape,42,Employed,28000.0,9600.0,2.92,Residential,5,2.0,4,21,0.012,0,0,0,0.0,0,1,0
+HLG-PROP-00148,Western Cape,29,Employed,12400.0,4500.0,2.76,Commercial,7,1.0,3,4,0.054,0,1,1,0.0,1,1,0
+HLG-PROP-00149,Gauteng,37,Employed,22500.0,6800.0,3.31,Residential,10,2.0,1,1,0.012,0,1,0,0.0,1,0,0
+HLG-PROP-00150,Eastern Cape,30,Employed,24600.0,8000.0,3.08,Residential,22,1.0,3,2,0.005,1,4,2,23800.0,0,0,1
+HLG-PROP-00151,Limpopo,42,Self-employed,49400.0,13600.0,3.63,Mixed-use,16,1.0,2,12,0.015,0,0,1,0.0,1,0,0
+HLG-PROP-00152,Gauteng,37,Employed,16100.0,3100.0,5.19,Residential,1,0.0,2,10,0.011,0,1,2,0.0,0,1,0
+HLG-PROP-00153,Western Cape,32,Self-employed,22100.0,4500.0,4.91,Residential,14,1.0,2,29,0.075,0,0,1,0.0,0,0,0
+HLG-PROP-00154,Gauteng,25,Unemployed,8000.0,2700.0,2.96,Residential,29,1.0,3,1,0.063,1,1,1,2400.0,1,0,1
+HLG-PROP-00155,KwaZulu-Natal,39,Employed,34600.0,14500.0,2.39,Residential,44,1.0,1,2,0.011,0,1,2,0.0,1,0,0
+HLG-PROP-00156,Gauteng,24,Employed,11800.0,2200.0,5.36,Residential,1,1.0,2,25,0.096,0,2,1,0.0,1,0,0
+HLG-PROP-00157,KwaZulu-Natal,40,Employed,13200.0,4100.0,3.22,Residential,96,1.0,3,10,0.029,0,0,0,0.0,0,0,0
+HLG-PROP-00158,KwaZulu-Natal,62,Unemployed,17800.0,6400.0,2.78,Residential,14,1.0,1,0,0.015,1,1,0,9100.0,1,0,1
+HLG-PROP-00159,KwaZulu-Natal,50,Self-employed,7600.0,2900.0,2.62,Residential,1,0.0,3,3,0.136,1,3,5,3800.0,0,0,1
+HLG-PROP-00160,Gauteng,43,Self-employed,20400.0,6300.0,3.24,Residential,23,1.0,2,7,0.016,0,0,0,0.0,1,0,0
+HLG-PROP-00161,Limpopo,35,Employed,30600.0,10100.0,3.03,Commercial,36,2.0,2,1,0.043,0,1,0,0.0,1,0,1
+HLG-PROP-00162,Gauteng,18,Employed,21100.0,7300.0,2.89,Residential,6,0.0,1,3,0.042,0,1,1,0.0,1,1,0
+HLG-PROP-00163,Gauteng,23,Employed,7500.0,2900.0,2.59,Commercial,5,1.0,4,32,0.072,0,0,0,0.0,1,0,0
+HLG-PROP-00164,Western Cape,49,Employed,16800.0,3500.0,4.8,Residential,8,1.0,4,6,0.045,0,1,0,0.0,1,0,0
+HLG-PROP-00165,Gauteng,28,Self-employed,27100.0,10900.0,2.49,Residential,17,1.0,1,12,0.035,0,0,1,0.0,0,0,0
+HLG-PROP-00166,Eastern Cape,29,Employed,6400.0,1500.0,4.27,Residential,6,1.5,3,12,0.148,1,1,3,1500.0,0,0,0
+HLG-PROP-00167,Eastern Cape,34,Employed,10000.0,3800.0,2.63,Residential,2,1.0,3,4,0.019,0,0,1,0.0,1,0,0
+HLG-PROP-00168,Gauteng,25,Employed,29200.0,5800.0,5.03,Residential,9,1.0,1,16,0.05,0,2,1,0.0,0,0,0
+HLG-PROP-00169,Mpumalanga,24,Employed,20900.0,4700.0,4.45,Residential,6,1.0,2,16,0.094,0,1,0,0.0,0,0,1
+HLG-PROP-00170,Gauteng,35,Self-employed,22600.0,4100.0,5.51,Residential,14,1.0,3,7,0.078,0,3,1,9800.0,0,0,1
+HLG-PROP-00171,Western Cape,27,Employed,50100.0,14400.0,3.48,Residential,30,2.0,2,18,0.016,0,2,1,0.0,1,0,0
+HLG-PROP-00172,Gauteng,29,Student,23300.0,6100.0,3.82,Residential,9,2.0,4,1,0.071,0,2,0,0.0,1,0,0
+HLG-PROP-00173,Limpopo,28,Unemployed,25800.0,5700.0,4.53,Residential,42,1.0,1,3,0.087,0,4,1,16900.0,1,0,0
+HLG-PROP-00174,Gauteng,41,Student,79900.0,23000.0,3.47,Residential,19,1.0,4,2,0.036,0,5,0,18000.0,1,0,0
+HLG-PROP-00175,Gauteng,34,Self-employed,16000.0,4400.0,3.64,Residential,12,1.0,4,11,0.016,0,1,1,0.0,1,0,0
+HLG-PROP-00176,Western Cape,34,Self-employed,11600.0,4200.0,2.76,Residential,22,1.0,1,3,0.075,0,0,1,0.0,0,1,0
+HLG-PROP-00177,Mpumalanga,42,Self-employed,22800.0,9000.0,2.53,Residential,31,1.0,2,2,0.022,0,1,2,0.0,1,0,0
+HLG-PROP-00178,Limpopo,35,Employed,22900.0,7700.0,2.97,Residential,18,1.0,3,4,0.088,0,1,1,0.0,1,0,1
+HLG-PROP-00179,KwaZulu-Natal,33,Employed,13500.0,2800.0,4.82,Residential,2,1.0,3,12,0.117,0,0,1,0.0,1,0,0
+HLG-PROP-00180,Limpopo,41,Self-employed,10200.0,2600.0,3.92,Residential,1,1.0,1,1,0.023,0,0,4,0.0,1,0,1
+HLG-PROP-00181,Limpopo,43,Employed,64100.0,25600.0,2.5,Residential,29,1.0,2,1,0.009,0,1,2,0.0,1,0,0
+HLG-PROP-00182,Western Cape,35,Employed,21500.0,4300.0,5.0,Commercial,2,2.0,3,9,0.105,0,1,1,0.0,0,0,0
+HLG-PROP-00183,Gauteng,37,Student,12000.0,3300.0,3.64,Residential,14,2.0,2,1,0.006,1,2,2,9700.0,0,1,1
+HLG-PROP-00184,KwaZulu-Natal,28,Employed,29800.0,12100.0,2.46,Commercial,2,0.0,3,9,0.044,0,2,2,0.0,1,0,1
+HLG-PROP-00185,KwaZulu-Natal,27,Employed,17000.0,6900.0,2.46,Residential,44,1.5,2,21,0.004,0,1,0,0.0,0,1,0
+HLG-PROP-00186,Gauteng,44,Self-employed,15700.0,4400.0,3.57,Residential,7,1.0,4,8,0.027,0,0,1,0.0,0,0,1
+HLG-PROP-00187,Gauteng,40,Employed,24500.0,8300.0,2.95,Residential,18,1.5,1,31,0.014,1,6,2,9700.0,1,1,1
+HLG-PROP-00188,KwaZulu-Natal,41,Student,8800.0,2500.0,3.52,Residential,5,1.0,4,2,0.121,0,1,1,0.0,1,0,0
+HLG-PROP-00189,Gauteng,39,Employed,21900.0,7900.0,2.77,Residential,13,2.0,2,2,0.037,1,4,2,14200.0,1,0,0
+HLG-PROP-00190,Limpopo,36,Student,51500.0,9700.0,5.31,Commercial,1,0.0,4,4,0.039,0,0,3,0.0,0,0,1
+HLG-PROP-00191,Gauteng,43,Unemployed,23300.0,5000.0,4.66,Residential,5,1.0,1,13,0.058,1,2,1,2700.0,1,0,0
+HLG-PROP-00192,Gauteng,45,Employed,14600.0,4800.0,3.04,Residential,24,2.0,3,11,0.129,0,0,2,0.0,0,0,0
+HLG-PROP-00193,Eastern Cape,45,Employed,13600.0,3200.0,4.25,Residential,9,1.0,3,10,0.003,0,1,1,0.0,1,0,1
+HLG-PROP-00194,Gauteng,35,Employed,14400.0,4900.0,2.94,Residential,11,1.0,3,5,0.064,0,1,0,0.0,0,0,1
+HLG-PROP-00195,Gauteng,50,Employed,15700.0,4100.0,3.83,Commercial,24,1.5,1,3,0.059,0,3,3,11300.0,0,0,0
+HLG-PROP-00196,Western Cape,38,Employed,14600.0,5700.0,2.56,Residential,5,1.5,2,0,0.078,1,4,1,3600.0,1,0,0
+HLG-PROP-00197,Eastern Cape,42,Pensioner,29800.0,11200.0,2.66,Residential,1,1.5,1,5,0.062,1,3,1,33100.0,0,0,1
+HLG-PROP-00198,Gauteng,39,Employed,6900.0,2100.0,3.29,Mixed-use,9,1.5,1,8,0.015,0,0,1,0.0,1,0,0
+HLG-PROP-00199,Gauteng,38,Unemployed,28900.0,10600.0,2.73,Mixed-use,19,1.5,3,3,0.072,0,1,2,0.0,0,0,1
+HLG-PROP-00200,KwaZulu-Natal,29,Employed,14600.0,3600.0,4.06,Residential,15,1.0,4,14,0.036,0,2,0,0.0,1,0,0
+HLG-PROP-00201,Mpumalanga,43,Pensioner,22100.0,6600.0,3.35,Residential,30,1.0,3,6,0.005,0,0,1,0.0,0,0,0
+HLG-PROP-00202,Western Cape,64,Employed,9700.0,2200.0,4.41,Commercial,53,1.5,1,2,0.046,0,3,0,1100.0,1,0,0
+HLG-PROP-00203,Gauteng,32,Employed,37400.0,14500.0,2.58,Residential,33,2.0,2,11,0.099,0,2,0,0.0,0,0,0
+HLG-PROP-00204,Gauteng,37,Self-employed,35700.0,13500.0,2.64,Residential,4,1.0,2,1,0.026,0,3,1,33300.0,0,0,1
+HLG-PROP-00205,Gauteng,32,Employed,30500.0,12100.0,2.52,Residential,26,1.0,1,10,0.122,1,3,2,33300.0,0,0,1
+HLG-PROP-00206,Gauteng,31,Unemployed,7800.0,3000.0,2.6,Commercial,19,1.5,3,9,0.135,0,1,0,0.0,1,0,0
+HLG-PROP-00207,KwaZulu-Natal,51,Employed,28400.0,11700.0,2.43,Commercial,12,1.0,1,17,0.106,0,0,1,0.0,1,1,0
+HLG-PROP-00208,Gauteng,29,Employed,22500.0,5300.0,4.25,Residential,5,0.0,1,14,0.09,0,2,1,0.0,0,0,1
+HLG-PROP-00209,Western Cape,31,Employed,7400.0,3000.0,2.47,Residential,25,1.5,3,55,0.144,1,2,0,7200.0,0,0,0
+HLG-PROP-00210,KwaZulu-Natal,20,Self-employed,17800.0,5600.0,3.18,Residential,8,1.0,1,51,0.121,0,0,0,0.0,0,1,0
+HLG-PROP-00211,Western Cape,28,Employed,22000.0,6200.0,3.55,Residential,1,1.0,2,2,0.053,0,1,1,0.0,0,1,0
+HLG-PROP-00212,Gauteng,19,Employed,24400.0,7700.0,3.17,Commercial,22,0.0,2,19,0.152,0,1,0,0.0,1,0,0
+HLG-PROP-00213,Eastern Cape,42,Employed,19800.0,5200.0,3.81,Residential,6,0.0,1,2,0.126,1,2,0,9600.0,1,0,0
+HLG-PROP-00214,KwaZulu-Natal,64,Employed,21100.0,5300.0,3.98,Residential,33,1.5,2,6,0.169,0,1,1,0.0,1,0,0
+HLG-PROP-00215,KwaZulu-Natal,32,Employed,40500.0,9600.0,4.22,Residential,35,1.0,2,7,0.059,1,3,3,15100.0,1,1,0
+HLG-PROP-00216,Gauteng,19,Student,35300.0,7100.0,4.97,Residential,2,1.0,3,0,0.092,0,2,1,0.0,0,0,0
+HLG-PROP-00217,Gauteng,45,Employed,3700.0,1500.0,2.47,Commercial,29,1.0,2,17,0.049,1,6,3,2500.0,0,0,1
+HLG-PROP-00218,Limpopo,29,Self-employed,15100.0,5900.0,2.56,Residential,8,1.0,2,2,0.034,0,3,3,5900.0,0,0,1
+HLG-PROP-00219,Western Cape,49,Employed,16400.0,5400.0,3.04,Commercial,6,1.0,3,1,0.067,1,1,4,6400.0,0,0,1
+HLG-PROP-00220,Gauteng,33,Employed,6900.0,2100.0,3.29,Residential,11,1.0,1,14,0.048,0,2,3,0.0,1,0,0
+HLG-PROP-00221,Western Cape,30,Employed,19000.0,5400.0,3.52,Residential,5,1.0,1,14,0.007,0,1,1,0.0,0,1,0
+HLG-PROP-00222,KwaZulu-Natal,34,Employed,35800.0,10400.0,3.44,Residential,6,1.0,2,8,0.054,0,0,0,0.0,0,0,0
+HLG-PROP-00223,Mpumalanga,44,Employed,9900.0,2300.0,4.3,Residential,15,1.0,1,22,0.024,0,0,2,0.0,0,0,0
+HLG-PROP-00224,Gauteng,34,Employed,21700.0,8200.0,2.65,Residential,10,1.0,1,4,0.06,0,0,1,0.0,1,0,0
+HLG-PROP-00225,Limpopo,31,Employed,10900.0,2500.0,4.36,Residential,36,1.0,4,3,0.068,0,5,2,5900.0,0,0,0
+HLG-PROP-00226,Gauteng,34,Pensioner,12400.0,4400.0,2.82,Residential,18,1.0,2,4,0.057,0,3,1,2300.0,1,0,0
+HLG-PROP-00227,Western Cape,23,Employed,40600.0,14700.0,2.76,Commercial,28,0.0,2,22,0.028,1,3,0,18500.0,1,0,0
+HLG-PROP-00228,KwaZulu-Natal,40,Employed,13400.0,4300.0,3.12,Residential,8,0.0,2,3,0.047,0,0,1,0.0,0,0,1
+HLG-PROP-00229,Gauteng,18,Employed,23200.0,9000.0,2.58,Residential,24,1.0,1,14,0.123,1,2,1,6600.0,1,0,0
+HLG-PROP-00230,Gauteng,32,Employed,6400.0,1600.0,4.0,Commercial,25,1.5,3,24,0.052,0,0,0,0.0,1,1,0
+HLG-PROP-00231,Western Cape,44,Self-employed,50100.0,19600.0,2.56,Residential,35,1.0,3,1,0.074,0,1,2,0.0,1,0,1
+HLG-PROP-00232,Mpumalanga,39,Employed,25100.0,8900.0,2.82,Commercial,7,1.5,4,6,0.023,1,1,0,4200.0,1,0,0
+HLG-PROP-00233,Western Cape,42,Self-employed,16300.0,6100.0,2.67,Residential,1,1.5,1,17,0.047,0,3,0,18300.0,0,0,0
+HLG-PROP-00234,Limpopo,35,Employed,24700.0,8400.0,2.94,Residential,13,0.0,1,4,0.004,0,1,0,0.0,0,0,0
+HLG-PROP-00235,Eastern Cape,48,Employed,8300.0,3200.0,2.59,Residential,1,0.0,3,2,0.117,0,2,0,0.0,0,0,0
+HLG-PROP-00236,Western Cape,45,Pensioner,34500.0,14400.0,2.4,Commercial,45,1.0,2,20,0.063,0,1,1,0.0,1,1,0
+HLG-PROP-00237,Eastern Cape,40,Employed,15100.0,4200.0,3.6,Residential,1,0.0,1,25,0.149,0,0,0,0.0,1,0,0
+HLG-PROP-00238,Gauteng,45,Unemployed,16100.0,6000.0,2.68,Residential,12,1.0,2,2,0.084,0,1,2,0.0,1,0,1
+HLG-PROP-00239,Gauteng,44,Employed,13700.0,4900.0,2.8,Mixed-use,29,0.0,1,5,0.022,1,3,0,14300.0,1,1,0
+HLG-PROP-00240,Eastern Cape,32,Pensioner,13100.0,3800.0,3.45,Residential,7,1.5,3,39,0.132,0,4,1,1600.0,1,1,0
+HLG-PROP-00241,Eastern Cape,23,Employed,26400.0,10600.0,2.49,Commercial,26,1.0,3,12,0.011,0,0,3,0.0,1,1,0
+HLG-PROP-00242,Gauteng,40,Employed,20700.0,5700.0,3.63,Residential,20,1.5,3,14,0.067,0,1,0,0.0,1,0,0
+HLG-PROP-00243,Western Cape,41,Unemployed,25800.0,8100.0,3.19,Mixed-use,3,1.5,2,40,0.068,0,0,1,0.0,1,0,0
+HLG-PROP-00244,KwaZulu-Natal,47,Employed,17900.0,3700.0,4.84,Commercial,21,1.0,3,12,0.053,0,0,0,0.0,1,0,1
+HLG-PROP-00245,Eastern Cape,27,Employed,23900.0,5600.0,4.27,Mixed-use,10,2.0,3,4,0.024,1,2,1,6500.0,0,0,1
+HLG-PROP-00246,KwaZulu-Natal,27,Pensioner,14300.0,5500.0,2.6,Residential,7,2.0,3,0,0.17,0,1,2,0.0,0,0,0
+HLG-PROP-00247,Western Cape,41,Self-employed,61400.0,16900.0,3.63,Commercial,19,1.0,2,9,0.12,0,1,1,0.0,1,1,0
+HLG-PROP-00248,Gauteng,35,Self-employed,7600.0,2100.0,3.62,Commercial,38,1.0,4,16,0.087,1,3,1,5200.0,0,0,1
+HLG-PROP-00249,Western Cape,18,Self-employed,36000.0,8600.0,4.19,Residential,35,1.0,2,4,0.115,0,2,1,0.0,0,1,1
+HLG-PROP-00250,KwaZulu-Natal,40,Unemployed,38200.0,11400.0,3.35,Residential,26,1.0,3,6,0.047,0,1,0,0.0,1,1,0
+HLG-PROP-00251,Eastern Cape,18,Student,11300.0,4200.0,2.69,Mixed-use,18,1.0,3,0,0.051,0,0,1,0.0,1,0,0
+HLG-PROP-00252,Western Cape,27,Self-employed,61300.0,24200.0,2.53,Residential,19,1.0,3,14,0.032,0,0,0,0.0,0,0,0
+HLG-PROP-00253,Gauteng,50,Employed,31100.0,6100.0,5.1,Residential,21,1.0,4,50,0.128,0,0,1,0.0,0,1,0
+HLG-PROP-00254,Gauteng,54,Employed,30700.0,9800.0,3.13,Residential,12,1.5,2,1,0.096,1,3,1,21700.0,1,0,1
+HLG-PROP-00255,KwaZulu-Natal,24,Self-employed,18300.0,5300.0,3.45,Residential,19,1.0,3,17,0.162,0,4,2,10200.0,1,0,0
+HLG-PROP-00256,Eastern Cape,33,Unemployed,16000.0,5200.0,3.08,Commercial,2,1.0,2,1,0.068,0,0,1,0.0,1,0,0
+HLG-PROP-00257,Gauteng,36,Employed,16000.0,4600.0,3.48,Residential,31,1.0,3,15,0.046,0,1,0,0.0,0,0,0
+HLG-PROP-00258,Gauteng,54,Employed,22300.0,6100.0,3.66,Residential,5,1.5,1,7,0.034,0,3,0,14700.0,1,0,0
+HLG-PROP-00259,Western Cape,31,Employed,38900.0,11400.0,3.41,Commercial,9,1.0,2,44,0.11,0,1,0,0.0,0,0,0
+HLG-PROP-00260,Gauteng,31,Employed,19900.0,6400.0,3.11,Residential,55,0.0,4,15,0.012,1,3,0,8200.0,1,1,1
+HLG-PROP-00261,Eastern Cape,51,Unemployed,10900.0,3300.0,3.3,Residential,16,1.5,3,42,0.119,0,0,4,0.0,1,0,1
+HLG-PROP-00262,Gauteng,32,Employed,28300.0,8300.0,3.41,Residential,3,1.0,2,15,0.045,1,2,1,10800.0,1,0,1
+HLG-PROP-00263,Gauteng,43,Self-employed,29900.0,11300.0,2.65,Commercial,1,1.5,1,19,0.066,0,2,0,0.0,1,0,0
+HLG-PROP-00264,Limpopo,21,Unemployed,25800.0,9300.0,2.77,Mixed-use,2,1.0,2,0,0.046,0,2,2,0.0,1,1,1
+HLG-PROP-00265,Gauteng,34,Pensioner,27100.0,7100.0,3.82,Residential,3,1.0,1,27,0.065,0,2,0,0.0,1,0,0
+HLG-PROP-00266,Gauteng,19,Employed,15500.0,5800.0,2.67,Residential,12,1.5,1,48,0.103,1,3,0,3000.0,1,0,1
+HLG-PROP-00267,Gauteng,25,Student,10800.0,4200.0,2.57,Residential,13,2.0,4,31,0.004,0,1,1,0.0,1,0,0
+HLG-PROP-00268,Gauteng,44,Self-employed,11200.0,2400.0,4.67,Residential,9,1.5,2,4,0.058,0,2,1,0.0,1,1,0
+HLG-PROP-00269,Gauteng,36,Unemployed,7300.0,2300.0,3.17,Residential,10,1.0,1,18,0.02,0,2,0,0.0,1,0,1
+HLG-PROP-00270,Gauteng,33,Employed,20500.0,5100.0,4.02,Residential,50,1.5,3,42,0.022,0,1,0,0.0,1,1,0
+HLG-PROP-00271,Gauteng,29,Employed,17200.0,6100.0,2.82,Residential,19,1.0,1,18,0.082,1,2,2,17500.0,1,0,1
+HLG-PROP-00272,Gauteng,34,Self-employed,14100.0,3300.0,4.27,Residential,12,1.5,2,12,0.049,1,3,0,5000.0,1,1,0
+HLG-PROP-00273,Western Cape,39,Employed,3500.0,1500.0,2.33,Residential,6,1.5,2,18,0.011,0,0,0,0.0,0,0,1
+HLG-PROP-00274,KwaZulu-Natal,46,Employed,9100.0,2200.0,4.14,Commercial,3,1.0,1,2,0.019,0,1,0,0.0,0,0,1
+HLG-PROP-00275,Western Cape,18,Self-employed,33300.0,10100.0,3.3,Residential,3,1.0,2,8,0.055,0,2,0,0.0,0,0,0
+HLG-PROP-00276,Gauteng,28,Self-employed,12500.0,5100.0,2.45,Residential,18,1.0,3,20,0.013,0,3,0,7100.0,1,0,0
+HLG-PROP-00277,Western Cape,38,Employed,21900.0,5900.0,3.71,Residential,2,1.0,2,11,0.094,0,0,2,0.0,0,1,0
+HLG-PROP-00278,Eastern Cape,35,Employed,8400.0,3300.0,2.55,Commercial,17,1.0,3,9,0.151,0,0,3,0.0,0,0,0
+HLG-PROP-00279,Eastern Cape,40,Employed,39700.0,16500.0,2.41,Residential,34,1.0,4,11,0.023,0,1,0,0.0,0,1,0
+HLG-PROP-00280,Gauteng,39,Student,16600.0,6500.0,2.55,Residential,7,1.0,3,7,0.029,0,0,0,0.0,1,0,0
+HLG-PROP-00281,Gauteng,33,Pensioner,21100.0,4600.0,4.59,Residential,114,1.0,4,28,0.052,0,1,1,0.0,1,1,0
+HLG-PROP-00282,Gauteng,31,Employed,64700.0,24400.0,2.65,Residential,7,1.0,4,0,0.018,0,3,0,32200.0,1,0,0
+HLG-PROP-00283,Gauteng,34,Employed,41400.0,7800.0,5.31,Mixed-use,9,1.5,3,8,0.019,1,4,1,19700.0,0,1,1
+HLG-PROP-00284,Western Cape,47,Employed,15200.0,4200.0,3.62,Residential,82,1.0,2,2,0.015,0,2,2,0.0,1,0,0
+HLG-PROP-00285,Western Cape,29,Employed,13000.0,5100.0,2.55,Residential,8,1.0,1,5,0.024,0,1,1,0.0,0,0,0
+HLG-PROP-00286,Gauteng,35,Student,15000.0,5200.0,2.88,Commercial,10,1.5,3,2,0.087,0,0,2,0.0,1,0,0
+HLG-PROP-00287,Gauteng,38,Employed,23800.0,7300.0,3.26,Residential,26,2.0,3,17,0.072,0,2,4,0.0,0,0,0
+HLG-PROP-00288,Western Cape,52,Employed,17000.0,4600.0,3.7,Residential,31,1.0,3,7,0.096,0,2,0,0.0,1,0,0
+HLG-PROP-00289,Gauteng,33,Employed,14500.0,5400.0,2.69,Residential,23,0.0,3,29,0.055,0,4,0,4600.0,1,1,0
+HLG-PROP-00290,Eastern Cape,46,Employed,40300.0,14100.0,2.86,Residential,14,1.0,3,32,0.051,0,1,4,0.0,1,1,1
+HLG-PROP-00291,Gauteng,48,Unemployed,16900.0,4900.0,3.45,Residential,4,2.0,3,22,0.046,0,0,0,0.0,1,0,0
+HLG-PROP-00292,Limpopo,35,Self-employed,63800.0,25100.0,2.54,Commercial,2,1.5,3,21,0.052,1,3,0,29200.0,0,1,1
+HLG-PROP-00293,Gauteng,34,Self-employed,18900.0,4400.0,4.3,Commercial,1,1.5,1,12,0.051,0,2,1,0.0,0,0,0
+HLG-PROP-00294,Eastern Cape,33,Employed,48100.0,10600.0,4.54,Commercial,16,1.5,2,9,0.094,0,3,0,6500.0,1,0,0
+HLG-PROP-00295,Limpopo,33,Student,21900.0,7300.0,3.0,Residential,27,1.0,1,19,0.031,0,1,2,0.0,0,0,0
+HLG-PROP-00296,Mpumalanga,45,Employed,30600.0,12600.0,2.43,Residential,16,1.0,1,4,0.046,0,1,2,0.0,1,0,0
+HLG-PROP-00297,Eastern Cape,38,Unemployed,12100.0,2900.0,4.17,Residential,2,1.5,2,14,0.044,1,3,2,3000.0,1,0,1
+HLG-PROP-00298,KwaZulu-Natal,38,Student,11300.0,2700.0,4.19,Mixed-use,4,2.0,1,1,0.085,0,2,0,0.0,1,0,0
+HLG-PROP-00299,KwaZulu-Natal,25,Employed,23200.0,5000.0,4.64,Commercial,8,1.0,4,12,0.106,0,3,0,1700.0,1,0,1
+HLG-PROP-00300,KwaZulu-Natal,26,Student,31000.0,12000.0,2.58,Residential,2,1.0,2,4,0.056,0,0,1,0.0,0,0,0
+HLG-PROP-00301,Gauteng,57,Employed,18400.0,4300.0,4.28,Residential,9,1.0,3,16,0.112,0,0,2,0.0,0,1,1
+HLG-PROP-00302,Western Cape,34,Self-employed,8900.0,2700.0,3.3,Commercial,21,2.0,1,15,0.075,1,2,2,3300.0,1,0,1
+HLG-PROP-00303,Western Cape,28,Employed,8500.0,3600.0,2.36,Commercial,37,1.0,3,11,0.025,0,3,0,3100.0,0,1,0
+HLG-PROP-00304,Eastern Cape,50,Employed,8200.0,1500.0,5.47,Commercial,43,1.5,2,8,0.042,0,1,4,0.0,1,1,0
+HLG-PROP-00305,Western Cape,39,Employed,6800.0,2100.0,3.24,Residential,41,1.0,2,3,0.08,1,1,1,1900.0,1,0,0
+HLG-PROP-00306,Western Cape,42,Employed,19100.0,5800.0,3.29,Residential,2,1.0,3,11,0.018,1,2,1,10500.0,1,0,0
+HLG-PROP-00307,KwaZulu-Natal,35,Employed,33400.0,12500.0,2.67,Residential,51,1.5,2,0,0.061,1,5,2,17300.0,1,0,1
+HLG-PROP-00308,Gauteng,33,Employed,17900.0,4700.0,3.81,Residential,20,1.0,2,6,0.054,0,0,0,0.0,1,1,0
+HLG-PROP-00309,Gauteng,34,Self-employed,5200.0,1500.0,3.47,Mixed-use,62,1.5,3,7,0.094,0,2,1,0.0,1,0,0
+HLG-PROP-00310,Western Cape,22,Employed,16200.0,3600.0,4.5,Residential,2,2.0,3,1,0.018,0,0,1,0.0,1,1,0
+HLG-PROP-00311,Western Cape,35,Employed,16500.0,5900.0,2.8,Residential,3,2.0,2,4,0.025,0,0,0,0.0,1,0,0
+HLG-PROP-00312,Gauteng,39,Pensioner,57000.0,21000.0,2.71,Residential,77,1.0,4,22,0.059,0,1,2,0.0,1,0,0
+HLG-PROP-00313,Gauteng,55,Pensioner,8100.0,1700.0,4.76,Residential,19,1.5,2,29,0.106,0,2,0,0.0,0,0,0
+HLG-PROP-00314,Gauteng,37,Employed,14500.0,4000.0,3.62,Residential,25,1.0,2,7,0.061,0,1,2,0.0,1,0,0
+HLG-PROP-00315,Gauteng,18,Employed,46000.0,18100.0,2.54,Residential,31,1.0,2,52,0.099,0,1,1,0.0,0,0,0
+HLG-PROP-00316,Gauteng,35,Self-employed,23100.0,4200.0,5.5,Commercial,2,1.0,2,4,0.105,0,2,0,0.0,1,0,0
+HLG-PROP-00317,KwaZulu-Natal,63,Unemployed,24500.0,6200.0,3.95,Residential,5,1.0,2,14,0.161,0,2,0,0.0,1,0,0
+HLG-PROP-00318,Gauteng,45,Employed,19200.0,6000.0,3.2,Residential,1,1.0,3,2,0.026,0,0,2,0.0,0,0,1
+HLG-PROP-00319,Limpopo,28,Unemployed,21600.0,5600.0,3.86,Residential,77,1.0,2,50,0.07,0,2,1,0.0,0,0,1
+HLG-PROP-00320,Limpopo,42,Employed,27600.0,6800.0,4.06,Residential,10,1.0,4,10,0.081,0,2,1,0.0,0,0,0
+HLG-PROP-00321,Western Cape,29,Employed,11500.0,3300.0,3.48,Residential,1,1.0,1,8,0.044,0,0,0,0.0,1,0,1
+HLG-PROP-00322,Gauteng,22,Self-employed,29200.0,6500.0,4.49,Commercial,1,1.0,3,11,0.025,0,2,0,0.0,1,0,1
+HLG-PROP-00323,Western Cape,33,Self-employed,8500.0,2600.0,3.27,Residential,5,1.0,1,34,0.136,0,4,3,2500.0,1,0,0
+HLG-PROP-00324,Eastern Cape,37,Unemployed,21600.0,7600.0,2.84,Mixed-use,4,1.5,2,25,0.018,0,2,1,0.0,1,0,0
+HLG-PROP-00325,KwaZulu-Natal,18,Employed,19900.0,6300.0,3.16,Residential,41,1.0,2,5,0.074,0,0,1,0.0,1,0,0
+HLG-PROP-00326,Eastern Cape,25,Employed,12800.0,2600.0,4.92,Residential,1,0.0,3,4,0.02,0,1,1,0.0,1,0,0
+HLG-PROP-00327,Western Cape,36,Employed,17800.0,6800.0,2.62,Residential,18,1.5,3,1,0.025,1,3,1,13400.0,1,0,0
+HLG-PROP-00328,KwaZulu-Natal,32,Employed,12800.0,2800.0,4.57,Residential,8,2.0,2,25,0.053,0,2,1,0.0,0,0,0
+HLG-PROP-00329,Gauteng,40,Employed,10000.0,3600.0,2.78,Commercial,1,2.0,1,3,0.099,0,0,0,0.0,1,0,0
+HLG-PROP-00330,KwaZulu-Natal,24,Employed,14800.0,3900.0,3.79,Residential,5,1.5,2,4,0.096,0,1,1,0.0,1,0,0
+HLG-PROP-00331,Gauteng,43,Employed,9800.0,3600.0,2.72,Residential,38,2.0,2,5,0.007,0,1,2,0.0,0,1,0
+HLG-PROP-00332,KwaZulu-Natal,24,Self-employed,21500.0,4900.0,4.39,Residential,4,1.0,3,1,0.112,0,3,0,8500.0,1,0,1
+HLG-PROP-00333,Eastern Cape,52,Employed,9600.0,2200.0,4.36,Commercial,11,2.0,2,6,0.093,0,2,1,0.0,0,1,1
+HLG-PROP-00334,Gauteng,19,Employed,26600.0,8000.0,3.32,Residential,39,2.0,3,17,0.037,1,3,1,4500.0,1,0,0
+HLG-PROP-00335,KwaZulu-Natal,25,Self-employed,9400.0,1800.0,5.22,Commercial,10,1.0,4,12,0.051,0,2,2,0.0,1,0,1
+HLG-PROP-00336,Gauteng,40,Employed,13200.0,3100.0,4.26,Residential,85,2.0,2,8,0.035,0,1,0,0.0,0,0,0
+HLG-PROP-00337,KwaZulu-Natal,53,Student,12800.0,4500.0,2.84,Commercial,20,1.5,4,12,0.094,1,1,1,2000.0,1,0,0
+HLG-PROP-00338,Gauteng,39,Employed,37300.0,14200.0,2.63,Residential,11,1.5,3,20,0.031,0,2,1,0.0,1,0,0
+HLG-PROP-00339,Limpopo,42,Employed,21600.0,4300.0,5.02,Residential,30,2.0,1,1,0.061,0,1,0,0.0,0,0,0
+HLG-PROP-00340,Gauteng,36,Student,16000.0,6300.0,2.54,Mixed-use,11,1.0,3,7,0.074,0,5,2,6000.0,1,1,0
+HLG-PROP-00341,Mpumalanga,26,Self-employed,23700.0,8800.0,2.69,Residential,11,1.0,2,6,0.1,0,1,1,0.0,1,0,0
+HLG-PROP-00342,Eastern Cape,31,Self-employed,5600.0,2200.0,2.55,Residential,15,1.0,3,13,0.058,0,1,0,0.0,1,0,0
+HLG-PROP-00343,Western Cape,24,Self-employed,17600.0,6100.0,2.89,Residential,7,1.5,3,1,0.167,1,5,2,13700.0,1,0,1
+HLG-PROP-00344,Eastern Cape,23,Employed,54000.0,18500.0,2.92,Residential,13,2.0,3,20,0.073,0,1,1,0.0,0,0,0
+HLG-PROP-00345,Eastern Cape,40,Self-employed,19400.0,5900.0,3.29,Residential,26,2.0,3,4,0.049,0,4,1,14400.0,0,0,0
+HLG-PROP-00346,Limpopo,25,Student,18700.0,6300.0,2.97,Residential,24,1.5,3,4,0.037,1,5,4,8600.0,1,1,0
+HLG-PROP-00347,Gauteng,39,Pensioner,24300.0,9700.0,2.51,Commercial,1,2.0,2,5,0.049,0,1,0,0.0,0,0,0
+HLG-PROP-00348,Western Cape,23,Employed,29500.0,6000.0,4.92,Commercial,10,1.0,4,7,0.094,1,6,1,15400.0,1,0,1
+HLG-PROP-00349,Gauteng,39,Employed,6000.0,1500.0,4.0,Residential,4,2.0,3,24,0.022,0,0,2,0.0,1,0,0
+HLG-PROP-00350,KwaZulu-Natal,31,Unemployed,7100.0,1500.0,4.73,Residential,5,0.0,3,2,0.036,0,2,0,0.0,1,0,1
+HLG-PROP-00351,Gauteng,50,Employed,20200.0,8200.0,2.46,Commercial,10,1.0,3,2,0.095,0,0,0,0.0,1,0,0
+HLG-PROP-00352,Western Cape,39,Employed,12100.0,3500.0,3.46,Residential,22,0.0,1,29,0.034,0,0,0,0.0,1,0,0
+HLG-PROP-00353,Western Cape,48,Employed,37000.0,12700.0,2.91,Residential,5,1.0,2,30,0.048,0,3,0,4000.0,1,0,0
+HLG-PROP-00354,Western Cape,28,Employed,15100.0,5800.0,2.6,Residential,5,1.0,3,21,0.029,1,8,0,10700.0,1,0,1
+HLG-PROP-00355,Western Cape,37,Employed,6200.0,2600.0,2.38,Residential,29,0.0,4,1,0.056,1,2,2,3400.0,0,0,1
+HLG-PROP-00356,KwaZulu-Natal,26,Employed,9000.0,2000.0,4.5,Residential,5,1.0,3,6,0.105,1,0,0,4000.0,1,0,1
+HLG-PROP-00357,Eastern Cape,32,Employed,4000.0,1500.0,2.67,Commercial,7,1.5,2,3,0.11,0,0,0,0.0,0,0,0
+HLG-PROP-00358,Western Cape,33,Employed,15800.0,6200.0,2.55,Mixed-use,6,1.0,2,0,0.018,0,2,0,0.0,0,1,0
+HLG-PROP-00359,Western Cape,29,Student,16200.0,3100.0,5.23,Residential,3,1.5,2,5,0.084,0,0,1,0.0,0,0,0
+HLG-PROP-00360,Limpopo,24,Employed,14300.0,5200.0,2.75,Residential,27,1.0,2,60,0.078,0,3,2,8100.0,1,0,0
+HLG-PROP-00361,Gauteng,22,Employed,32600.0,8600.0,3.79,Residential,79,1.0,3,10,0.014,0,4,1,5300.0,1,1,0
+HLG-PROP-00362,Gauteng,18,Employed,34800.0,11700.0,2.97,Residential,2,1.0,2,5,0.018,0,2,0,0.0,1,0,0
+HLG-PROP-00363,Gauteng,25,Employed,16400.0,5000.0,3.28,Commercial,7,1.0,2,2,0.085,0,2,2,0.0,1,1,0
+HLG-PROP-00364,KwaZulu-Natal,42,Pensioner,5600.0,1500.0,3.73,Residential,7,1.5,2,0,0.009,0,2,1,0.0,1,0,0
+HLG-PROP-00365,Western Cape,20,Student,25300.0,5400.0,4.69,Mixed-use,3,1.0,4,2,0.039,0,1,1,0.0,0,0,0
+HLG-PROP-00366,KwaZulu-Natal,22,Employed,24400.0,5100.0,4.78,Residential,13,1.5,3,1,0.06,0,1,0,0.0,0,0,0
+HLG-PROP-00367,KwaZulu-Natal,54,Employed,21300.0,4400.0,4.84,Residential,41,1.0,2,13,0.007,0,2,2,0.0,0,0,0
+HLG-PROP-00368,Gauteng,30,Employed,30900.0,10300.0,3.0,Residential,1,1.5,2,4,0.045,1,4,5,7800.0,1,1,1
+HLG-PROP-00369,Limpopo,39,Employed,9500.0,2500.0,3.8,Residential,36,2.0,2,14,0.052,0,1,1,0.0,0,0,0
+HLG-PROP-00370,KwaZulu-Natal,42,Employed,54300.0,12600.0,4.31,Commercial,7,1.0,2,35,0.057,0,1,1,0.0,1,0,0
+HLG-PROP-00371,Gauteng,43,Employed,10600.0,3700.0,2.86,Residential,40,1.0,3,9,0.037,0,0,3,0.0,0,1,1
+HLG-PROP-00372,Gauteng,21,Employed,27200.0,9400.0,2.89,Residential,8,1.0,2,3,0.027,0,0,1,0.0,1,0,0
+HLG-PROP-00373,Gauteng,34,Self-employed,7100.0,2200.0,3.23,Residential,5,1.0,2,4,0.08,0,1,0,0.0,1,0,0
+HLG-PROP-00374,Gauteng,20,Employed,10800.0,4400.0,2.45,Residential,1,1.0,2,15,0.065,1,2,1,12600.0,1,0,1
+HLG-PROP-00375,Gauteng,60,Employed,41400.0,11300.0,3.66,Commercial,1,1.0,2,1,0.039,0,0,1,0.0,0,0,0
+HLG-PROP-00376,Limpopo,20,Employed,15600.0,5900.0,2.64,Residential,23,2.0,2,2,0.009,0,1,1,0.0,1,0,1
+HLG-PROP-00377,Western Cape,26,Employed,28600.0,5700.0,5.02,Residential,42,2.0,3,10,0.028,0,1,1,0.0,0,1,0
+HLG-PROP-00378,Western Cape,26,Employed,20500.0,7300.0,2.81,Residential,11,1.0,1,13,0.084,0,0,1,0.0,1,0,0
+HLG-PROP-00379,KwaZulu-Natal,21,Employed,17000.0,7100.0,2.39,Residential,16,1.0,2,25,0.055,1,0,1,16600.0,0,1,1
+HLG-PROP-00380,Western Cape,50,Employed,38100.0,14600.0,2.61,Residential,1,1.0,3,23,0.03,1,0,3,8500.0,1,0,0
+HLG-PROP-00381,Limpopo,60,Employed,15800.0,5000.0,3.16,Residential,29,1.0,4,2,0.086,0,1,0,0.0,1,0,0
+HLG-PROP-00382,Eastern Cape,31,Unemployed,6800.0,2200.0,3.09,Residential,12,2.0,1,6,0.071,1,3,3,6500.0,1,0,1
+HLG-PROP-00383,Western Cape,23,Student,11600.0,3100.0,3.74,Residential,49,1.0,1,1,0.051,0,2,1,0.0,1,0,0
+HLG-PROP-00384,Gauteng,18,Employed,24400.0,8400.0,2.9,Residential,17,0.0,4,3,0.014,0,1,1,0.0,0,0,0
+HLG-PROP-00385,Mpumalanga,34,Employed,22400.0,8200.0,2.73,Commercial,11,1.0,1,7,0.049,1,2,0,3800.0,1,0,0
+HLG-PROP-00386,KwaZulu-Natal,33,Self-employed,7600.0,3200.0,2.38,Residential,1,0.0,4,7,0.035,0,1,1,0.0,0,1,0
+HLG-PROP-00387,Mpumalanga,29,Self-employed,12100.0,3600.0,3.36,Residential,35,1.0,3,5,0.084,1,4,1,9800.0,0,0,1
+HLG-PROP-00388,Gauteng,38,Employed,13100.0,2600.0,5.04,Residential,19,1.0,1,7,0.059,0,2,0,0.0,0,0,1
+HLG-PROP-00389,Eastern Cape,40,Employed,14700.0,4700.0,3.13,Residential,18,1.0,1,8,0.074,0,1,2,0.0,0,0,1
+HLG-PROP-00390,KwaZulu-Natal,39,Employed,8400.0,1800.0,4.67,Commercial,40,1.0,4,7,0.183,0,1,1,0.0,0,0,0
+HLG-PROP-00391,Gauteng,33,Self-employed,12700.0,3000.0,4.23,Residential,3,2.0,2,29,0.048,1,5,2,8000.0,1,0,1
+HLG-PROP-00392,Western Cape,25,Employed,12100.0,3100.0,3.9,Residential,31,0.0,2,3,0.03,0,3,1,5300.0,0,0,0
+HLG-PROP-00393,KwaZulu-Natal,43,Employed,27500.0,9800.0,2.81,Commercial,2,1.5,2,7,0.039,1,0,4,10600.0,1,1,0
+HLG-PROP-00394,Gauteng,36,Employed,28100.0,6300.0,4.46,Commercial,1,0.0,3,8,0.139,0,5,0,10800.0,0,0,0
+HLG-PROP-00395,Western Cape,45,Employed,16600.0,3600.0,4.61,Commercial,42,1.0,3,9,0.048,0,2,0,0.0,1,1,0
+HLG-PROP-00396,Eastern Cape,44,Employed,14500.0,2800.0,5.18,Residential,48,2.0,3,1,0.041,0,0,1,0.0,0,0,0
+HLG-PROP-00397,Gauteng,22,Self-employed,19400.0,7600.0,2.55,Residential,3,1.5,1,34,0.065,0,2,1,0.0,0,1,0
+HLG-PROP-00398,Western Cape,22,Employed,11500.0,4000.0,2.88,Residential,5,1.0,2,24,0.018,0,3,2,7700.0,1,1,0
+HLG-PROP-00399,Western Cape,28,Employed,9600.0,1800.0,5.33,Residential,8,1.0,3,6,0.033,0,1,3,0.0,1,0,0
+HLG-PROP-00400,Gauteng,25,Employed,10700.0,2000.0,5.35,Residential,35,1.5,2,3,0.04,0,0,1,0.0,1,1,0
+HLG-PROP-00401,Limpopo,44,Unemployed,12700.0,4000.0,3.18,Commercial,32,2.0,3,12,0.083,0,0,0,0.0,1,0,0
+HLG-PROP-00402,Eastern Cape,40,Employed,9500.0,2400.0,3.96,Residential,7,1.0,3,22,0.054,0,0,2,0.0,1,0,0
+HLG-PROP-00403,Gauteng,47,Employed,19700.0,6400.0,3.08,Residential,27,0.0,1,48,0.026,1,2,0,9100.0,1,0,0
+HLG-PROP-00404,Mpumalanga,40,Employed,26900.0,7600.0,3.54,Residential,1,1.0,4,1,0.188,0,2,1,0.0,1,0,0
+HLG-PROP-00405,Eastern Cape,38,Unemployed,7500.0,3000.0,2.5,Residential,5,1.0,2,2,0.069,1,7,3,3900.0,0,0,1
+HLG-PROP-00406,Gauteng,48,Unemployed,18300.0,4600.0,3.98,Residential,13,0.0,2,23,0.05,0,4,0,13600.0,0,0,0
+HLG-PROP-00407,Eastern Cape,41,Student,15900.0,5500.0,2.89,Commercial,12,1.0,1,21,0.098,1,3,0,13500.0,0,0,1
+HLG-PROP-00408,Gauteng,37,Self-employed,21700.0,4200.0,5.17,Residential,10,1.5,2,1,0.039,0,0,0,0.0,1,1,0
+HLG-PROP-00409,Mpumalanga,51,Employed,17900.0,7300.0,2.45,Commercial,3,0.0,2,41,0.067,0,0,2,0.0,0,0,0
+HLG-PROP-00410,KwaZulu-Natal,37,Employed,8100.0,3400.0,2.38,Residential,30,1.5,2,51,0.021,0,0,0,0.0,0,0,0
+HLG-PROP-00411,KwaZulu-Natal,33,Employed,9000.0,3200.0,2.81,Residential,4,1.5,3,29,0.044,0,1,1,0.0,1,0,0
+HLG-PROP-00412,Gauteng,28,Self-employed,18300.0,5300.0,3.45,Residential,29,1.5,3,10,0.039,0,1,1,0.0,1,0,0
+HLG-PROP-00413,Limpopo,43,Self-employed,31700.0,7400.0,4.28,Commercial,24,1.0,1,9,0.071,0,1,1,0.0,1,1,0
+HLG-PROP-00414,Gauteng,48,Employed,5300.0,2000.0,2.65,Residential,9,1.0,3,1,0.079,1,2,0,5300.0,1,0,1
+HLG-PROP-00415,Gauteng,35,Student,21800.0,7800.0,2.79,Residential,13,1.0,3,27,0.071,0,4,1,12900.0,0,0,1
+HLG-PROP-00416,Gauteng,49,Employed,34600.0,8100.0,4.27,Residential,11,1.0,2,23,0.031,0,1,0,0.0,1,1,0
+HLG-PROP-00417,KwaZulu-Natal,18,Employed,16500.0,4800.0,3.44,Commercial,86,1.0,4,5,0.022,1,2,1,9800.0,0,0,0
+HLG-PROP-00418,Gauteng,35,Employed,24400.0,7100.0,3.44,Residential,10,1.0,2,32,0.052,0,0,0,0.0,0,0,0
+HLG-PROP-00419,Limpopo,36,Student,12200.0,4600.0,2.65,Commercial,42,1.0,1,3,0.025,0,0,0,0.0,1,0,0
+HLG-PROP-00420,KwaZulu-Natal,29,Student,16900.0,5800.0,2.91,Mixed-use,28,1.0,1,3,0.016,1,3,0,9600.0,0,0,0
+HLG-PROP-00421,Gauteng,60,Employed,7400.0,2500.0,2.96,Commercial,20,2.0,2,19,0.049,0,1,2,0.0,1,1,0
+HLG-PROP-00422,Gauteng,35,Pensioner,5000.0,1700.0,2.94,Residential,1,1.5,2,14,0.078,1,2,0,1500.0,1,0,0
+HLG-PROP-00423,Gauteng,32,Student,30200.0,7400.0,4.08,Residential,9,1.0,1,5,0.023,1,2,2,19800.0,0,0,1
+HLG-PROP-00424,KwaZulu-Natal,36,Unemployed,10500.0,2800.0,3.75,Mixed-use,44,2.0,2,26,0.026,0,3,1,1900.0,0,0,0
+HLG-PROP-00425,Eastern Cape,18,Student,14000.0,2700.0,5.19,Residential,25,1.0,4,21,0.04,0,2,0,0.0,0,0,0
+HLG-PROP-00426,Gauteng,28,Employed,8400.0,3100.0,2.71,Residential,38,1.0,3,3,0.042,0,1,2,0.0,0,0,0
+HLG-PROP-00427,Eastern Cape,46,Unemployed,8300.0,2400.0,3.46,Residential,9,1.5,3,21,0.046,1,2,4,5000.0,1,0,1
+HLG-PROP-00428,Gauteng,30,Self-employed,16400.0,4700.0,3.49,Commercial,1,1.0,3,12,0.077,1,3,2,13000.0,1,0,1
+HLG-PROP-00429,Eastern Cape,28,Self-employed,12100.0,2900.0,4.17,Residential,34,1.0,3,7,0.014,0,2,1,0.0,0,0,0
+HLG-PROP-00430,Limpopo,49,Employed,22200.0,5100.0,4.35,Residential,13,1.0,2,19,0.026,0,0,1,0.0,0,0,0
+HLG-PROP-00431,KwaZulu-Natal,49,Unemployed,23100.0,7400.0,3.12,Residential,5,1.0,2,0,0.02,0,1,0,0.0,1,0,0
+HLG-PROP-00432,KwaZulu-Natal,41,Pensioner,21500.0,5100.0,4.22,Commercial,11,1.0,2,3,0.104,0,2,1,0.0,1,0,1
+HLG-PROP-00433,Eastern Cape,31,Employed,20500.0,4000.0,5.12,Residential,7,1.0,1,10,0.018,1,2,1,9100.0,1,1,1
+HLG-PROP-00434,Gauteng,34,Pensioner,42900.0,15600.0,2.75,Commercial,4,1.0,2,10,0.067,0,1,0,0.0,0,0,0
+HLG-PROP-00435,Gauteng,28,Employed,10000.0,2700.0,3.7,Commercial,10,1.0,2,10,0.05,0,3,1,6600.0,1,1,0
+HLG-PROP-00436,Gauteng,26,Employed,17500.0,4700.0,3.72,Mixed-use,4,1.0,1,5,0.011,1,5,0,10800.0,0,0,1
+HLG-PROP-00437,Western Cape,26,Employed,33600.0,9500.0,3.54,Commercial,54,1.0,2,8,0.012,0,5,2,8800.0,1,0,0
+HLG-PROP-00438,KwaZulu-Natal,30,Unemployed,36100.0,13600.0,2.65,Residential,3,2.0,3,27,0.014,0,4,0,14700.0,1,0,1
+HLG-PROP-00439,KwaZulu-Natal,26,Self-employed,8200.0,2100.0,3.9,Residential,16,1.5,2,3,0.07,0,1,3,0.0,1,0,1
+HLG-PROP-00440,Eastern Cape,20,Employed,15200.0,5500.0,2.76,Residential,34,1.0,2,5,0.046,0,4,0,9900.0,0,0,0
+HLG-PROP-00441,Gauteng,38,Self-employed,38000.0,15400.0,2.47,Mixed-use,25,1.5,1,6,0.029,0,0,1,0.0,1,1,0
+HLG-PROP-00442,KwaZulu-Natal,38,Employed,23800.0,8100.0,2.94,Residential,9,0.0,1,12,0.019,0,5,0,15500.0,0,1,1
+HLG-PROP-00443,Gauteng,53,Employed,20000.0,5700.0,3.51,Residential,24,1.0,3,5,0.165,0,2,0,0.0,1,0,0
+HLG-PROP-00444,Gauteng,29,Student,16000.0,5800.0,2.76,Commercial,9,1.0,1,1,0.146,0,0,0,0.0,0,0,0
+HLG-PROP-00445,KwaZulu-Natal,39,Self-employed,14600.0,4200.0,3.48,Residential,7,1.0,2,2,0.033,0,0,1,0.0,1,0,0
+HLG-PROP-00446,Mpumalanga,39,Unemployed,21100.0,5900.0,3.58,Commercial,6,1.5,4,4,0.113,0,0,2,0.0,0,0,0
+HLG-PROP-00447,KwaZulu-Natal,33,Self-employed,15700.0,4800.0,3.27,Residential,3,2.0,2,6,0.092,1,5,0,5300.0,1,0,1
+HLG-PROP-00448,Gauteng,43,Pensioner,17600.0,4500.0,3.91,Residential,14,1.0,3,53,0.011,0,1,0,0.0,1,0,1
+HLG-PROP-00449,KwaZulu-Natal,44,Employed,18800.0,3900.0,4.82,Residential,17,1.0,3,58,0.098,0,2,0,0.0,1,0,0
+HLG-PROP-00450,Gauteng,39,Employed,12400.0,3500.0,3.54,Residential,11,1.0,1,32,0.02,1,2,2,4100.0,0,0,1
+HLG-PROP-00451,Limpopo,33,Employed,24100.0,5100.0,4.73,Residential,5,1.0,2,28,0.053,0,4,1,5500.0,0,0,1
+HLG-PROP-00452,KwaZulu-Natal,32,Self-employed,89400.0,24900.0,3.59,Commercial,4,1.0,2,9,0.022,0,1,1,0.0,0,0,0
+HLG-PROP-00453,Gauteng,22,Self-employed,6800.0,2100.0,3.24,Residential,1,2.0,2,4,0.028,1,2,1,6300.0,1,0,0
+HLG-PROP-00454,Gauteng,28,Self-employed,21500.0,8700.0,2.47,Residential,19,1.5,2,18,0.06,0,1,0,0.0,0,0,0
+HLG-PROP-00455,Gauteng,30,Employed,11800.0,2200.0,5.36,Commercial,52,2.0,3,36,0.058,0,1,1,0.0,0,0,0
+HLG-PROP-00456,Mpumalanga,25,Employed,24700.0,8100.0,3.05,Commercial,22,1.0,1,11,0.064,0,1,0,0.0,0,1,0
+HLG-PROP-00457,Western Cape,40,Self-employed,18500.0,5400.0,3.43,Residential,33,0.0,1,10,0.103,0,1,0,0.0,0,0,0
+HLG-PROP-00458,Eastern Cape,48,Pensioner,27400.0,5100.0,5.37,Mixed-use,6,1.0,2,5,0.04,0,1,1,0.0,0,0,0
+HLG-PROP-00459,KwaZulu-Natal,27,Employed,34400.0,8300.0,4.14,Residential,18,2.0,2,7,0.081,0,2,1,0.0,1,0,0
+HLG-PROP-00460,Western Cape,39,Employed,20000.0,4200.0,4.76,Residential,1,1.0,3,13,0.009,0,0,0,0.0,0,0,0
+HLG-PROP-00461,Gauteng,26,Employed,33500.0,7800.0,4.29,Residential,15,1.0,1,2,0.104,1,1,5,18000.0,1,0,1
+HLG-PROP-00462,Limpopo,33,Employed,5000.0,1500.0,3.33,Commercial,55,0.0,3,29,0.131,0,1,1,0.0,1,0,0
+HLG-PROP-00463,Gauteng,29,Employed,43200.0,11900.0,3.63,Residential,9,1.5,3,2,0.098,0,2,1,0.0,1,0,0
+HLG-PROP-00464,Western Cape,42,Employed,22100.0,6800.0,3.25,Residential,9,1.5,2,22,0.132,0,1,2,0.0,1,1,0
+HLG-PROP-00465,KwaZulu-Natal,29,Self-employed,32600.0,5900.0,5.53,Commercial,11,1.5,3,2,0.075,1,1,1,14200.0,1,0,0
+HLG-PROP-00466,KwaZulu-Natal,46,Employed,9200.0,2000.0,4.6,Residential,25,0.0,2,6,0.037,0,1,0,0.0,1,0,1
+HLG-PROP-00467,Limpopo,34,Employed,11400.0,2300.0,4.96,Residential,2,1.5,1,30,0.101,0,0,0,0.0,0,0,0
+HLG-PROP-00468,Gauteng,30,Employed,19500.0,6100.0,3.2,Commercial,18,1.0,2,39,0.01,0,3,2,11800.0,1,0,1
+HLG-PROP-00469,Western Cape,23,Student,17800.0,4600.0,3.87,Residential,32,1.0,2,32,0.033,0,2,1,0.0,0,0,0
+HLG-PROP-00470,Western Cape,39,Employed,21000.0,6500.0,3.23,Residential,9,1.0,3,4,0.019,0,1,1,0.0,1,0,0
+HLG-PROP-00471,Western Cape,45,Employed,32700.0,7600.0,4.3,Residential,14,1.0,2,9,0.027,1,3,0,11200.0,0,0,0
+HLG-PROP-00472,Gauteng,39,Employed,6800.0,1500.0,4.53,Mixed-use,40,1.0,2,22,0.08,0,1,1,0.0,1,0,0
+HLG-PROP-00473,Gauteng,58,Self-employed,30800.0,12500.0,2.46,Residential,16,2.0,3,52,0.042,0,0,0,0.0,1,0,0
+HLG-PROP-00474,Gauteng,50,Student,18100.0,3700.0,4.89,Residential,2,1.0,2,1,0.05,0,1,1,0.0,0,1,0
+HLG-PROP-00475,Gauteng,33,Employed,16100.0,3400.0,4.74,Residential,22,1.0,3,0,0.047,0,1,0,0.0,0,0,0
+HLG-PROP-00476,Western Cape,33,Employed,8000.0,1700.0,4.71,Residential,4,1.5,2,12,0.018,0,4,1,4100.0,1,0,1
+HLG-PROP-00477,KwaZulu-Natal,41,Employed,23700.0,9800.0,2.42,Mixed-use,14,1.5,4,1,0.077,1,2,2,23500.0,0,0,0
+HLG-PROP-00478,KwaZulu-Natal,28,Self-employed,4800.0,1600.0,3.0,Residential,18,0.0,1,17,0.042,0,1,0,0.0,0,0,0
+HLG-PROP-00479,Western Cape,48,Student,25700.0,8400.0,3.06,Residential,8,1.0,3,23,0.105,0,3,0,14800.0,0,0,0
+HLG-PROP-00480,Western Cape,40,Employed,7900.0,3300.0,2.39,Residential,5,1.0,2,9,0.064,0,1,0,0.0,1,0,0
+HLG-PROP-00481,Gauteng,39,Employed,18500.0,3700.0,5.0,Residential,44,1.0,4,7,0.047,0,1,0,0.0,1,0,0
+HLG-PROP-00482,Western Cape,43,Unemployed,16900.0,7000.0,2.41,Residential,19,1.5,4,39,0.046,0,3,1,12100.0,1,0,0
+HLG-PROP-00483,Gauteng,53,Unemployed,34200.0,7800.0,4.38,Mixed-use,13,1.0,3,22,0.111,0,1,2,0.0,1,0,1
+HLG-PROP-00484,Gauteng,38,Employed,16300.0,5400.0,3.02,Residential,7,1.0,1,6,0.103,0,0,4,0.0,1,0,0
+HLG-PROP-00485,Western Cape,35,Employed,12300.0,3500.0,3.51,Residential,40,1.0,2,18,0.088,1,4,1,6900.0,1,0,0
+HLG-PROP-00486,Western Cape,51,Employed,13600.0,3700.0,3.68,Residential,15,1.0,3,26,0.024,1,4,4,1700.0,1,0,1
+HLG-PROP-00487,Gauteng,46,Unemployed,36300.0,14600.0,2.49,Residential,60,1.0,3,8,0.12,1,3,1,18500.0,1,0,0
+HLG-PROP-00488,Western Cape,33,Self-employed,24200.0,5200.0,4.65,Residential,10,2.0,3,13,0.008,1,0,0,13600.0,1,0,1
+HLG-PROP-00489,Western Cape,36,Self-employed,14600.0,6100.0,2.39,Residential,31,1.0,3,25,0.043,0,2,1,0.0,0,0,0
+HLG-PROP-00490,KwaZulu-Natal,38,Unemployed,15800.0,4300.0,3.67,Residential,26,2.0,2,18,0.036,0,0,2,0.0,0,0,1
+HLG-PROP-00491,KwaZulu-Natal,40,Employed,7600.0,2600.0,2.92,Commercial,13,1.0,1,4,0.024,0,2,0,0.0,0,1,0
+HLG-PROP-00492,KwaZulu-Natal,22,Employed,22300.0,9200.0,2.42,Commercial,18,1.5,2,5,0.071,1,2,2,25900.0,1,0,0
+HLG-PROP-00493,Gauteng,21,Employed,6800.0,1500.0,4.53,Residential,46,0.0,3,17,0.035,0,0,0,0.0,1,1,0
+HLG-PROP-00494,Eastern Cape,27,Student,27200.0,10900.0,2.5,Mixed-use,4,1.0,2,10,0.067,0,0,0,0.0,1,0,1
+HLG-PROP-00495,Western Cape,26,Self-employed,19300.0,6100.0,3.16,Residential,1,0.0,1,21,0.049,0,2,0,0.0,1,0,0
+HLG-PROP-00496,Western Cape,30,Employed,66900.0,23400.0,2.86,Residential,10,0.0,3,16,0.044,0,2,0,0.0,1,0,0
+HLG-PROP-00497,KwaZulu-Natal,42,Employed,9800.0,2100.0,4.67,Commercial,3,2.0,1,19,0.058,0,1,0,0.0,1,1,0
+HLG-PROP-00498,Gauteng,34,Self-employed,17000.0,5200.0,3.27,Residential,4,1.5,2,13,0.074,0,3,1,1800.0,1,0,0
+HLG-PROP-00499,Western Cape,38,Unemployed,48400.0,16500.0,2.93,Residential,47,1.0,2,26,0.102,0,1,3,0.0,0,1,0
+HLG-PROP-00500,KwaZulu-Natal,24,Self-employed,34700.0,10000.0,3.47,Commercial,10,1.0,2,11,0.012,1,2,2,8100.0,1,0,0
+HLG-PROP-00501,Limpopo,31,Employed,12300.0,2700.0,4.56,Residential,3,1.0,1,1,0.008,0,2,1,0.0,1,0,0
+HLG-PROP-00502,Limpopo,42,Student,20400.0,4900.0,4.16,Commercial,16,1.0,3,6,0.028,0,1,0,0.0,0,0,0
+HLG-PROP-00503,Western Cape,42,Unemployed,18000.0,6900.0,2.61,Residential,1,1.5,3,31,0.037,0,2,1,0.0,0,0,1
+HLG-PROP-00504,Western Cape,29,Self-employed,21000.0,4000.0,5.25,Commercial,5,1.0,3,3,0.033,0,1,0,0.0,0,1,0
+HLG-PROP-00505,Eastern Cape,38,Self-employed,12300.0,4300.0,2.86,Residential,9,1.5,4,21,0.047,0,3,1,10800.0,0,1,1
+HLG-PROP-00506,Gauteng,58,Student,17100.0,7200.0,2.38,Residential,19,1.0,2,8,0.122,0,4,0,3600.0,0,0,1
+HLG-PROP-00507,Eastern Cape,36,Student,7500.0,1500.0,5.0,Residential,40,2.0,1,3,0.004,0,0,0,0.0,1,0,0
+HLG-PROP-00508,Western Cape,29,Self-employed,19400.0,4200.0,4.62,Commercial,1,0.0,1,2,0.023,0,2,0,0.0,0,0,1
+HLG-PROP-00509,Gauteng,34,Employed,23100.0,7900.0,2.92,Residential,10,1.0,3,25,0.05,0,1,1,0.0,1,0,0
+HLG-PROP-00510,Gauteng,37,Employed,15900.0,3100.0,5.13,Commercial,3,2.0,1,24,0.008,1,2,0,7300.0,0,0,1
+HLG-PROP-00511,Eastern Cape,34,Unemployed,7400.0,2400.0,3.08,Residential,23,1.0,4,10,0.13,0,1,2,0.0,1,1,0
+HLG-PROP-00512,Gauteng,36,Self-employed,31000.0,10700.0,2.9,Residential,14,1.0,2,12,0.201,0,2,1,0.0,1,0,0
+HLG-PROP-00513,Gauteng,22,Employed,22000.0,7100.0,3.1,Residential,7,1.0,3,14,0.016,0,1,2,0.0,1,1,0
+HLG-PROP-00514,Gauteng,26,Employed,12100.0,3200.0,3.78,Residential,3,1.0,2,21,0.025,0,2,0,0.0,1,1,0
+HLG-PROP-00515,Gauteng,35,Student,15400.0,5300.0,2.91,Mixed-use,19,2.0,3,8,0.055,1,4,1,14100.0,1,0,0
+HLG-PROP-00516,Gauteng,34,Student,7900.0,2500.0,3.16,Residential,9,1.5,2,15,0.086,0,1,1,0.0,1,0,0
+HLG-PROP-00517,KwaZulu-Natal,30,Pensioner,10200.0,2300.0,4.43,Residential,24,1.0,2,2,0.049,0,1,1,0.0,1,0,0
+HLG-PROP-00518,Gauteng,34,Employed,13400.0,4200.0,3.19,Residential,14,2.0,3,10,0.114,0,1,1,0.0,1,0,0
+HLG-PROP-00519,Eastern Cape,37,Unemployed,35400.0,13900.0,2.55,Residential,7,1.0,2,5,0.132,1,1,1,13900.0,0,0,1
+HLG-PROP-00520,Eastern Cape,45,Unemployed,12700.0,4300.0,2.95,Residential,36,2.0,3,4,0.066,0,2,1,0.0,0,0,1
+HLG-PROP-00521,Gauteng,35,Employed,25600.0,7500.0,3.41,Commercial,19,1.0,3,18,0.067,0,1,0,0.0,1,0,0
+HLG-PROP-00522,Gauteng,40,Employed,13400.0,3400.0,3.94,Residential,25,1.0,3,4,0.022,0,1,3,0.0,0,1,1
+HLG-PROP-00523,KwaZulu-Natal,31,Pensioner,20600.0,4100.0,5.02,Residential,13,0.0,2,9,0.026,0,3,1,12100.0,1,0,1
+HLG-PROP-00524,Gauteng,42,Employed,16700.0,4000.0,4.18,Residential,16,0.0,1,19,0.042,0,1,2,0.0,0,0,0
+HLG-PROP-00525,Gauteng,40,Self-employed,29100.0,5300.0,5.49,Residential,16,1.5,1,6,0.034,0,2,0,0.0,1,1,0
+HLG-PROP-00526,Mpumalanga,45,Self-employed,13400.0,5600.0,2.39,Residential,10,1.0,3,3,0.081,0,2,0,0.0,0,0,0
+HLG-PROP-00527,Mpumalanga,43,Self-employed,7600.0,1800.0,4.22,Residential,6,1.0,1,1,0.036,0,2,2,0.0,1,0,0
+HLG-PROP-00528,KwaZulu-Natal,42,Employed,8400.0,3200.0,2.62,Residential,37,1.5,4,24,0.017,0,2,2,0.0,1,0,0
+HLG-PROP-00529,Gauteng,35,Self-employed,13400.0,3000.0,4.47,Commercial,7,0.0,4,18,0.032,0,2,1,0.0,1,0,1
+HLG-PROP-00530,KwaZulu-Natal,38,Employed,9100.0,2300.0,3.96,Mixed-use,2,1.0,1,11,0.059,0,1,2,0.0,0,0,0
+HLG-PROP-00531,KwaZulu-Natal,47,Unemployed,22600.0,6300.0,3.59,Mixed-use,9,1.5,3,1,0.136,0,2,2,0.0,0,0,1
+HLG-PROP-00532,Western Cape,29,Employed,13900.0,3600.0,3.86,Commercial,18,2.0,2,3,0.102,0,1,2,0.0,1,0,0
+HLG-PROP-00533,KwaZulu-Natal,30,Self-employed,66400.0,24700.0,2.69,Residential,31,1.0,2,1,0.109,0,4,0,35200.0,0,0,1
+HLG-PROP-00534,Gauteng,38,Unemployed,6900.0,2800.0,2.46,Commercial,14,2.0,2,1,0.038,0,2,0,0.0,0,0,0
+HLG-PROP-00535,Gauteng,40,Employed,20100.0,7800.0,2.58,Residential,25,1.5,3,22,0.038,0,1,1,0.0,1,0,0
+HLG-PROP-00536,Western Cape,28,Employed,9700.0,2100.0,4.62,Residential,39,1.5,3,3,0.023,0,1,0,0.0,1,1,0
+HLG-PROP-00537,Gauteng,35,Unemployed,13700.0,5000.0,2.74,Residential,30,1.0,1,1,0.079,0,1,4,0.0,0,0,0
+HLG-PROP-00538,Gauteng,35,Employed,19500.0,4200.0,4.64,Residential,7,1.5,2,24,0.018,0,0,0,0.0,0,0,0
+HLG-PROP-00539,Eastern Cape,18,Employed,5000.0,2000.0,2.5,Mixed-use,33,1.5,2,4,0.052,0,2,1,0.0,1,0,0
+HLG-PROP-00540,Mpumalanga,34,Employed,20500.0,6200.0,3.31,Commercial,31,1.0,2,31,0.021,1,6,0,10100.0,1,0,1
+HLG-PROP-00541,Western Cape,34,Pensioner,51300.0,13400.0,3.83,Residential,5,2.0,1,16,0.069,0,2,1,0.0,1,1,0
+HLG-PROP-00542,Eastern Cape,34,Self-employed,14000.0,3000.0,4.67,Residential,5,2.0,3,4,0.107,0,2,1,0.0,1,1,0
+HLG-PROP-00543,Mpumalanga,50,Employed,20800.0,3800.0,5.47,Residential,39,1.0,4,1,0.034,0,1,1,0.0,1,0,0
+HLG-PROP-00544,Gauteng,24,Pensioner,31600.0,7600.0,4.16,Residential,19,1.5,2,3,0.011,0,4,0,9400.0,1,0,0
+HLG-PROP-00545,Western Cape,28,Employed,16400.0,6500.0,2.52,Commercial,12,1.0,3,5,0.106,0,0,2,0.0,1,0,1
+HLG-PROP-00546,Western Cape,18,Employed,13100.0,4900.0,2.67,Mixed-use,31,1.5,3,4,0.046,0,0,0,0.0,1,0,0
+HLG-PROP-00547,Gauteng,31,Employed,5100.0,2100.0,2.43,Residential,1,1.5,2,1,0.055,0,0,1,0.0,0,0,0
+HLG-PROP-00548,KwaZulu-Natal,32,Employed,25600.0,5200.0,4.92,Residential,2,0.0,3,4,0.045,0,0,0,0.0,1,0,1
+HLG-PROP-00549,Western Cape,31,Employed,16900.0,5400.0,3.13,Residential,28,0.0,2,4,0.073,0,1,0,0.0,1,0,0
+HLG-PROP-00550,Western Cape,47,Self-employed,10300.0,2500.0,4.12,Residential,18,1.0,2,4,0.028,0,0,0,0.0,0,0,0
+HLG-PROP-00551,Gauteng,45,Employed,19300.0,6000.0,3.22,Residential,1,2.0,2,12,0.017,0,1,0,0.0,1,0,0
+HLG-PROP-00552,Gauteng,37,Self-employed,13100.0,3400.0,3.85,Residential,1,1.0,3,33,0.099,0,0,0,0.0,1,0,0
+HLG-PROP-00553,Limpopo,32,Employed,13500.0,3300.0,4.09,Residential,15,2.0,1,7,0.014,0,0,1,0.0,0,0,1
+HLG-PROP-00554,Gauteng,46,Employed,25100.0,8000.0,3.14,Residential,6,1.0,2,1,0.034,1,2,1,13900.0,1,0,0
+HLG-PROP-00555,Gauteng,36,Employed,8600.0,1900.0,4.53,Residential,8,1.0,2,19,0.053,0,5,0,3000.0,0,0,0
+HLG-PROP-00556,Gauteng,28,Self-employed,32000.0,9400.0,3.4,Commercial,32,2.0,2,12,0.053,1,5,3,26700.0,1,1,0
+HLG-PROP-00557,Western Cape,19,Self-employed,8300.0,2800.0,2.96,Residential,22,1.0,2,2,0.127,0,1,0,0.0,1,0,1
+HLG-PROP-00558,Western Cape,32,Employed,12500.0,2600.0,4.81,Commercial,18,1.0,1,13,0.06,0,1,1,0.0,1,1,0
+HLG-PROP-00559,Western Cape,44,Employed,51800.0,20900.0,2.48,Residential,22,0.0,3,15,0.11,0,3,1,35300.0,1,0,1
+HLG-PROP-00560,Gauteng,59,Employed,33500.0,10100.0,3.32,Residential,11,1.0,2,2,0.111,0,1,0,0.0,1,0,0
+HLG-PROP-00561,Gauteng,37,Unemployed,19000.0,7200.0,2.64,Residential,11,1.0,2,5,0.08,0,4,0,2900.0,1,0,1
+HLG-PROP-00562,Eastern Cape,28,Employed,10700.0,3600.0,2.97,Residential,35,1.0,3,8,0.06,0,1,1,0.0,1,0,0
+HLG-PROP-00563,KwaZulu-Natal,24,Unemployed,13500.0,4700.0,2.87,Residential,1,1.0,3,6,0.021,0,0,0,0.0,0,1,0
+HLG-PROP-00564,KwaZulu-Natal,42,Employed,18700.0,6600.0,2.83,Residential,20,1.0,1,1,0.007,0,0,0,0.0,1,0,0
+HLG-PROP-00565,KwaZulu-Natal,18,Employed,18400.0,7200.0,2.56,Residential,3,0.0,2,26,0.09,1,4,1,14000.0,1,0,0
+HLG-PROP-00566,KwaZulu-Natal,42,Self-employed,17100.0,5600.0,3.05,Mixed-use,19,1.0,2,2,0.022,0,1,0,0.0,1,1,0
+HLG-PROP-00567,Gauteng,44,Employed,17700.0,4400.0,4.02,Residential,1,1.0,2,1,0.086,0,0,2,0.0,1,0,0
+HLG-PROP-00568,Gauteng,40,Employed,16000.0,3300.0,4.85,Residential,84,2.0,3,10,0.076,0,3,1,2300.0,1,0,0
+HLG-PROP-00569,Western Cape,34,Pensioner,8100.0,2600.0,3.12,Commercial,30,1.0,1,42,0.015,1,3,2,7200.0,0,0,1
+HLG-PROP-00570,Gauteng,42,Employed,13500.0,2600.0,5.19,Residential,3,0.0,2,16,0.107,1,4,1,1600.0,0,1,0
+HLG-PROP-00571,Eastern Cape,38,Employed,29800.0,7100.0,4.2,Residential,15,1.0,2,7,0.03,1,5,3,20700.0,1,0,1
+HLG-PROP-00572,Western Cape,28,Employed,8500.0,1700.0,5.0,Commercial,70,2.0,2,7,0.006,1,2,1,2500.0,0,1,1
+HLG-PROP-00573,KwaZulu-Natal,55,Employed,16200.0,5100.0,3.18,Residential,7,1.5,1,12,0.049,0,0,0,0.0,1,0,0
+HLG-PROP-00574,Eastern Cape,32,Unemployed,11500.0,2500.0,4.6,Residential,21,1.5,3,24,0.028,0,1,1,0.0,0,0,1
+HLG-PROP-00575,Western Cape,44,Employed,19100.0,6200.0,3.08,Residential,79,2.0,2,39,0.078,0,0,1,0.0,1,1,0
+HLG-PROP-00576,Limpopo,18,Pensioner,14500.0,5400.0,2.69,Residential,22,1.0,2,2,0.059,1,4,1,13300.0,0,1,0
+HLG-PROP-00577,Western Cape,49,Self-employed,40600.0,15300.0,2.65,Commercial,5,2.0,3,2,0.004,0,1,1,0.0,1,0,0
+HLG-PROP-00578,Eastern Cape,51,Pensioner,23800.0,6100.0,3.9,Residential,25,0.0,1,7,0.025,0,1,2,0.0,1,0,0
+HLG-PROP-00579,Gauteng,36,Unemployed,8700.0,2700.0,3.22,Residential,17,1.5,2,10,0.149,1,2,2,3400.0,1,0,0
+HLG-PROP-00580,Western Cape,42,Student,26000.0,8200.0,3.17,Residential,2,2.0,2,18,0.038,1,2,1,16000.0,1,0,1
+HLG-PROP-00581,Western Cape,42,Self-employed,11800.0,3500.0,3.37,Residential,7,2.0,1,8,0.055,1,3,1,1100.0,1,0,0
+HLG-PROP-00582,Gauteng,30,Employed,13100.0,4400.0,2.98,Residential,1,1.0,2,13,0.012,0,0,2,0.0,0,0,1
+HLG-PROP-00583,Western Cape,41,Employed,21400.0,4900.0,4.37,Residential,4,1.5,1,24,0.008,0,0,1,0.0,1,1,0
+HLG-PROP-00584,Limpopo,28,Self-employed,13700.0,5700.0,2.4,Commercial,9,1.0,3,22,0.058,0,1,1,0.0,0,0,1
+HLG-PROP-00585,KwaZulu-Natal,30,Employed,29400.0,6000.0,4.9,Residential,1,1.0,3,18,0.03,0,1,2,0.0,1,0,1
+HLG-PROP-00586,Gauteng,47,Unemployed,11800.0,4500.0,2.62,Commercial,15,1.0,1,1,0.035,0,3,0,7800.0,1,0,0
+HLG-PROP-00587,Gauteng,46,Employed,12800.0,4100.0,3.12,Residential,5,1.0,1,24,0.053,0,2,1,0.0,0,1,0
+HLG-PROP-00588,Gauteng,29,Unemployed,12500.0,3000.0,4.17,Residential,15,1.5,3,7,0.031,1,3,2,3000.0,1,0,1
+HLG-PROP-00589,Gauteng,29,Employed,13200.0,4700.0,2.81,Residential,21,1.0,2,1,0.057,0,0,0,0.0,0,0,0
+HLG-PROP-00590,Limpopo,30,Pensioner,32900.0,6600.0,4.98,Commercial,14,1.0,2,2,0.148,0,3,1,19800.0,1,0,0
+HLG-PROP-00591,Western Cape,43,Employed,25400.0,9300.0,2.73,Residential,16,1.0,3,5,0.074,1,3,1,8900.0,1,0,0
+HLG-PROP-00592,Gauteng,26,Employed,46100.0,14800.0,3.11,Residential,4,1.5,1,5,0.027,0,4,1,12900.0,1,0,0
+HLG-PROP-00593,Western Cape,40,Unemployed,62700.0,13000.0,4.82,Commercial,76,1.5,4,11,0.009,0,0,1,0.0,1,1,0
+HLG-PROP-00594,Gauteng,43,Unemployed,10200.0,2000.0,5.1,Residential,7,1.5,1,60,0.092,0,0,0,0.0,0,0,0
+HLG-PROP-00595,Gauteng,35,Unemployed,18700.0,6700.0,2.79,Residential,5,1.0,3,3,0.004,0,0,1,0.0,1,0,0
+HLG-PROP-00596,KwaZulu-Natal,46,Pensioner,9400.0,2400.0,3.92,Residential,41,1.5,2,16,0.014,0,2,1,0.0,1,1,1
+HLG-PROP-00597,KwaZulu-Natal,33,Employed,11700.0,4600.0,2.54,Residential,24,1.5,1,17,0.078,0,2,1,0.0,0,0,0
+HLG-PROP-00598,Mpumalanga,34,Unemployed,12700.0,4600.0,2.76,Residential,3,0.0,2,28,0.101,0,2,1,0.0,1,0,0
+HLG-PROP-00599,KwaZulu-Natal,26,Employed,10100.0,3500.0,2.89,Residential,1,1.0,4,6,0.042,1,3,1,9000.0,0,0,1
+HLG-PROP-00600,Western Cape,46,Employed,10100.0,2500.0,4.04,Commercial,7,1.0,2,12,0.082,0,2,0,0.0,1,0,1
+HLG-PROP-00601,KwaZulu-Natal,28,Employed,16600.0,5800.0,2.86,Residential,69,1.0,1,3,0.026,1,3,1,10100.0,1,0,1
+HLG-PROP-00602,Limpopo,39,Employed,9200.0,3700.0,2.49,Residential,28,1.0,4,5,0.011,0,2,1,0.0,0,1,1
+HLG-PROP-00603,KwaZulu-Natal,35,Self-employed,28600.0,5800.0,4.93,Mixed-use,13,1.0,1,3,0.055,1,1,0,14800.0,0,1,1
+HLG-PROP-00604,Mpumalanga,25,Unemployed,10900.0,2800.0,3.89,Residential,1,0.0,1,16,0.122,0,1,1,0.0,1,0,0
+HLG-PROP-00605,Eastern Cape,30,Employed,84400.0,19900.0,4.24,Residential,8,0.0,1,28,0.055,0,0,2,0.0,0,0,0
+HLG-PROP-00606,Eastern Cape,50,Pensioner,14000.0,3800.0,3.68,Residential,6,1.0,3,10,0.074,1,2,1,1600.0,0,0,1
+HLG-PROP-00607,Gauteng,38,Employed,18700.0,6700.0,2.79,Residential,53,1.5,1,2,0.149,1,1,2,18700.0,1,1,0
+HLG-PROP-00608,KwaZulu-Natal,26,Employed,8800.0,2600.0,3.38,Residential,1,1.0,1,18,0.023,0,1,0,0.0,1,0,0
+HLG-PROP-00609,Western Cape,39,Self-employed,46000.0,14600.0,3.15,Mixed-use,1,1.0,4,18,0.02,0,2,0,0.0,1,0,0
+HLG-PROP-00610,Western Cape,35,Employed,33300.0,8500.0,3.92,Commercial,20,1.5,3,1,0.06,0,0,2,0.0,1,0,0
+HLG-PROP-00611,KwaZulu-Natal,71,Employed,21200.0,4500.0,4.71,Residential,2,1.0,2,33,0.046,0,1,1,0.0,1,0,0
+HLG-PROP-00612,Mpumalanga,39,Self-employed,8600.0,2100.0,4.1,Residential,9,1.0,2,7,0.056,1,3,1,3900.0,1,0,0
+HLG-PROP-00613,Mpumalanga,32,Employed,20200.0,7800.0,2.59,Commercial,2,1.0,2,0,0.029,0,2,0,0.0,0,0,0
+HLG-PROP-00614,Gauteng,50,Employed,9700.0,3100.0,3.13,Residential,4,1.0,2,18,0.005,0,3,0,7400.0,1,0,0
+HLG-PROP-00615,KwaZulu-Natal,18,Unemployed,40200.0,10900.0,3.69,Commercial,7,1.0,2,2,0.029,0,0,1,0.0,1,0,1
+HLG-PROP-00616,KwaZulu-Natal,37,Employed,28100.0,10400.0,2.7,Residential,17,1.0,3,34,0.03,0,1,0,0.0,1,0,0
+HLG-PROP-00617,Gauteng,56,Unemployed,19000.0,3700.0,5.14,Residential,24,1.0,3,2,0.112,0,2,1,0.0,0,0,1
+HLG-PROP-00618,Gauteng,35,Unemployed,4700.0,1500.0,3.13,Commercial,15,1.0,2,11,0.046,0,1,0,0.0,1,0,0
+HLG-PROP-00619,Gauteng,19,Employed,10500.0,2500.0,4.2,Residential,1,2.0,1,19,0.15,1,4,1,6500.0,1,0,1
+HLG-PROP-00620,KwaZulu-Natal,32,Employed,26300.0,11000.0,2.39,Residential,9,1.0,2,1,0.11,0,2,0,0.0,0,0,0
+HLG-PROP-00621,Western Cape,51,Employed,35100.0,12300.0,2.85,Commercial,3,1.0,3,33,0.066,0,1,0,0.0,1,0,0
+HLG-PROP-00622,Mpumalanga,40,Self-employed,33100.0,10900.0,3.04,Residential,3,1.0,3,22,0.065,0,4,0,30200.0,0,0,1
+HLG-PROP-00623,Western Cape,28,Employed,7500.0,1500.0,5.0,Residential,11,1.5,3,1,0.14,0,1,0,0.0,1,0,0
+HLG-PROP-00624,Mpumalanga,29,Pensioner,21200.0,4800.0,4.42,Residential,24,1.5,4,35,0.024,1,2,0,5600.0,1,0,0
+HLG-PROP-00625,Western Cape,30,Employed,31500.0,10500.0,3.0,Residential,4,1.5,3,4,0.069,0,0,2,0.0,0,0,0
+HLG-PROP-00626,Eastern Cape,40,Self-employed,7200.0,2000.0,3.6,Residential,27,1.0,4,22,0.096,0,0,1,0.0,1,1,0
+HLG-PROP-00627,Gauteng,49,Employed,17900.0,7200.0,2.49,Residential,24,1.0,3,32,0.052,0,0,2,0.0,0,0,0
+HLG-PROP-00628,Western Cape,47,Employed,20900.0,7600.0,2.75,Residential,47,1.5,2,11,0.04,0,0,1,0.0,1,0,0
+HLG-PROP-00629,Eastern Cape,41,Employed,15300.0,4400.0,3.48,Commercial,35,1.0,3,1,0.088,0,0,0,0.0,1,0,0
+HLG-PROP-00630,Limpopo,23,Self-employed,6500.0,2300.0,2.83,Residential,13,2.0,1,27,0.079,0,2,1,0.0,1,1,0
+HLG-PROP-00631,Eastern Cape,23,Pensioner,15000.0,6200.0,2.42,Residential,4,1.0,1,49,0.092,0,3,1,12500.0,0,0,1
+HLG-PROP-00632,Gauteng,41,Employed,15000.0,4400.0,3.41,Residential,21,1.0,2,7,0.068,0,1,0,0.0,1,1,1
+HLG-PROP-00633,Gauteng,23,Employed,16600.0,5500.0,3.02,Commercial,55,1.0,2,6,0.068,1,0,4,1700.0,1,0,1
+HLG-PROP-00634,Gauteng,34,Employed,13200.0,5300.0,2.49,Residential,37,1.0,3,2,0.065,0,3,1,12900.0,1,0,1
+HLG-PROP-00635,Gauteng,39,Employed,14100.0,3400.0,4.15,Commercial,7,1.5,2,19,0.062,1,3,0,6000.0,1,0,1
+HLG-PROP-00636,KwaZulu-Natal,25,Student,17600.0,6900.0,2.55,Residential,65,1.0,1,11,0.066,0,0,1,0.0,1,0,0
+HLG-PROP-00637,KwaZulu-Natal,26,Student,23000.0,4700.0,4.89,Residential,5,1.0,4,2,0.035,0,1,0,0.0,1,0,0
+HLG-PROP-00638,KwaZulu-Natal,35,Student,15200.0,5100.0,2.98,Mixed-use,14,1.0,2,3,0.017,1,2,2,4500.0,1,0,1
+HLG-PROP-00639,Eastern Cape,41,Employed,14400.0,5300.0,2.72,Commercial,12,2.0,2,4,0.094,0,3,0,11600.0,1,0,0
+HLG-PROP-00640,KwaZulu-Natal,47,Employed,18900.0,6200.0,3.05,Residential,35,1.0,2,0,0.101,1,4,0,13600.0,0,0,0
+HLG-PROP-00641,Eastern Cape,42,Unemployed,6300.0,1900.0,3.32,Residential,11,2.0,1,9,0.06,0,0,2,0.0,1,0,1
+HLG-PROP-00642,Gauteng,37,Employed,23400.0,7700.0,3.04,Residential,24,2.0,4,1,0.031,0,3,1,16700.0,1,1,1
+HLG-PROP-00643,Gauteng,29,Self-employed,18000.0,3900.0,4.62,Residential,9,1.0,2,13,0.077,0,5,1,3400.0,1,0,0
+HLG-PROP-00644,KwaZulu-Natal,25,Employed,18400.0,4300.0,4.28,Commercial,4,2.0,4,5,0.134,0,1,0,0.0,1,1,0
+HLG-PROP-00645,Eastern Cape,31,Employed,30500.0,7500.0,4.07,Commercial,29,2.0,2,3,0.005,0,1,2,0.0,1,1,0
+HLG-PROP-00646,Gauteng,40,Student,6100.0,2000.0,3.05,Residential,13,1.0,3,8,0.034,0,1,0,0.0,0,1,0
+HLG-PROP-00647,Western Cape,39,Employed,6100.0,1700.0,3.59,Residential,29,1.0,1,1,0.022,0,0,1,0.0,1,0,0
+HLG-PROP-00648,KwaZulu-Natal,18,Pensioner,20900.0,5000.0,4.18,Residential,14,1.0,2,3,0.017,0,0,1,0.0,1,0,0
+HLG-PROP-00649,Gauteng,28,Employed,17900.0,7000.0,2.56,Residential,8,1.0,2,2,0.089,1,4,0,17100.0,0,1,1
+HLG-PROP-00650,Western Cape,48,Employed,19800.0,5300.0,3.74,Commercial,9,0.0,2,25,0.106,0,1,0,0.0,0,0,0
+HLG-PROP-00651,Limpopo,37,Employed,14000.0,4000.0,3.5,Residential,84,1.5,4,23,0.038,1,4,0,5600.0,0,0,0
+HLG-PROP-00652,KwaZulu-Natal,22,Employed,25900.0,7200.0,3.6,Residential,39,1.0,3,5,0.014,0,0,0,0.0,1,0,0
+HLG-PROP-00653,Gauteng,60,Employed,30100.0,6700.0,4.49,Residential,35,1.0,2,1,0.058,0,1,1,0.0,1,0,0
+HLG-PROP-00654,Eastern Cape,36,Employed,23500.0,8400.0,2.8,Mixed-use,26,0.0,3,15,0.082,0,2,0,0.0,0,0,1
+HLG-PROP-00655,Gauteng,40,Self-employed,15600.0,4500.0,3.47,Residential,3,1.5,1,7,0.039,1,1,2,13000.0,1,0,0
+HLG-PROP-00656,Eastern Cape,40,Student,5600.0,1500.0,3.73,Residential,19,1.0,4,4,0.069,0,1,0,0.0,1,0,0
+HLG-PROP-00657,Gauteng,32,Employed,27500.0,11300.0,2.43,Residential,13,1.0,2,2,0.047,1,4,1,5800.0,1,1,1
+HLG-PROP-00658,Western Cape,29,Employed,35200.0,13200.0,2.67,Residential,17,1.0,1,4,0.093,0,1,1,0.0,1,0,0
+HLG-PROP-00659,Western Cape,57,Employed,25700.0,9100.0,2.82,Residential,10,1.0,2,33,0.094,0,3,2,9300.0,1,0,1
+HLG-PROP-00660,Gauteng,46,Unemployed,11100.0,4300.0,2.58,Residential,36,1.0,1,12,0.099,0,0,1,0.0,1,0,0
+HLG-PROP-00661,Limpopo,44,Self-employed,26100.0,10400.0,2.51,Residential,25,2.0,4,9,0.087,1,3,0,12200.0,1,0,1
+HLG-PROP-00662,Gauteng,42,Employed,28900.0,7500.0,3.85,Residential,18,1.0,2,10,0.136,0,2,0,0.0,1,0,0
+HLG-PROP-00663,Gauteng,26,Employed,42400.0,13800.0,3.07,Commercial,9,1.5,1,1,0.057,1,1,4,12400.0,1,0,1
+HLG-PROP-00664,Gauteng,49,Employed,11100.0,3600.0,3.08,Residential,11,0.0,3,23,0.05,0,2,0,0.0,1,1,0
+HLG-PROP-00665,KwaZulu-Natal,28,Employed,15900.0,3900.0,4.08,Residential,17,1.5,2,7,0.045,1,1,4,5500.0,1,0,0
+HLG-PROP-00666,Eastern Cape,39,Employed,27100.0,6300.0,4.3,Residential,1,1.0,1,19,0.045,0,1,1,0.0,1,0,0
+HLG-PROP-00667,Mpumalanga,20,Pensioner,18600.0,3900.0,4.77,Commercial,13,1.0,3,6,0.132,0,1,3,0.0,0,0,0
+HLG-PROP-00668,Gauteng,18,Employed,9700.0,3300.0,2.94,Commercial,24,1.0,1,8,0.059,0,0,0,0.0,0,0,1
+HLG-PROP-00669,Western Cape,39,Employed,22600.0,8300.0,2.72,Commercial,29,1.0,3,8,0.09,1,1,4,13700.0,0,0,0
+HLG-PROP-00670,Gauteng,28,Employed,24700.0,9000.0,2.74,Residential,10,1.0,2,0,0.036,0,3,1,12900.0,0,0,1
+HLG-PROP-00671,Western Cape,18,Self-employed,18900.0,4800.0,3.94,Residential,9,1.0,2,5,0.094,0,4,0,13900.0,1,1,0
+HLG-PROP-00672,Mpumalanga,41,Employed,20300.0,4700.0,4.32,Residential,69,1.0,2,1,0.071,0,3,1,2300.0,0,0,0
+HLG-PROP-00673,KwaZulu-Natal,57,Employed,15600.0,4500.0,3.47,Residential,3,2.0,2,43,0.03,0,2,0,0.0,1,1,0
+HLG-PROP-00674,Western Cape,50,Employed,40600.0,12600.0,3.22,Residential,11,1.0,2,7,0.105,0,0,1,0.0,1,1,0
+HLG-PROP-00675,Western Cape,33,Self-employed,11000.0,4400.0,2.5,Residential,11,2.0,2,17,0.019,0,1,1,0.0,1,0,0
+HLG-PROP-00676,Limpopo,36,Employed,13000.0,5100.0,2.55,Residential,19,1.0,3,15,0.021,0,3,1,9100.0,1,0,0
+HLG-PROP-00677,Western Cape,45,Student,18100.0,7200.0,2.51,Residential,16,1.0,2,9,0.099,0,1,1,0.0,0,0,1
+HLG-PROP-00678,Gauteng,47,Employed,29200.0,11200.0,2.61,Residential,16,1.0,3,19,0.037,0,0,0,0.0,0,0,0
+HLG-PROP-00679,Gauteng,33,Employed,7900.0,3300.0,2.39,Residential,8,1.0,1,21,0.068,0,1,0,0.0,1,1,0
+HLG-PROP-00680,Gauteng,36,Pensioner,8800.0,2600.0,3.38,Commercial,26,1.0,4,12,0.022,1,0,0,2600.0,0,0,1
+HLG-PROP-00681,Gauteng,39,Unemployed,5900.0,1500.0,3.93,Residential,29,2.0,1,2,0.023,0,2,0,0.0,1,0,1
+HLG-PROP-00682,Gauteng,42,Employed,18300.0,3700.0,4.95,Commercial,28,1.5,3,6,0.041,0,3,0,3300.0,0,0,0
+HLG-PROP-00683,Western Cape,35,Unemployed,9700.0,2700.0,3.59,Residential,11,1.0,2,4,0.024,0,0,0,0.0,1,0,0
+HLG-PROP-00684,KwaZulu-Natal,35,Employed,14600.0,3500.0,4.17,Commercial,16,1.0,1,40,0.027,0,0,1,0.0,0,1,0
+HLG-PROP-00685,Gauteng,50,Employed,25900.0,5700.0,4.54,Commercial,5,1.0,2,2,0.058,0,1,0,0.0,1,0,0
+HLG-PROP-00686,Western Cape,48,Unemployed,12600.0,5200.0,2.42,Residential,16,1.0,4,12,0.117,1,3,1,9400.0,0,0,0
+HLG-PROP-00687,Mpumalanga,41,Unemployed,20400.0,4600.0,4.43,Mixed-use,16,1.0,3,20,0.042,0,1,1,0.0,1,0,0
+HLG-PROP-00688,KwaZulu-Natal,53,Employed,15300.0,6300.0,2.43,Residential,10,1.0,3,4,0.032,0,0,1,0.0,0,0,0
+HLG-PROP-00689,Western Cape,32,Self-employed,26100.0,9500.0,2.75,Residential,61,1.0,2,0,0.074,1,2,2,28100.0,0,0,0
+HLG-PROP-00690,Gauteng,52,Employed,23400.0,7800.0,3.0,Commercial,5,1.0,2,4,0.058,0,1,0,0.0,0,0,0
+HLG-PROP-00691,Limpopo,41,Employed,12300.0,4200.0,2.93,Residential,1,1.5,2,7,0.052,0,1,1,0.0,1,0,0
+HLG-PROP-00692,Gauteng,69,Pensioner,16400.0,4300.0,3.81,Residential,57,0.0,3,3,0.03,0,1,2,0.0,1,1,0
+HLG-PROP-00693,Gauteng,24,Employed,32000.0,10700.0,2.99,Residential,35,1.0,2,7,0.042,0,1,2,0.0,1,0,0
+HLG-PROP-00694,Limpopo,29,Self-employed,22300.0,5000.0,4.46,Residential,3,2.0,3,14,0.083,0,0,0,0.0,1,0,0
+HLG-PROP-00695,Western Cape,40,Self-employed,8300.0,3400.0,2.44,Residential,10,2.0,3,19,0.052,0,1,2,0.0,1,0,1
+HLG-PROP-00696,KwaZulu-Natal,40,Self-employed,25800.0,6500.0,3.97,Residential,3,1.0,2,1,0.017,0,1,0,0.0,0,0,0
+HLG-PROP-00697,Western Cape,56,Employed,9900.0,2400.0,4.12,Residential,16,1.0,3,13,0.102,0,2,0,0.0,1,0,0
+HLG-PROP-00698,KwaZulu-Natal,29,Pensioner,39100.0,13700.0,2.85,Residential,3,1.5,2,8,0.065,0,2,1,0.0,1,0,0
+HLG-PROP-00699,Gauteng,45,Self-employed,31600.0,10700.0,2.95,Residential,17,0.0,1,11,0.03,0,1,0,0.0,0,0,0
+HLG-PROP-00700,Gauteng,48,Self-employed,21100.0,6100.0,3.46,Residential,7,1.0,2,5,0.04,0,1,0,0.0,0,0,0
+HLG-PROP-00701,Gauteng,43,Employed,19600.0,6500.0,3.02,Residential,48,0.0,2,40,0.094,0,2,2,0.0,1,0,0
+HLG-PROP-00702,Gauteng,26,Employed,16000.0,3500.0,4.57,Residential,11,1.0,2,1,0.025,0,0,1,0.0,0,0,0
+HLG-PROP-00703,Eastern Cape,50,Employed,26100.0,8900.0,2.93,Residential,18,2.0,3,3,0.053,1,1,4,25500.0,0,0,1
+HLG-PROP-00704,Gauteng,48,Employed,14700.0,3600.0,4.08,Commercial,6,1.5,3,5,0.084,0,1,2,0.0,1,0,1
+HLG-PROP-00705,Western Cape,42,Employed,20500.0,5000.0,4.1,Commercial,11,2.0,2,9,0.055,0,2,0,0.0,0,1,1
+HLG-PROP-00706,Eastern Cape,38,Self-employed,29100.0,6400.0,4.55,Residential,1,1.5,4,39,0.052,0,0,1,0.0,1,0,0
+HLG-PROP-00707,Eastern Cape,38,Student,13200.0,3400.0,3.88,Residential,6,1.0,3,3,0.026,0,1,1,0.0,1,0,0
+HLG-PROP-00708,Western Cape,35,Employed,12800.0,3300.0,3.88,Commercial,15,1.5,1,7,0.066,0,1,3,0.0,1,0,0
+HLG-PROP-00709,Western Cape,42,Employed,9300.0,2700.0,3.44,Commercial,5,1.5,2,16,0.06,0,2,2,0.0,1,0,0
+HLG-PROP-00710,Mpumalanga,36,Self-employed,10000.0,2300.0,4.35,Residential,3,1.0,4,1,0.01,0,1,1,0.0,1,0,0
+HLG-PROP-00711,KwaZulu-Natal,28,Employed,6600.0,1500.0,4.4,Residential,1,1.0,2,9,0.075,1,2,1,3800.0,1,0,1
+HLG-PROP-00712,Eastern Cape,26,Student,26900.0,8300.0,3.24,Residential,9,1.0,2,22,0.109,0,4,0,15100.0,1,1,0
+HLG-PROP-00713,Limpopo,28,Employed,48700.0,10300.0,4.73,Residential,37,1.0,4,20,0.117,0,1,1,0.0,1,0,0
+HLG-PROP-00714,Eastern Cape,38,Employed,39400.0,13600.0,2.9,Commercial,22,1.0,3,7,0.043,0,1,1,0.0,1,0,0
+HLG-PROP-00715,Gauteng,36,Employed,7400.0,3000.0,2.47,Residential,62,1.0,3,23,0.042,0,2,0,0.0,1,0,0
+HLG-PROP-00716,Western Cape,38,Pensioner,26800.0,7600.0,3.53,Residential,22,1.0,3,2,0.096,0,0,1,0.0,1,0,0
+HLG-PROP-00717,Gauteng,41,Employed,39400.0,15600.0,2.53,Residential,8,1.0,1,0,0.052,0,0,2,0.0,0,0,0
+HLG-PROP-00718,KwaZulu-Natal,30,Self-employed,14000.0,2900.0,4.83,Commercial,35,1.0,3,6,0.036,1,5,1,6600.0,0,1,0
+HLG-PROP-00719,Mpumalanga,51,Employed,19000.0,3600.0,5.28,Residential,25,1.0,3,1,0.137,1,1,1,6400.0,1,0,0
+HLG-PROP-00720,Western Cape,33,Employed,6000.0,2100.0,2.86,Commercial,11,1.0,2,7,0.013,1,1,2,2100.0,1,1,0
+HLG-PROP-00721,Western Cape,32,Student,20800.0,7500.0,2.77,Residential,91,2.0,1,4,0.107,0,4,2,13300.0,1,0,0
+HLG-PROP-00722,Gauteng,41,Employed,10000.0,3800.0,2.63,Residential,55,1.0,1,40,0.036,0,3,1,10200.0,1,0,0
+HLG-PROP-00723,Mpumalanga,18,Employed,20100.0,3900.0,5.15,Residential,2,1.0,3,2,0.073,0,2,1,0.0,0,0,0
+HLG-PROP-00724,Gauteng,28,Employed,7600.0,2800.0,2.71,Residential,56,0.0,3,6,0.048,0,2,1,0.0,1,0,0
+HLG-PROP-00725,Gauteng,46,Student,24300.0,6600.0,3.68,Mixed-use,15,1.5,3,14,0.079,0,0,1,0.0,1,0,0
+HLG-PROP-00726,Gauteng,19,Employed,31600.0,8000.0,3.95,Residential,18,1.0,2,5,0.054,1,3,2,16100.0,1,0,0
+HLG-PROP-00727,Gauteng,47,Employed,11700.0,2600.0,4.5,Residential,26,1.0,3,27,0.047,0,2,1,0.0,1,0,0
+HLG-PROP-00728,Western Cape,51,Pensioner,9600.0,4000.0,2.4,Residential,3,1.0,1,29,0.061,0,0,1,0.0,1,0,1
+HLG-PROP-00729,Western Cape,32,Self-employed,5500.0,1500.0,3.67,Residential,13,1.5,4,7,0.068,0,1,1,0.0,1,0,0
+HLG-PROP-00730,Gauteng,39,Student,15500.0,5900.0,2.63,Residential,3,2.0,2,2,0.037,0,2,0,0.0,1,0,0
+HLG-PROP-00731,Gauteng,47,Unemployed,13100.0,4400.0,2.98,Commercial,10,1.0,3,30,0.04,0,2,1,0.0,0,0,1
+HLG-PROP-00732,Gauteng,31,Self-employed,7700.0,2700.0,2.85,Residential,2,1.0,2,6,0.101,0,4,1,1300.0,1,0,1
+HLG-PROP-00733,Western Cape,45,Employed,23100.0,8100.0,2.85,Residential,11,1.0,1,12,0.034,0,1,0,0.0,0,0,0
+HLG-PROP-00734,Gauteng,29,Employed,14100.0,5400.0,2.61,Residential,4,0.0,1,3,0.045,0,1,1,0.0,0,0,0
+HLG-PROP-00735,KwaZulu-Natal,31,Self-employed,10000.0,2200.0,4.55,Residential,13,1.5,3,35,0.081,1,1,1,6400.0,1,0,0
+HLG-PROP-00736,Gauteng,28,Self-employed,13300.0,2400.0,5.54,Residential,19,2.0,1,10,0.088,0,2,0,0.0,1,0,0
+HLG-PROP-00737,Gauteng,39,Pensioner,32400.0,10500.0,3.09,Residential,51,2.0,3,60,0.108,0,1,0,0.0,1,0,0
+HLG-PROP-00738,Western Cape,48,Self-employed,25100.0,6600.0,3.8,Residential,16,1.5,2,1,0.031,0,2,0,0.0,1,0,1
+HLG-PROP-00739,Western Cape,34,Employed,16800.0,3500.0,4.8,Residential,20,1.0,2,5,0.056,0,2,1,0.0,1,0,0
+HLG-PROP-00740,Gauteng,23,Employed,25300.0,5700.0,4.44,Commercial,1,2.0,2,21,0.071,0,1,2,0.0,1,1,0
+HLG-PROP-00741,Gauteng,25,Self-employed,9500.0,2500.0,3.8,Commercial,17,1.0,1,1,0.086,0,1,1,0.0,1,0,0
+HLG-PROP-00742,Eastern Cape,40,Employed,18300.0,3600.0,5.08,Residential,10,1.0,2,0,0.02,0,1,1,0.0,1,0,0
+HLG-PROP-00743,Gauteng,54,Unemployed,19500.0,3800.0,5.13,Residential,16,1.5,2,12,0.017,0,1,1,0.0,1,0,0
+HLG-PROP-00744,Western Cape,40,Self-employed,13900.0,5600.0,2.48,Residential,5,0.0,2,1,0.018,0,1,0,0.0,1,0,0
+HLG-PROP-00745,Western Cape,32,Employed,22900.0,5800.0,3.95,Residential,10,1.5,3,19,0.079,0,1,0,0.0,1,1,0
+HLG-PROP-00746,Gauteng,44,Self-employed,11700.0,4900.0,2.39,Residential,38,2.0,2,30,0.071,0,1,0,0.0,1,0,0
+HLG-PROP-00747,Western Cape,34,Self-employed,23800.0,9800.0,2.43,Residential,17,1.5,2,9,0.057,1,4,2,22000.0,0,0,1
+HLG-PROP-00748,Eastern Cape,32,Student,24400.0,5200.0,4.69,Commercial,30,1.5,3,2,0.015,0,2,2,0.0,1,0,0
+HLG-PROP-00749,Eastern Cape,26,Employed,3600.0,1500.0,2.4,Residential,13,1.0,1,8,0.141,0,1,0,0.0,1,1,0
+HLG-PROP-00750,Gauteng,50,Self-employed,34600.0,11200.0,3.09,Residential,3,0.0,2,12,0.063,0,1,0,0.0,0,0,0
+HLG-PROP-00751,Gauteng,18,Employed,3500.0,1500.0,2.33,Residential,1,1.5,1,37,0.054,0,3,1,4300.0,1,0,0
+HLG-PROP-00752,Gauteng,44,Employed,12800.0,2600.0,4.92,Residential,12,1.0,1,2,0.07,0,1,1,0.0,0,0,0
+HLG-PROP-00753,Western Cape,31,Employed,31600.0,7100.0,4.45,Residential,15,2.0,1,0,0.051,0,1,0,0.0,1,1,0
+HLG-PROP-00754,KwaZulu-Natal,32,Student,15100.0,3000.0,5.03,Residential,7,1.0,2,2,0.033,0,0,0,0.0,1,0,0
+HLG-PROP-00755,Gauteng,53,Student,8000.0,2600.0,3.08,Residential,14,1.0,1,6,0.026,1,0,1,2100.0,0,0,1
+HLG-PROP-00756,Gauteng,29,Employed,9900.0,4100.0,2.41,Commercial,28,1.0,3,1,0.08,0,1,1,0.0,1,1,0
+HLG-PROP-00757,Limpopo,29,Self-employed,31700.0,10800.0,2.94,Commercial,10,1.5,3,4,0.052,1,2,0,26300.0,1,0,0
+HLG-PROP-00758,Gauteng,35,Employed,6300.0,2200.0,2.86,Residential,22,1.5,1,5,0.073,1,1,2,4300.0,1,0,0
+HLG-PROP-00759,Western Cape,40,Self-employed,33500.0,13900.0,2.41,Mixed-use,56,2.0,2,2,0.087,0,0,1,0.0,1,0,0
+HLG-PROP-00760,KwaZulu-Natal,32,Employed,17500.0,6000.0,2.92,Residential,32,1.0,1,6,0.086,0,0,1,0.0,0,0,0
+HLG-PROP-00761,Gauteng,20,Self-employed,9300.0,1800.0,5.17,Commercial,9,1.0,1,4,0.103,0,2,1,0.0,0,0,1
+HLG-PROP-00762,Gauteng,27,Employed,13100.0,5100.0,2.57,Residential,5,0.0,4,2,0.063,1,5,2,11800.0,1,0,1
+HLG-PROP-00763,Gauteng,49,Self-employed,10300.0,2800.0,3.68,Residential,14,1.0,2,6,0.076,0,1,3,0.0,1,0,0
+HLG-PROP-00764,Limpopo,37,Employed,29000.0,5300.0,5.47,Residential,36,1.0,1,15,0.12,0,2,0,0.0,1,0,0
+HLG-PROP-00765,Gauteng,41,Self-employed,26900.0,8100.0,3.32,Residential,20,1.0,3,12,0.035,0,3,2,23200.0,0,0,1
+HLG-PROP-00766,Gauteng,33,Self-employed,7000.0,2800.0,2.5,Residential,49,1.0,4,11,0.022,1,3,0,7500.0,1,0,1
+HLG-PROP-00767,Gauteng,29,Employed,14400.0,3500.0,4.11,Residential,51,1.0,2,33,0.094,0,3,0,9400.0,1,0,0
+HLG-PROP-00768,Gauteng,53,Employed,11200.0,3300.0,3.39,Residential,12,1.0,3,1,0.092,0,1,0,0.0,1,1,0
+HLG-PROP-00769,KwaZulu-Natal,34,Unemployed,36700.0,8100.0,4.53,Residential,28,1.5,3,6,0.012,0,0,1,0.0,0,0,0
+HLG-PROP-00770,Gauteng,32,Self-employed,8600.0,1700.0,5.06,Residential,12,1.0,3,2,0.046,0,1,0,0.0,1,0,0
+HLG-PROP-00771,Western Cape,47,Employed,43500.0,8700.0,5.0,Mixed-use,1,1.0,2,26,0.056,1,1,3,9300.0,1,0,1
+HLG-PROP-00772,Western Cape,29,Employed,17700.0,6300.0,2.81,Residential,101,1.5,3,20,0.099,1,4,0,16300.0,0,1,0
+HLG-PROP-00773,Eastern Cape,30,Employed,9500.0,3700.0,2.57,Mixed-use,16,1.5,2,25,0.065,0,1,0,0.0,1,1,1
+HLG-PROP-00774,Gauteng,36,Self-employed,12400.0,2700.0,4.59,Residential,12,1.5,2,7,0.028,0,2,1,0.0,1,0,1
+HLG-PROP-00775,Eastern Cape,36,Self-employed,11600.0,2900.0,4.0,Residential,2,1.0,1,6,0.11,1,1,2,5100.0,0,0,1
+HLG-PROP-00776,KwaZulu-Natal,39,Employed,8900.0,2000.0,4.45,Residential,5,1.0,2,5,0.096,0,0,1,0.0,0,0,0
+HLG-PROP-00777,Gauteng,57,Self-employed,19000.0,3500.0,5.43,Residential,6,2.0,1,11,0.019,0,1,2,0.0,1,0,0
+HLG-PROP-00778,KwaZulu-Natal,39,Unemployed,9200.0,2900.0,3.17,Residential,22,1.0,1,12,0.143,0,0,1,0.0,0,0,0
+HLG-PROP-00779,Eastern Cape,18,Unemployed,5400.0,1900.0,2.84,Commercial,38,1.0,2,15,0.074,0,3,1,5300.0,0,0,1
+HLG-PROP-00780,Gauteng,39,Employed,14600.0,4900.0,2.98,Residential,1,2.0,4,4,0.095,1,1,1,7000.0,1,0,1
+HLG-PROP-00781,Limpopo,36,Employed,6700.0,1800.0,3.72,Commercial,18,1.0,1,23,0.067,0,0,1,0.0,1,0,0
+HLG-PROP-00782,Western Cape,36,Employed,11900.0,3700.0,3.22,Residential,2,1.5,2,26,0.067,0,3,1,2000.0,1,1,0
+HLG-PROP-00783,KwaZulu-Natal,38,Employed,10900.0,2200.0,4.95,Residential,7,2.0,3,3,0.078,0,2,1,0.0,1,0,1
+HLG-PROP-00784,Mpumalanga,36,Employed,11100.0,2400.0,4.62,Residential,94,1.0,2,9,0.086,0,1,0,0.0,1,1,0
+HLG-PROP-00785,Gauteng,35,Employed,54100.0,21800.0,2.48,Mixed-use,18,1.5,3,13,0.102,1,0,1,43100.0,1,0,1
+HLG-PROP-00786,Eastern Cape,42,Employed,18600.0,6700.0,2.78,Residential,13,1.0,2,9,0.065,0,2,1,0.0,0,0,0
+HLG-PROP-00787,Gauteng,31,Self-employed,20600.0,8300.0,2.48,Residential,39,2.0,3,56,0.061,0,2,0,0.0,0,1,0
+HLG-PROP-00788,Eastern Cape,27,Employed,6800.0,2700.0,2.52,Residential,22,2.0,1,24,0.038,0,2,1,0.0,1,0,0
+HLG-PROP-00789,KwaZulu-Natal,66,Self-employed,12600.0,4200.0,3.0,Residential,5,2.0,2,5,0.019,0,1,2,0.0,1,0,0
+HLG-PROP-00790,Gauteng,29,Employed,20300.0,8200.0,2.48,Mixed-use,15,0.0,3,4,0.091,0,2,3,0.0,1,0,1
+HLG-PROP-00791,Western Cape,37,Self-employed,10200.0,2900.0,3.52,Commercial,15,1.5,1,3,0.076,0,1,2,0.0,1,1,0
+HLG-PROP-00792,Gauteng,21,Employed,29700.0,5400.0,5.5,Residential,16,2.0,1,3,0.103,0,2,0,0.0,1,0,0
+HLG-PROP-00793,Gauteng,37,Unemployed,9300.0,1800.0,5.17,Mixed-use,7,1.0,2,1,0.124,1,4,0,4500.0,1,0,1
+HLG-PROP-00794,Gauteng,27,Unemployed,15400.0,3200.0,4.81,Commercial,19,1.0,3,18,0.038,0,0,3,0.0,1,0,1
+HLG-PROP-00795,Gauteng,32,Employed,13000.0,2600.0,5.0,Residential,10,0.0,2,1,0.014,0,0,0,0.0,0,0,0
+HLG-PROP-00796,Gauteng,46,Self-employed,19700.0,5200.0,3.79,Residential,45,2.0,3,2,0.041,0,1,1,0.0,1,0,0
+HLG-PROP-00797,Gauteng,41,Employed,12700.0,4400.0,2.89,Residential,6,0.0,3,24,0.031,0,0,0,0.0,0,1,0
+HLG-PROP-00798,KwaZulu-Natal,42,Self-employed,15500.0,5700.0,2.72,Residential,20,1.0,1,6,0.125,0,1,0,0.0,1,0,0
+HLG-PROP-00799,KwaZulu-Natal,18,Employed,15800.0,5100.0,3.1,Residential,19,2.0,4,19,0.053,1,2,3,6000.0,0,0,0
+HLG-PROP-00800,KwaZulu-Natal,54,Employed,12000.0,2600.0,4.62,Residential,8,2.0,3,10,0.187,1,3,1,3800.0,1,0,0
+HLG-PROP-00801,Gauteng,24,Employed,23500.0,8400.0,2.8,Mixed-use,4,2.0,2,2,0.069,0,1,0,0.0,1,1,0
+HLG-PROP-00802,Limpopo,51,Student,20500.0,5400.0,3.8,Mixed-use,2,1.0,2,5,0.079,1,2,1,9700.0,1,0,1
+HLG-PROP-00803,Western Cape,46,Employed,17100.0,3100.0,5.52,Residential,18,1.0,2,7,0.088,0,2,0,0.0,1,0,0
+HLG-PROP-00804,Gauteng,42,Self-employed,14200.0,3500.0,4.06,Residential,10,1.0,4,17,0.009,0,1,1,0.0,0,0,1
+HLG-PROP-00805,Gauteng,27,Employed,27900.0,7200.0,3.88,Residential,11,1.0,2,2,0.003,0,3,2,5600.0,1,0,1
+HLG-PROP-00806,KwaZulu-Natal,38,Employed,15800.0,3900.0,4.05,Residential,9,2.0,2,32,0.028,0,1,0,0.0,1,0,0
+HLG-PROP-00807,Gauteng,31,Employed,15200.0,5700.0,2.67,Residential,2,1.0,4,4,0.069,0,1,0,0.0,1,0,0
+HLG-PROP-00808,Western Cape,36,Student,19100.0,6900.0,2.77,Residential,11,1.0,3,14,0.051,1,2,2,20500.0,1,0,1
+HLG-PROP-00809,Mpumalanga,34,Unemployed,45800.0,15900.0,2.88,Residential,1,0.0,1,11,0.034,0,2,0,0.0,1,0,1
+HLG-PROP-00810,Gauteng,18,Employed,8600.0,1800.0,4.78,Residential,8,1.0,3,26,0.091,0,3,2,2700.0,0,0,1
+HLG-PROP-00811,Gauteng,47,Unemployed,27500.0,10300.0,2.67,Residential,13,2.0,3,4,0.038,0,0,1,0.0,1,0,0
+HLG-PROP-00812,Mpumalanga,35,Employed,6400.0,2200.0,2.91,Residential,43,1.5,2,10,0.013,1,2,2,5000.0,0,0,0
+HLG-PROP-00813,Western Cape,31,Employed,20300.0,4600.0,4.41,Commercial,2,0.0,2,17,0.044,0,1,1,0.0,1,0,0
+HLG-PROP-00814,Gauteng,30,Employed,42800.0,14400.0,2.97,Residential,16,1.0,3,10,0.027,1,5,2,14300.0,1,0,0
+HLG-PROP-00815,Limpopo,40,Employed,23600.0,7000.0,3.37,Residential,8,1.0,2,12,0.064,1,3,2,5600.0,1,1,1
+HLG-PROP-00816,Limpopo,27,Employed,19800.0,5700.0,3.47,Residential,29,1.0,4,10,0.027,0,1,3,0.0,0,0,0
+HLG-PROP-00817,Western Cape,18,Self-employed,13200.0,2700.0,4.89,Residential,5,2.0,2,35,0.111,0,3,0,2700.0,1,0,1
+HLG-PROP-00818,KwaZulu-Natal,40,Employed,18300.0,5600.0,3.27,Residential,9,1.5,3,39,0.088,0,1,2,0.0,1,0,0
+HLG-PROP-00819,Gauteng,41,Student,15700.0,3200.0,4.91,Residential,22,0.0,3,4,0.029,0,1,1,0.0,1,1,0
+HLG-PROP-00820,Gauteng,34,Self-employed,11700.0,2600.0,4.5,Residential,7,1.5,1,8,0.017,0,4,1,6600.0,1,0,0
+HLG-PROP-00821,Western Cape,25,Unemployed,15300.0,3200.0,4.78,Residential,28,1.0,1,9,0.061,0,1,0,0.0,1,0,0
+HLG-PROP-00822,Gauteng,37,Self-employed,20100.0,8200.0,2.45,Residential,1,1.0,4,16,0.022,0,1,2,0.0,0,1,1
+HLG-PROP-00823,KwaZulu-Natal,21,Student,11800.0,2900.0,4.07,Residential,5,1.0,3,6,0.061,0,0,1,0.0,1,0,0
+HLG-PROP-00824,Eastern Cape,26,Employed,11600.0,3100.0,3.74,Residential,1,0.0,2,10,0.015,0,0,0,0.0,0,0,0
+HLG-PROP-00825,Gauteng,28,Employed,8500.0,2200.0,3.86,Residential,24,1.0,1,5,0.078,0,1,2,0.0,1,0,0
+HLG-PROP-00826,Western Cape,44,Employed,22300.0,8800.0,2.53,Residential,9,1.5,1,12,0.111,0,2,0,0.0,1,0,0
+HLG-PROP-00827,Gauteng,32,Student,24300.0,7700.0,3.16,Residential,16,2.0,1,8,0.045,0,2,0,0.0,0,0,0
+HLG-PROP-00828,Eastern Cape,32,Employed,20400.0,8200.0,2.49,Residential,2,1.0,2,12,0.022,0,1,0,0.0,0,0,0
+HLG-PROP-00829,Gauteng,56,Self-employed,30600.0,7700.0,3.97,Residential,15,1.0,2,1,0.017,1,0,1,8800.0,1,0,0
+HLG-PROP-00830,KwaZulu-Natal,40,Unemployed,18900.0,3900.0,4.85,Residential,6,1.0,1,10,0.076,0,1,1,0.0,1,0,0
+HLG-PROP-00831,Western Cape,39,Employed,22300.0,7000.0,3.19,Residential,19,1.0,3,5,0.01,1,2,1,3200.0,1,0,0
+HLG-PROP-00832,Western Cape,32,Student,21300.0,5600.0,3.8,Residential,6,1.0,4,26,0.041,0,3,1,10200.0,1,0,0
+HLG-PROP-00833,KwaZulu-Natal,30,Employed,17100.0,6400.0,2.67,Residential,9,1.0,4,2,0.014,0,0,0,0.0,1,0,0
+HLG-PROP-00834,KwaZulu-Natal,18,Employed,13400.0,5200.0,2.58,Residential,9,1.0,3,22,0.01,1,2,0,9000.0,1,0,0
+HLG-PROP-00835,Western Cape,46,Self-employed,60800.0,17800.0,3.42,Commercial,101,2.0,2,1,0.002,0,0,0,0.0,1,0,0
+HLG-PROP-00836,KwaZulu-Natal,40,Employed,14000.0,5800.0,2.41,Mixed-use,36,2.0,2,1,0.074,0,3,2,2000.0,0,0,1
+HLG-PROP-00837,Mpumalanga,34,Employed,12500.0,3900.0,3.21,Mixed-use,1,1.0,2,16,0.023,0,0,1,0.0,1,0,0
+HLG-PROP-00838,Western Cape,35,Employed,22900.0,5600.0,4.09,Residential,7,1.5,1,2,0.036,0,0,3,0.0,0,0,0
+HLG-PROP-00839,Western Cape,43,Employed,20700.0,6200.0,3.34,Residential,39,0.0,3,0,0.073,1,3,2,18100.0,1,0,0
+HLG-PROP-00840,Gauteng,20,Unemployed,8300.0,1600.0,5.19,Residential,15,1.5,3,5,0.061,1,2,2,2200.0,1,0,0
+HLG-PROP-00841,Eastern Cape,30,Student,33400.0,12500.0,2.67,Residential,23,1.0,3,8,0.077,0,0,3,0.0,0,1,1
+HLG-PROP-00842,Western Cape,25,Employed,17100.0,3500.0,4.89,Residential,4,1.0,2,3,0.04,0,1,2,0.0,1,0,0
+HLG-PROP-00843,Western Cape,54,Employed,9800.0,2500.0,3.92,Residential,2,1.5,1,9,0.066,0,0,1,0.0,0,0,0
+HLG-PROP-00844,Gauteng,45,Employed,34600.0,10900.0,3.17,Residential,5,1.0,3,9,0.121,1,2,2,25900.0,1,0,1
+HLG-PROP-00845,Limpopo,18,Student,25400.0,4800.0,5.29,Residential,57,1.0,1,17,0.1,0,1,0,0.0,1,0,0
+HLG-PROP-00846,Western Cape,21,Unemployed,9000.0,1800.0,5.0,Residential,15,1.0,1,22,0.072,1,2,1,4900.0,1,0,0
+HLG-PROP-00847,KwaZulu-Natal,35,Employed,47800.0,16600.0,2.88,Residential,10,0.0,3,17,0.022,0,0,2,0.0,1,0,0
+HLG-PROP-00848,Gauteng,31,Employed,25900.0,5100.0,5.08,Mixed-use,18,0.0,3,15,0.07,0,1,3,0.0,1,0,0
+HLG-PROP-00849,Mpumalanga,23,Student,17900.0,5300.0,3.38,Residential,20,1.0,1,13,0.049,0,3,2,12900.0,1,0,1
+HLG-PROP-00850,Gauteng,55,Student,43200.0,11300.0,3.82,Residential,20,1.0,2,9,0.035,0,0,3,0.0,0,0,0
+HLG-PROP-00851,Gauteng,39,Employed,19600.0,4600.0,4.26,Mixed-use,7,0.0,3,0,0.031,0,3,1,13200.0,1,0,1
+HLG-PROP-00852,Eastern Cape,41,Unemployed,17700.0,4000.0,4.42,Residential,89,1.0,4,15,0.068,0,1,0,0.0,1,0,0
+HLG-PROP-00853,Limpopo,29,Employed,12500.0,4500.0,2.78,Residential,5,1.0,2,4,0.041,0,2,0,0.0,0,0,1
+HLG-PROP-00854,Gauteng,43,Employed,24800.0,10100.0,2.46,Residential,38,1.5,3,1,0.083,0,2,2,0.0,0,0,0
+HLG-PROP-00855,Western Cape,32,Unemployed,23400.0,5000.0,4.68,Residential,10,1.5,2,0,0.041,0,0,0,0.0,0,0,0
+HLG-PROP-00856,KwaZulu-Natal,33,Employed,18100.0,7400.0,2.45,Residential,16,1.0,3,2,0.094,0,3,1,8700.0,0,1,0
+HLG-PROP-00857,Eastern Cape,42,Employed,11700.0,3800.0,3.08,Commercial,18,1.0,2,2,0.021,0,3,0,7100.0,0,0,0
+HLG-PROP-00858,Gauteng,20,Student,19300.0,6400.0,3.02,Commercial,3,1.0,3,1,0.085,0,0,0,0.0,1,0,1
+HLG-PROP-00859,Western Cape,52,Unemployed,17300.0,6100.0,2.84,Commercial,6,1.0,3,16,0.088,1,1,3,15100.0,1,0,1
+HLG-PROP-00860,KwaZulu-Natal,38,Employed,8600.0,3000.0,2.87,Mixed-use,19,0.0,2,9,0.125,1,3,1,8700.0,1,0,0
+HLG-PROP-00861,KwaZulu-Natal,49,Self-employed,8000.0,3000.0,2.67,Residential,31,0.0,1,2,0.034,0,3,0,1700.0,0,0,0
+HLG-PROP-00862,Eastern Cape,25,Unemployed,24600.0,7300.0,3.37,Commercial,16,1.5,3,9,0.097,0,3,2,16600.0,1,0,1
+HLG-PROP-00863,Western Cape,27,Self-employed,4300.0,1500.0,2.87,Residential,44,1.0,1,0,0.1,0,0,3,0.0,1,0,0
+HLG-PROP-00864,Gauteng,24,Pensioner,20200.0,5200.0,3.88,Residential,11,1.0,3,21,0.045,0,1,0,0.0,0,0,0
+HLG-PROP-00865,Limpopo,39,Self-employed,13800.0,2800.0,4.93,Commercial,8,1.0,2,8,0.037,1,4,1,2700.0,0,0,1
+HLG-PROP-00866,Eastern Cape,37,Employed,37000.0,12600.0,2.94,Commercial,32,1.0,1,8,0.079,0,0,2,0.0,1,0,0
+HLG-PROP-00867,Eastern Cape,31,Employed,13700.0,2600.0,5.27,Commercial,1,1.5,3,3,0.041,0,2,0,0.0,0,0,0
+HLG-PROP-00868,Gauteng,26,Unemployed,25900.0,6400.0,4.05,Residential,30,1.5,2,9,0.137,0,3,0,10400.0,0,0,0
+HLG-PROP-00869,Gauteng,23,Pensioner,14500.0,2900.0,5.0,Residential,5,0.0,3,7,0.03,0,1,2,0.0,1,0,0
+HLG-PROP-00870,KwaZulu-Natal,36,Employed,19200.0,4300.0,4.47,Residential,17,1.5,2,21,0.089,1,5,1,4300.0,1,0,0
+HLG-PROP-00871,Gauteng,31,Employed,27000.0,9000.0,3.0,Residential,1,1.0,1,4,0.022,0,2,2,0.0,1,0,0
+HLG-PROP-00872,Mpumalanga,29,Unemployed,14000.0,4600.0,3.04,Commercial,7,1.0,1,25,0.07,1,1,5,1900.0,1,0,0
+HLG-PROP-00873,Gauteng,51,Employed,31100.0,8700.0,3.57,Commercial,52,1.5,2,37,0.066,0,1,0,0.0,1,0,0
+HLG-PROP-00874,KwaZulu-Natal,35,Employed,10400.0,2100.0,4.95,Residential,22,1.5,3,7,0.077,0,1,1,0.0,1,0,0
+HLG-PROP-00875,Limpopo,49,Student,21200.0,6000.0,3.53,Residential,6,1.0,2,41,0.058,1,2,0,14500.0,1,1,1
+HLG-PROP-00876,Western Cape,31,Unemployed,29900.0,7900.0,3.78,Residential,4,2.0,1,26,0.102,0,0,1,0.0,1,0,0
+HLG-PROP-00877,Gauteng,38,Student,25900.0,9100.0,2.85,Residential,9,1.0,4,9,0.127,0,2,1,0.0,1,0,0
+HLG-PROP-00878,KwaZulu-Natal,35,Self-employed,51600.0,16500.0,3.13,Residential,4,1.0,1,12,0.019,1,2,0,12000.0,1,0,0
+HLG-PROP-00879,Western Cape,19,Employed,11800.0,3500.0,3.37,Commercial,39,0.0,2,8,0.098,1,2,1,6700.0,0,0,1
+HLG-PROP-00880,Western Cape,50,Student,8400.0,2500.0,3.36,Residential,19,1.0,3,15,0.011,0,3,2,6000.0,0,0,0
+HLG-PROP-00881,KwaZulu-Natal,35,Employed,10400.0,4300.0,2.42,Mixed-use,18,1.0,3,1,0.021,0,2,2,0.0,0,0,0
+HLG-PROP-00882,Limpopo,43,Employed,25900.0,9400.0,2.76,Residential,41,1.0,2,8,0.03,1,1,1,6100.0,1,0,0
+HLG-PROP-00883,Western Cape,28,Student,23700.0,7100.0,3.34,Commercial,18,1.0,4,0,0.038,0,1,0,0.0,0,0,0
+HLG-PROP-00884,Gauteng,34,Self-employed,19000.0,5600.0,3.39,Residential,91,1.5,2,45,0.07,0,3,1,10800.0,1,0,0
+HLG-PROP-00885,Gauteng,27,Student,9700.0,1800.0,5.39,Residential,8,1.0,1,28,0.034,0,0,2,0.0,1,0,0
+HLG-PROP-00886,Western Cape,48,Employed,27400.0,11100.0,2.47,Residential,17,1.5,1,2,0.044,0,2,1,0.0,1,0,0
+HLG-PROP-00887,Gauteng,39,Pensioner,9200.0,2400.0,3.83,Residential,5,1.5,4,3,0.105,1,3,1,6100.0,1,0,0
+HLG-PROP-00888,Gauteng,40,Self-employed,34000.0,8200.0,4.15,Commercial,14,1.5,2,6,0.075,0,0,0,0.0,0,0,0
+HLG-PROP-00889,KwaZulu-Natal,50,Self-employed,86700.0,35000.0,2.48,Residential,10,1.5,3,13,0.056,1,4,1,103300.0,0,0,1
+HLG-PROP-00890,Gauteng,48,Student,22000.0,7800.0,2.82,Residential,4,2.0,1,12,0.059,0,2,0,0.0,1,0,1
+HLG-PROP-00891,Mpumalanga,44,Employed,24800.0,4700.0,5.28,Residential,6,0.0,1,4,0.02,0,1,3,0.0,1,1,0
+HLG-PROP-00892,Gauteng,22,Self-employed,13700.0,2700.0,5.07,Residential,8,1.5,3,6,0.055,0,1,1,0.0,1,0,0
+HLG-PROP-00893,Gauteng,29,Self-employed,6700.0,1500.0,4.47,Residential,13,2.0,4,2,0.008,0,1,2,0.0,1,0,1
+HLG-PROP-00894,KwaZulu-Natal,26,Unemployed,12900.0,4200.0,3.07,Residential,22,1.0,1,3,0.004,1,5,2,5400.0,1,1,1
+HLG-PROP-00895,Limpopo,43,Student,9900.0,2000.0,4.95,Residential,8,1.0,1,3,0.061,0,2,2,0.0,1,0,0
+HLG-PROP-00896,Gauteng,38,Self-employed,8100.0,3300.0,2.45,Residential,5,2.0,3,31,0.051,0,3,0,2000.0,0,1,1
+HLG-PROP-00897,Gauteng,22,Employed,46400.0,18800.0,2.47,Commercial,36,1.0,2,26,0.002,0,2,1,0.0,1,0,0
+HLG-PROP-00898,Gauteng,34,Employed,20900.0,6500.0,3.22,Commercial,50,1.0,2,14,0.031,0,2,0,0.0,1,0,0
+HLG-PROP-00899,Western Cape,21,Pensioner,22200.0,7300.0,3.04,Residential,11,1.0,1,14,0.082,0,2,1,0.0,1,0,0
+HLG-PROP-00900,Western Cape,35,Pensioner,15200.0,3800.0,4.0,Residential,11,1.0,4,6,0.111,0,0,4,0.0,1,0,0
+HLG-PROP-00901,Gauteng,19,Pensioner,16400.0,3200.0,5.12,Commercial,1,1.0,1,1,0.066,0,0,1,0.0,1,0,0
+HLG-PROP-00902,Gauteng,41,Employed,30600.0,10900.0,2.81,Residential,6,1.0,2,9,0.074,0,2,0,0.0,0,0,0
+HLG-PROP-00903,Western Cape,40,Employed,17700.0,3600.0,4.92,Mixed-use,5,2.0,2,1,0.053,0,0,1,0.0,1,0,0
+HLG-PROP-00904,Mpumalanga,55,Unemployed,24100.0,4800.0,5.02,Residential,15,1.0,1,0,0.061,0,2,0,0.0,0,1,0
+HLG-PROP-00905,KwaZulu-Natal,44,Unemployed,16200.0,4100.0,3.95,Residential,2,1.0,2,3,0.011,0,0,2,0.0,1,0,1
+HLG-PROP-00906,Western Cape,32,Employed,14900.0,2700.0,5.52,Residential,7,2.0,2,9,0.074,0,0,0,0.0,0,0,0
+HLG-PROP-00907,Gauteng,44,Self-employed,8300.0,2400.0,3.46,Residential,23,1.5,3,19,0.04,1,1,0,1700.0,0,1,0
+HLG-PROP-00908,Gauteng,22,Employed,6100.0,2100.0,2.9,Residential,20,1.0,2,6,0.095,0,1,0,0.0,1,1,0
+HLG-PROP-00909,Gauteng,26,Employed,15600.0,5800.0,2.69,Residential,6,0.0,1,16,0.122,0,0,0,0.0,1,1,0
+HLG-PROP-00910,KwaZulu-Natal,39,Employed,18600.0,6000.0,3.1,Residential,3,1.0,3,1,0.059,0,1,1,0.0,1,0,0
+HLG-PROP-00911,Eastern Cape,18,Employed,8900.0,3400.0,2.62,Commercial,7,1.5,2,5,0.121,1,1,1,1900.0,1,1,0
+HLG-PROP-00912,Limpopo,36,Employed,17700.0,4900.0,3.61,Residential,13,1.0,2,15,0.075,0,0,0,0.0,1,0,0
+HLG-PROP-00913,Mpumalanga,26,Student,18500.0,7100.0,2.61,Residential,14,1.0,1,3,0.014,0,0,1,0.0,1,0,0
+HLG-PROP-00914,Mpumalanga,37,Unemployed,5500.0,1700.0,3.24,Residential,2,1.5,2,20,0.08,1,5,0,1700.0,1,0,1
+HLG-PROP-00915,Mpumalanga,25,Pensioner,10900.0,2500.0,4.36,Residential,8,1.5,3,0,0.045,0,3,0,2500.0,0,0,0
+HLG-PROP-00916,Gauteng,40,Employed,22500.0,9100.0,2.47,Residential,34,1.0,3,48,0.106,0,4,1,17400.0,1,1,1
+HLG-PROP-00917,Gauteng,36,Employed,22300.0,5500.0,4.05,Residential,52,2.0,3,30,0.01,0,1,0,0.0,1,0,0
+HLG-PROP-00918,Gauteng,50,Employed,9500.0,1800.0,5.28,Residential,53,1.5,1,20,0.008,0,0,2,0.0,1,0,0
+HLG-PROP-00919,Western Cape,36,Self-employed,19600.0,4700.0,4.17,Residential,2,1.5,4,4,0.026,1,2,2,8800.0,1,0,0
+HLG-PROP-00920,Gauteng,28,Employed,31600.0,8500.0,3.72,Residential,47,1.5,2,0,0.016,0,1,0,0.0,0,0,0
+HLG-PROP-00921,Eastern Cape,34,Unemployed,27600.0,7300.0,3.78,Residential,29,1.5,2,3,0.091,0,0,0,0.0,1,0,1
+HLG-PROP-00922,KwaZulu-Natal,23,Unemployed,17100.0,5200.0,3.29,Commercial,19,1.0,2,13,0.085,1,0,0,3900.0,1,0,0
+HLG-PROP-00923,Western Cape,40,Student,13900.0,5400.0,2.57,Residential,12,1.0,1,9,0.033,1,2,0,9900.0,1,0,0
+HLG-PROP-00924,Gauteng,42,Employed,12700.0,3200.0,3.97,Residential,5,1.5,2,1,0.089,0,1,0,0.0,1,0,0
+HLG-PROP-00925,Gauteng,61,Employed,23300.0,7100.0,3.28,Mixed-use,16,1.0,1,1,0.014,0,3,2,19600.0,0,0,0
+HLG-PROP-00926,Gauteng,30,Employed,20000.0,5200.0,3.85,Residential,2,1.0,3,21,0.123,0,0,1,0.0,1,0,0
+HLG-PROP-00927,Eastern Cape,33,Employed,25400.0,9600.0,2.65,Residential,1,1.0,3,6,0.087,1,6,1,9100.0,1,0,1
+HLG-PROP-00928,Western Cape,30,Self-employed,19400.0,4200.0,4.62,Commercial,45,1.5,3,5,0.103,1,3,1,8100.0,1,1,0
+HLG-PROP-00929,KwaZulu-Natal,38,Employed,28200.0,5800.0,4.86,Residential,5,1.0,2,7,0.049,0,1,0,0.0,0,1,0
+HLG-PROP-00930,Gauteng,40,Self-employed,19000.0,5700.0,3.33,Commercial,42,1.0,2,37,0.008,0,0,2,0.0,0,0,0
+HLG-PROP-00931,Gauteng,35,Employed,27700.0,9500.0,2.92,Residential,3,1.0,3,24,0.049,0,3,0,16200.0,1,0,1
+HLG-PROP-00932,Western Cape,47,Pensioner,29100.0,10800.0,2.69,Mixed-use,5,1.0,2,43,0.036,1,6,0,11000.0,0,0,1
+HLG-PROP-00933,KwaZulu-Natal,30,Pensioner,11600.0,3700.0,3.14,Mixed-use,4,2.0,2,29,0.059,0,1,0,0.0,1,0,0
+HLG-PROP-00934,KwaZulu-Natal,46,Employed,6700.0,2500.0,2.68,Residential,10,2.0,1,8,0.083,0,2,1,0.0,0,0,0
+HLG-PROP-00935,Gauteng,41,Student,42100.0,11500.0,3.66,Commercial,35,1.0,2,10,0.119,0,0,0,0.0,1,1,0
+HLG-PROP-00936,Limpopo,36,Employed,20700.0,3900.0,5.31,Residential,42,1.0,2,11,0.031,0,3,2,5100.0,1,1,0
+HLG-PROP-00937,Gauteng,33,Unemployed,7000.0,1500.0,4.67,Residential,12,1.5,3,9,0.081,0,2,1,0.0,1,0,0
+HLG-PROP-00938,Limpopo,60,Student,12200.0,2300.0,5.3,Residential,20,1.0,3,12,0.018,1,1,2,2900.0,1,0,0
+HLG-PROP-00939,Gauteng,28,Unemployed,27500.0,7100.0,3.87,Residential,2,2.0,4,13,0.042,0,0,1,0.0,0,1,0
+HLG-PROP-00940,Gauteng,39,Unemployed,15400.0,4600.0,3.35,Residential,2,0.0,2,19,0.075,0,2,4,0.0,0,0,1
+HLG-PROP-00941,Eastern Cape,28,Employed,13600.0,3600.0,3.78,Residential,30,0.0,2,8,0.005,0,0,0,0.0,0,1,0
+HLG-PROP-00942,Gauteng,54,Unemployed,38900.0,12200.0,3.19,Residential,9,1.0,3,16,0.154,1,4,0,35300.0,1,1,1
+HLG-PROP-00943,Western Cape,45,Self-employed,10100.0,3000.0,3.37,Residential,26,1.0,2,8,0.094,0,2,0,0.0,1,1,0
+HLG-PROP-00944,Western Cape,29,Employed,11600.0,4000.0,2.9,Commercial,10,1.0,2,39,0.05,0,1,1,0.0,0,0,0
+HLG-PROP-00945,Gauteng,41,Employed,20200.0,6900.0,2.93,Residential,14,1.5,3,13,0.063,0,1,3,0.0,1,0,0
+HLG-PROP-00946,KwaZulu-Natal,39,Unemployed,22300.0,5700.0,3.91,Commercial,17,1.0,2,12,0.07,0,0,3,0.0,1,0,1
+HLG-PROP-00947,Eastern Cape,31,Self-employed,23600.0,6200.0,3.81,Commercial,11,1.0,2,7,0.034,0,0,0,0.0,1,1,0
+HLG-PROP-00948,Eastern Cape,44,Employed,29700.0,9500.0,3.13,Commercial,9,1.5,2,2,0.011,1,2,1,22600.0,1,0,0
+HLG-PROP-00949,Gauteng,40,Student,20100.0,6500.0,3.09,Residential,9,1.5,2,1,0.08,0,3,3,15500.0,1,0,0
+HLG-PROP-00950,Western Cape,38,Self-employed,23600.0,6000.0,3.93,Commercial,3,1.0,2,2,0.084,0,1,4,0.0,0,0,0
+HLG-PROP-00951,Gauteng,36,Employed,15600.0,4000.0,3.9,Commercial,22,1.0,2,25,0.028,0,1,0,0.0,1,0,0
+HLG-PROP-00952,Gauteng,40,Employed,18600.0,6400.0,2.91,Commercial,3,1.0,1,2,0.038,1,3,0,17300.0,1,0,0
+HLG-PROP-00953,Gauteng,38,Self-employed,19100.0,6400.0,2.98,Commercial,4,1.0,3,24,0.055,0,2,0,0.0,1,1,0
+HLG-PROP-00954,Limpopo,37,Unemployed,20300.0,4300.0,4.72,Residential,10,1.5,3,7,0.08,0,0,2,0.0,0,0,0
+HLG-PROP-00955,Limpopo,30,Self-employed,27500.0,7900.0,3.48,Residential,10,1.0,4,20,0.064,0,2,0,0.0,1,0,0
+HLG-PROP-00956,KwaZulu-Natal,53,Employed,24400.0,9600.0,2.54,Commercial,9,1.0,3,11,0.004,1,2,2,23200.0,1,0,0
+HLG-PROP-00957,Western Cape,25,Self-employed,18400.0,3500.0,5.26,Residential,31,1.5,1,12,0.026,1,3,1,7200.0,1,0,0
+HLG-PROP-00958,Western Cape,40,Self-employed,11500.0,4400.0,2.61,Commercial,6,1.0,1,17,0.051,0,0,0,0.0,0,0,0
+HLG-PROP-00959,Western Cape,33,Unemployed,18700.0,4100.0,4.56,Residential,38,1.0,2,5,0.038,0,1,1,0.0,1,1,0
+HLG-PROP-00960,Western Cape,54,Employed,17700.0,5300.0,3.34,Residential,16,1.0,2,1,0.08,0,1,2,0.0,0,1,1
+HLG-PROP-00961,Western Cape,27,Unemployed,20000.0,5600.0,3.57,Residential,15,2.0,3,13,0.089,1,1,1,10500.0,1,0,0
+HLG-PROP-00962,Gauteng,29,Employed,60600.0,11100.0,5.46,Residential,17,1.5,2,6,0.125,1,6,0,33200.0,0,1,0
+HLG-PROP-00963,Gauteng,26,Employed,13500.0,5400.0,2.5,Mixed-use,4,1.0,4,10,0.037,1,2,0,5300.0,1,0,1
+HLG-PROP-00964,Mpumalanga,39,Self-employed,22700.0,6600.0,3.44,Residential,17,1.5,2,14,0.074,0,1,0,0.0,0,0,0
+HLG-PROP-00965,Western Cape,22,Self-employed,32400.0,13300.0,2.44,Residential,30,1.0,2,3,0.065,0,2,0,0.0,1,0,0
+HLG-PROP-00966,Mpumalanga,31,Employed,19000.0,4700.0,4.04,Residential,20,1.0,3,6,0.081,0,3,0,7200.0,1,0,0
+HLG-PROP-00967,Gauteng,18,Unemployed,65100.0,25300.0,2.57,Mixed-use,2,1.0,2,5,0.066,1,2,2,30700.0,1,0,1
+HLG-PROP-00968,Western Cape,38,Employed,14600.0,5900.0,2.47,Residential,9,1.0,3,1,0.034,0,0,1,0.0,0,0,0
+HLG-PROP-00969,Gauteng,31,Employed,21500.0,6700.0,3.21,Residential,1,1.0,3,7,0.011,0,0,0,0.0,0,0,0
+HLG-PROP-00970,Gauteng,21,Employed,11600.0,2700.0,4.3,Residential,8,2.0,3,14,0.02,0,1,0,0.0,0,0,0
+HLG-PROP-00971,Gauteng,47,Employed,14800.0,5100.0,2.9,Residential,3,1.0,3,0,0.008,0,1,0,0.0,0,0,1
+HLG-PROP-00972,Gauteng,23,Self-employed,20600.0,6400.0,3.22,Mixed-use,11,1.5,2,6,0.09,1,1,0,14400.0,1,0,1
+HLG-PROP-00973,Limpopo,44,Unemployed,28700.0,11700.0,2.45,Mixed-use,1,1.5,2,5,0.125,0,1,2,0.0,1,1,1
+HLG-PROP-00974,Gauteng,29,Self-employed,21500.0,6100.0,3.52,Residential,49,1.0,3,10,0.087,0,0,0,0.0,1,0,0
+HLG-PROP-00975,KwaZulu-Natal,52,Employed,36000.0,8800.0,4.09,Residential,7,1.0,2,2,0.026,0,1,0,0.0,1,0,0
+HLG-PROP-00976,Western Cape,43,Employed,17100.0,3600.0,4.75,Residential,26,1.0,3,3,0.088,0,2,1,0.0,1,0,0
+HLG-PROP-00977,Western Cape,26,Employed,15000.0,5200.0,2.88,Residential,4,1.0,2,13,0.068,0,0,0,0.0,1,0,0
+HLG-PROP-00978,Western Cape,27,Self-employed,79600.0,32900.0,2.42,Residential,23,1.0,2,7,0.093,0,1,3,0.0,1,0,0
+HLG-PROP-00979,Gauteng,42,Employed,22400.0,4200.0,5.33,Residential,8,2.0,2,9,0.128,0,0,0,0.0,1,0,0
+HLG-PROP-00980,Mpumalanga,33,Employed,12100.0,4300.0,2.81,Residential,17,2.0,4,11,0.042,0,3,0,5900.0,1,0,0
+HLG-PROP-00981,Eastern Cape,34,Unemployed,12300.0,5000.0,2.46,Commercial,49,0.0,2,1,0.018,0,0,2,0.0,0,0,0
+HLG-PROP-00982,KwaZulu-Natal,49,Self-employed,10700.0,2100.0,5.1,Residential,20,1.0,2,12,0.049,1,1,1,1300.0,1,0,1
+HLG-PROP-00983,Western Cape,29,Employed,30100.0,6200.0,4.85,Residential,3,1.0,1,14,0.052,0,0,1,0.0,1,0,0
+HLG-PROP-00984,Gauteng,37,Employed,14700.0,5100.0,2.88,Residential,40,2.0,2,8,0.038,0,0,0,0.0,0,0,0
+HLG-PROP-00985,Limpopo,46,Self-employed,19300.0,6500.0,2.97,Residential,24,1.0,2,10,0.042,0,0,0,0.0,1,1,0
+HLG-PROP-00986,Gauteng,44,Employed,17400.0,3400.0,5.12,Residential,35,1.0,3,27,0.081,0,1,1,0.0,0,0,0
+HLG-PROP-00987,Gauteng,34,Employed,26900.0,10200.0,2.64,Residential,41,1.0,1,25,0.01,0,1,0,0.0,1,0,0
+HLG-PROP-00988,Gauteng,33,Student,11300.0,3500.0,3.23,Residential,5,1.0,2,13,0.049,0,1,2,0.0,1,0,1
+HLG-PROP-00989,Eastern Cape,19,Employed,10000.0,4000.0,2.5,Commercial,7,1.0,1,18,0.086,0,3,2,2600.0,1,0,0
+HLG-PROP-00990,KwaZulu-Natal,25,Employed,20400.0,8000.0,2.55,Commercial,26,1.5,1,25,0.119,0,2,0,0.0,1,0,0
+HLG-PROP-00991,KwaZulu-Natal,39,Employed,25100.0,9400.0,2.67,Mixed-use,1,0.0,3,20,0.054,1,1,2,18500.0,1,0,0
+HLG-PROP-00992,Eastern Cape,35,Employed,21600.0,6600.0,3.27,Residential,7,0.0,4,14,0.039,0,1,0,0.0,1,0,0
+HLG-PROP-00993,Gauteng,37,Employed,11500.0,2800.0,4.11,Residential,8,0.0,3,17,0.037,0,2,0,0.0,1,0,0
+HLG-PROP-00994,Limpopo,46,Employed,26100.0,7900.0,3.3,Residential,36,1.0,3,15,0.003,1,4,4,4600.0,1,0,1
+HLG-PROP-00995,Western Cape,24,Self-employed,12000.0,2500.0,4.8,Residential,51,2.0,1,10,0.015,0,1,0,0.0,1,1,0
+HLG-PROP-00996,KwaZulu-Natal,34,Employed,13500.0,4600.0,2.93,Mixed-use,3,1.0,3,9,0.089,0,1,2,0.0,1,0,0
+HLG-PROP-00997,Gauteng,38,Student,10700.0,2300.0,4.65,Mixed-use,12,1.5,2,23,0.08,0,3,1,4500.0,1,0,1
+HLG-PROP-00998,Mpumalanga,29,Pensioner,36800.0,11100.0,3.32,Residential,24,1.0,3,18,0.024,0,2,0,0.0,1,0,1
+HLG-PROP-00999,Gauteng,50,Employed,25500.0,4900.0,5.2,Residential,8,1.5,3,4,0.056,0,0,0,0.0,1,0,0
+HLG-PROP-01000,Gauteng,45,Employed,25100.0,6300.0,3.98,Residential,14,2.0,2,21,0.048,0,1,1,0.0,1,0,0
+HLG-PROP-01001,Western Cape,39,Unemployed,35700.0,8400.0,4.25,Residential,5,1.0,2,50,0.002,1,3,3,22300.0,1,0,1
+HLG-PROP-01002,Gauteng,54,Pensioner,84500.0,27800.0,3.04,Mixed-use,26,2.0,1,9,0.051,1,2,2,51000.0,0,1,1
+HLG-PROP-01003,Gauteng,21,Student,7000.0,2600.0,2.69,Residential,26,1.0,2,9,0.088,1,4,0,3600.0,0,0,1
+HLG-PROP-01004,KwaZulu-Natal,36,Employed,12000.0,2300.0,5.22,Residential,10,1.5,2,7,0.072,0,0,2,0.0,0,0,1
+HLG-PROP-01005,Western Cape,40,Employed,12800.0,4900.0,2.61,Residential,8,1.0,4,16,0.127,0,1,1,0.0,0,0,0
+HLG-PROP-01006,Limpopo,27,Employed,11300.0,4400.0,2.57,Residential,6,1.0,1,3,0.044,1,1,0,10300.0,1,1,0
+HLG-PROP-01007,Gauteng,39,Unemployed,10000.0,2600.0,3.85,Residential,1,1.0,2,1,0.068,1,1,1,2700.0,1,0,1
+HLG-PROP-01008,KwaZulu-Natal,25,Self-employed,15300.0,5200.0,2.94,Commercial,15,2.0,2,6,0.055,0,2,0,0.0,1,1,0
+HLG-PROP-01009,Western Cape,43,Employed,9200.0,2500.0,3.68,Residential,37,2.0,1,37,0.047,1,4,0,5700.0,1,0,0
+HLG-PROP-01010,KwaZulu-Natal,47,Self-employed,21600.0,4700.0,4.6,Residential,2,1.0,2,11,0.022,1,1,1,9400.0,0,0,1
+HLG-PROP-01011,Western Cape,39,Employed,18500.0,5700.0,3.25,Residential,9,2.0,2,17,0.048,0,1,1,0.0,1,1,0
+HLG-PROP-01012,Western Cape,18,Self-employed,23500.0,4700.0,5.0,Residential,38,2.0,2,15,0.082,0,1,0,0.0,0,0,0
+HLG-PROP-01013,Mpumalanga,26,Employed,23800.0,9300.0,2.56,Residential,30,1.0,2,4,0.119,0,1,0,0.0,0,0,0
+HLG-PROP-01014,Gauteng,42,Self-employed,25100.0,10100.0,2.49,Residential,23,0.0,1,14,0.053,0,2,0,0.0,1,0,0
+HLG-PROP-01015,Gauteng,36,Unemployed,14700.0,5500.0,2.67,Residential,1,1.0,2,3,0.138,0,2,0,0.0,0,1,0
+HLG-PROP-01016,KwaZulu-Natal,18,Self-employed,57800.0,18200.0,3.18,Residential,20,0.0,3,1,0.051,0,0,1,0.0,0,0,1
+HLG-PROP-01017,Eastern Cape,48,Employed,20500.0,6400.0,3.2,Commercial,6,1.0,3,3,0.064,0,1,0,0.0,1,0,1
+HLG-PROP-01018,Gauteng,37,Unemployed,6500.0,2700.0,2.41,Residential,26,2.0,1,12,0.039,1,3,0,4400.0,1,1,0
+HLG-PROP-01019,Western Cape,28,Self-employed,10400.0,2500.0,4.16,Mixed-use,5,1.0,3,6,0.028,1,2,3,1200.0,1,0,0
+HLG-PROP-01020,Limpopo,46,Employed,6900.0,1500.0,4.6,Residential,1,1.5,4,8,0.128,0,2,1,0.0,1,0,0
+HLG-PROP-01021,KwaZulu-Natal,29,Employed,18200.0,5700.0,3.19,Residential,13,1.0,1,7,0.051,0,4,1,10000.0,1,0,0
+HLG-PROP-01022,Mpumalanga,29,Self-employed,16800.0,4300.0,3.91,Residential,6,1.0,1,7,0.023,0,1,1,0.0,1,0,0
+HLG-PROP-01023,Western Cape,40,Employed,13900.0,3600.0,3.86,Residential,16,1.0,1,16,0.14,0,0,0,0.0,1,0,0
+HLG-PROP-01024,KwaZulu-Natal,54,Employed,54400.0,9900.0,5.49,Residential,6,1.0,1,11,0.048,0,1,1,0.0,0,1,0
+HLG-PROP-01025,Gauteng,52,Employed,24300.0,7900.0,3.08,Residential,27,1.0,3,42,0.044,0,6,0,13400.0,1,0,0
+HLG-PROP-01026,Limpopo,40,Employed,26800.0,6500.0,4.12,Commercial,12,1.0,3,8,0.011,1,5,1,10300.0,0,1,1
+HLG-PROP-01027,Gauteng,41,Employed,10800.0,2400.0,4.5,Residential,5,1.0,2,12,0.093,0,0,2,0.0,0,0,0
+HLG-PROP-01028,KwaZulu-Natal,44,Self-employed,10400.0,2000.0,5.2,Residential,23,1.5,2,21,0.096,0,1,0,0.0,1,0,0
+HLG-PROP-01029,Western Cape,23,Employed,18400.0,4900.0,3.76,Mixed-use,43,0.0,3,0,0.093,0,0,1,0.0,1,0,0
+HLG-PROP-01030,Western Cape,42,Self-employed,19800.0,7700.0,2.57,Residential,41,1.0,1,1,0.075,1,3,1,14200.0,0,0,1
+HLG-PROP-01031,KwaZulu-Natal,29,Employed,6500.0,1700.0,3.82,Mixed-use,69,1.0,1,12,0.045,0,4,0,4600.0,1,0,0
+HLG-PROP-01032,Western Cape,39,Employed,16300.0,5600.0,2.91,Commercial,21,1.0,1,1,0.051,0,1,1,0.0,0,0,0
+HLG-PROP-01033,Limpopo,34,Employed,18100.0,6500.0,2.78,Commercial,17,1.5,3,5,0.043,0,0,2,0.0,1,0,0
+HLG-PROP-01034,Western Cape,41,Unemployed,16000.0,4100.0,3.9,Commercial,1,1.0,3,30,0.059,0,1,0,0.0,1,0,0
+HLG-PROP-01035,KwaZulu-Natal,37,Pensioner,11500.0,4300.0,2.67,Residential,5,2.0,3,31,0.076,0,1,0,0.0,1,0,0
+HLG-PROP-01036,Gauteng,18,Employed,13400.0,4600.0,2.91,Residential,7,2.0,3,1,0.066,0,1,0,0.0,0,0,0
+HLG-PROP-01037,Western Cape,38,Employed,16300.0,5100.0,3.2,Commercial,14,1.0,1,7,0.074,0,1,0,0.0,0,0,1
+HLG-PROP-01038,Western Cape,42,Employed,18900.0,3400.0,5.56,Commercial,31,1.0,2,9,0.02,0,2,1,0.0,1,0,0
+HLG-PROP-01039,Gauteng,40,Employed,25100.0,4700.0,5.34,Residential,11,1.0,3,24,0.01,0,0,0,0.0,1,1,0
+HLG-PROP-01040,Gauteng,35,Unemployed,32600.0,13600.0,2.4,Residential,5,2.0,4,22,0.093,0,0,1,0.0,0,0,1
+HLG-PROP-01041,KwaZulu-Natal,52,Employed,15300.0,5600.0,2.73,Residential,9,1.0,2,8,0.12,0,5,1,8900.0,1,1,0
+HLG-PROP-01042,KwaZulu-Natal,39,Pensioner,14000.0,5700.0,2.46,Residential,1,0.0,1,8,0.073,0,0,0,0.0,1,1,1
+HLG-PROP-01043,KwaZulu-Natal,40,Self-employed,22900.0,9100.0,2.52,Residential,5,1.0,4,6,0.052,0,1,2,0.0,1,0,0
+HLG-PROP-01044,Gauteng,46,Employed,25200.0,4700.0,5.36,Commercial,1,0.0,2,13,0.069,1,1,0,8300.0,1,1,1
+HLG-PROP-01045,Gauteng,40,Unemployed,14200.0,5300.0,2.68,Commercial,13,1.0,2,6,0.093,1,1,0,4300.0,1,0,1
+HLG-PROP-01046,Gauteng,27,Employed,27800.0,8000.0,3.48,Residential,47,1.0,1,1,0.091,0,1,1,0.0,1,0,0
+HLG-PROP-01047,KwaZulu-Natal,18,Unemployed,30900.0,11400.0,2.71,Residential,10,0.0,1,8,0.036,0,2,1,0.0,1,1,0
+HLG-PROP-01048,Eastern Cape,31,Employed,36600.0,6600.0,5.55,Residential,25,1.5,3,5,0.043,0,0,0,0.0,0,1,0
+HLG-PROP-01049,Gauteng,44,Unemployed,47900.0,11900.0,4.03,Residential,21,1.0,3,30,0.059,1,1,0,18800.0,1,0,0
+HLG-PROP-01050,KwaZulu-Natal,32,Employed,11200.0,4000.0,2.8,Residential,17,1.0,2,5,0.114,0,0,1,0.0,1,0,0
+HLG-PROP-01051,Gauteng,44,Employed,18100.0,6700.0,2.7,Residential,32,1.0,1,2,0.097,0,0,1,0.0,1,0,0
+HLG-PROP-01052,Gauteng,37,Unemployed,18100.0,6000.0,3.02,Residential,15,2.0,2,38,0.065,0,0,1,0.0,0,1,0
+HLG-PROP-01053,Gauteng,49,Employed,17100.0,4300.0,3.98,Residential,18,1.0,2,28,0.052,1,5,2,3000.0,1,0,1
+HLG-PROP-01054,Gauteng,33,Employed,12600.0,3200.0,3.94,Residential,7,2.0,2,5,0.024,0,5,0,1700.0,1,0,0
+HLG-PROP-01055,KwaZulu-Natal,41,Unemployed,8000.0,3300.0,2.42,Residential,24,1.0,2,4,0.103,0,0,1,0.0,1,0,0
+HLG-PROP-01056,Limpopo,41,Employed,18900.0,5400.0,3.5,Residential,4,2.0,3,6,0.012,0,0,1,0.0,1,0,0
+HLG-PROP-01057,Gauteng,51,Student,11800.0,3400.0,3.47,Residential,23,1.0,4,19,0.145,0,1,0,0.0,1,0,1
+HLG-PROP-01058,Western Cape,19,Self-employed,18900.0,5900.0,3.2,Residential,69,1.5,2,18,0.075,0,0,2,0.0,1,0,0
+HLG-PROP-01059,KwaZulu-Natal,31,Self-employed,11600.0,3200.0,3.62,Residential,5,0.0,3,0,0.091,0,0,0,0.0,0,0,1
+HLG-PROP-01060,Mpumalanga,44,Employed,9800.0,3100.0,3.16,Residential,24,2.0,3,15,0.11,1,4,0,5400.0,1,0,0
+HLG-PROP-01061,KwaZulu-Natal,51,Employed,20500.0,5800.0,3.53,Residential,25,2.0,1,1,0.135,1,1,1,3600.0,0,0,1
+HLG-PROP-01062,Gauteng,38,Pensioner,19600.0,7400.0,2.65,Mixed-use,1,1.0,4,6,0.044,0,1,1,0.0,1,0,0
+HLG-PROP-01063,KwaZulu-Natal,33,Employed,24800.0,9900.0,2.51,Residential,20,1.0,2,3,0.052,1,2,0,6500.0,1,0,1
+HLG-PROP-01064,Gauteng,44,Employed,59900.0,24200.0,2.48,Residential,13,1.0,2,2,0.105,0,1,0,0.0,0,0,1
+HLG-PROP-01065,Mpumalanga,45,Employed,21000.0,6600.0,3.18,Residential,11,1.0,2,10,0.082,0,3,0,12700.0,1,0,0
+HLG-PROP-01066,Western Cape,32,Employed,23500.0,6700.0,3.51,Commercial,38,1.5,2,18,0.076,0,3,0,7400.0,1,0,1
+HLG-PROP-01067,KwaZulu-Natal,39,Self-employed,10000.0,3500.0,2.86,Commercial,7,1.5,3,7,0.019,1,2,0,2600.0,0,0,0
+HLG-PROP-01068,Gauteng,48,Unemployed,8900.0,3400.0,2.62,Residential,69,1.0,3,17,0.07,0,0,1,0.0,1,0,0
+HLG-PROP-01069,Western Cape,55,Unemployed,43000.0,13500.0,3.19,Residential,13,1.0,1,9,0.01,0,2,0,0.0,0,1,1
+HLG-PROP-01070,Eastern Cape,43,Student,10800.0,3800.0,2.84,Residential,1,2.0,2,11,0.012,0,5,1,10200.0,0,1,0
+HLG-PROP-01071,KwaZulu-Natal,36,Employed,10100.0,3600.0,2.81,Residential,2,1.0,4,4,0.091,0,0,0,0.0,1,0,0
+HLG-PROP-01072,Western Cape,35,Employed,17600.0,6000.0,2.93,Residential,31,1.0,3,31,0.061,0,0,2,0.0,0,0,0
+HLG-PROP-01073,Limpopo,42,Employed,17100.0,6100.0,2.8,Residential,26,1.0,3,30,0.072,0,1,0,0.0,1,0,0
+HLG-PROP-01074,Eastern Cape,35,Unemployed,11000.0,2500.0,4.4,Mixed-use,22,1.0,1,9,0.074,0,1,1,0.0,1,0,0
+HLG-PROP-01075,Gauteng,38,Employed,15200.0,4600.0,3.3,Commercial,2,0.0,2,8,0.134,0,0,1,0.0,1,0,1
+HLG-PROP-01076,Western Cape,25,Self-employed,35400.0,11400.0,3.11,Residential,18,1.0,1,0,0.048,1,1,0,6100.0,1,1,0
+HLG-PROP-01077,Western Cape,49,Employed,11600.0,2100.0,5.52,Mixed-use,99,1.0,3,5,0.041,0,1,1,0.0,1,0,0
+HLG-PROP-01078,KwaZulu-Natal,25,Unemployed,8400.0,3200.0,2.62,Residential,26,1.0,3,26,0.103,1,1,2,8300.0,1,1,0
+HLG-PROP-01079,Gauteng,32,Unemployed,30200.0,9900.0,3.05,Residential,5,1.5,4,23,0.016,1,3,2,4400.0,1,0,1
+HLG-PROP-01080,Gauteng,37,Student,23600.0,5000.0,4.72,Commercial,27,1.5,1,6,0.066,0,1,0,0.0,1,0,0
+HLG-PROP-01081,Limpopo,56,Employed,12800.0,4800.0,2.67,Residential,1,1.0,4,1,0.041,0,0,0,0.0,1,0,0
+HLG-PROP-01082,Limpopo,32,Pensioner,7500.0,2600.0,2.88,Residential,7,0.0,4,30,0.033,0,1,1,0.0,1,0,0
+HLG-PROP-01083,Eastern Cape,29,Employed,12000.0,4300.0,2.79,Residential,43,1.0,3,3,0.06,1,1,1,7000.0,1,1,0
+HLG-PROP-01084,Mpumalanga,30,Employed,17500.0,4800.0,3.65,Residential,28,1.5,3,2,0.044,0,0,1,0.0,1,0,0
+HLG-PROP-01085,KwaZulu-Natal,53,Employed,34200.0,13200.0,2.59,Residential,27,1.0,2,40,0.021,0,2,2,0.0,0,0,1
+HLG-PROP-01086,KwaZulu-Natal,18,Employed,10200.0,2800.0,3.64,Residential,19,1.0,2,8,0.02,0,0,0,0.0,1,1,0
+HLG-PROP-01087,KwaZulu-Natal,26,Self-employed,17200.0,5500.0,3.13,Residential,36,1.5,1,20,0.052,0,1,0,0.0,1,0,0
+HLG-PROP-01088,Western Cape,63,Employed,26100.0,4700.0,5.55,Residential,6,0.0,1,20,0.16,1,4,1,3000.0,0,0,1
+HLG-PROP-01089,Western Cape,42,Employed,4900.0,1600.0,3.06,Residential,50,1.0,1,28,0.038,1,4,2,2500.0,1,0,0
+HLG-PROP-01090,Gauteng,25,Self-employed,31800.0,11200.0,2.84,Residential,28,1.0,3,2,0.066,0,0,1,0.0,1,0,0
+HLG-PROP-01091,KwaZulu-Natal,36,Unemployed,9400.0,3000.0,3.13,Residential,2,1.5,2,6,0.065,0,3,0,7600.0,0,1,1
+HLG-PROP-01092,Gauteng,37,Self-employed,21600.0,6500.0,3.32,Residential,30,1.0,1,1,0.032,0,3,1,10000.0,1,0,0
+HLG-PROP-01093,Gauteng,44,Self-employed,20600.0,7700.0,2.68,Residential,15,1.5,1,12,0.103,0,1,0,0.0,1,0,0
+HLG-PROP-01094,Western Cape,54,Employed,32700.0,11200.0,2.92,Commercial,15,0.0,3,44,0.056,0,0,0,0.0,1,0,0
+HLG-PROP-01095,Western Cape,40,Unemployed,24400.0,6000.0,4.07,Residential,31,1.0,4,11,0.058,0,1,0,0.0,0,0,1
+HLG-PROP-01096,Gauteng,31,Employed,4900.0,2000.0,2.45,Commercial,8,1.0,2,12,0.089,1,4,1,1500.0,1,0,1
+HLG-PROP-01097,Eastern Cape,44,Employed,11700.0,4100.0,2.85,Commercial,1,1.5,3,18,0.055,0,2,1,0.0,1,0,0
+HLG-PROP-01098,Eastern Cape,29,Employed,19400.0,8100.0,2.4,Residential,58,1.0,4,9,0.14,0,1,2,0.0,1,0,0
+HLG-PROP-01099,Gauteng,26,Self-employed,16200.0,6700.0,2.42,Commercial,58,0.0,3,7,0.068,0,2,1,0.0,1,0,0
+HLG-PROP-01100,Gauteng,18,Employed,23400.0,9400.0,2.49,Commercial,27,1.5,3,10,0.091,0,1,0,0.0,1,0,0
+HLG-PROP-01101,Gauteng,20,Self-employed,27800.0,10000.0,2.78,Residential,28,0.0,3,4,0.136,0,1,1,0.0,1,0,0
+HLG-PROP-01102,Eastern Cape,27,Employed,25200.0,8200.0,3.07,Residential,29,1.0,4,4,0.141,0,2,2,0.0,1,0,0
+HLG-PROP-01103,Eastern Cape,24,Employed,16000.0,3500.0,4.57,Commercial,89,1.5,2,7,0.007,0,0,1,0.0,1,0,0
+HLG-PROP-01104,Gauteng,39,Employed,6500.0,2000.0,3.25,Mixed-use,2,1.5,3,8,0.065,1,2,2,1800.0,1,0,1
+HLG-PROP-01105,KwaZulu-Natal,24,Employed,14000.0,5100.0,2.75,Residential,1,2.0,2,17,0.06,1,1,1,3500.0,1,0,1
+HLG-PROP-01106,Gauteng,18,Employed,22600.0,6900.0,3.28,Commercial,6,1.0,1,8,0.003,0,0,3,0.0,0,0,0
+HLG-PROP-01107,Western Cape,26,Self-employed,9900.0,3800.0,2.61,Commercial,16,1.0,3,28,0.016,0,1,1,0.0,1,0,0
+HLG-PROP-01108,Mpumalanga,31,Employed,25500.0,5300.0,4.81,Commercial,26,1.5,3,13,0.02,0,0,1,0.0,0,0,1
+HLG-PROP-01109,Gauteng,30,Employed,29700.0,8100.0,3.67,Mixed-use,13,1.0,3,21,0.018,0,2,2,0.0,0,0,0
+HLG-PROP-01110,Gauteng,51,Self-employed,19300.0,5800.0,3.33,Residential,20,1.5,4,3,0.065,1,0,1,3100.0,1,0,0
+HLG-PROP-01111,Western Cape,30,Employed,3500.0,1500.0,2.33,Residential,11,0.0,3,11,0.047,1,3,0,2400.0,1,0,1
+HLG-PROP-01112,KwaZulu-Natal,45,Employed,8900.0,1800.0,4.94,Residential,12,2.0,2,42,0.082,0,3,1,1900.0,1,0,1
+HLG-PROP-01113,Limpopo,36,Employed,50800.0,11000.0,4.62,Residential,8,1.0,4,0,0.056,1,2,1,27800.0,1,1,0
+HLG-PROP-01114,Mpumalanga,36,Employed,13300.0,5100.0,2.61,Residential,17,1.0,2,9,0.037,0,1,2,0.0,1,0,0
+HLG-PROP-01115,Gauteng,28,Employed,6000.0,1800.0,3.33,Commercial,2,1.0,1,7,0.071,0,2,1,0.0,0,0,0
+HLG-PROP-01116,Gauteng,35,Self-employed,35500.0,6800.0,5.22,Mixed-use,2,1.0,2,1,0.067,0,0,0,0.0,0,0,0
+HLG-PROP-01117,Eastern Cape,28,Employed,18100.0,3300.0,5.48,Residential,12,1.0,2,1,0.044,0,2,0,0.0,1,0,0
+HLG-PROP-01118,Gauteng,38,Unemployed,33100.0,9700.0,3.41,Residential,8,1.5,3,10,0.095,1,5,1,23000.0,0,0,1
+HLG-PROP-01119,Limpopo,34,Employed,21000.0,4600.0,4.57,Residential,8,1.0,3,15,0.045,1,2,6,10500.0,0,0,1
+HLG-PROP-01120,KwaZulu-Natal,27,Self-employed,23200.0,8100.0,2.86,Residential,42,1.0,1,29,0.052,0,1,1,0.0,1,0,0
+HLG-PROP-01121,Gauteng,46,Unemployed,22000.0,8200.0,2.68,Residential,99,1.0,3,20,0.056,0,2,1,0.0,0,0,0
+HLG-PROP-01122,Eastern Cape,40,Employed,26400.0,6200.0,4.26,Residential,17,1.5,3,39,0.053,0,1,0,0.0,1,0,0
+HLG-PROP-01123,Gauteng,32,Employed,63000.0,20300.0,3.1,Residential,3,1.0,4,0,0.087,0,0,0,0.0,0,1,0
+HLG-PROP-01124,Western Cape,37,Employed,30700.0,6700.0,4.58,Commercial,28,1.0,2,42,0.038,0,1,0,0.0,1,0,0
+HLG-PROP-01125,Western Cape,35,Pensioner,7500.0,1900.0,3.95,Residential,15,2.0,3,12,0.074,0,1,1,0.0,1,0,0
+HLG-PROP-01126,Western Cape,27,Pensioner,23000.0,9000.0,2.56,Residential,26,1.0,3,11,0.053,0,2,1,0.0,1,0,0
+HLG-PROP-01127,KwaZulu-Natal,37,Employed,33700.0,10500.0,3.21,Residential,18,1.0,2,5,0.108,0,2,0,0.0,0,1,0
+HLG-PROP-01128,KwaZulu-Natal,30,Unemployed,34900.0,13700.0,2.55,Residential,2,2.0,1,14,0.017,0,2,1,0.0,0,1,1
+HLG-PROP-01129,Mpumalanga,27,Employed,14200.0,3300.0,4.3,Mixed-use,19,1.0,1,36,0.095,1,1,0,3000.0,0,0,1
+HLG-PROP-01130,Mpumalanga,20,Employed,34200.0,8900.0,3.84,Mixed-use,19,2.0,1,13,0.086,0,3,2,16800.0,0,0,1
+HLG-PROP-01131,Western Cape,32,Self-employed,30000.0,8800.0,3.41,Residential,65,1.5,2,4,0.035,0,1,1,0.0,1,1,0
+HLG-PROP-01132,Gauteng,42,Employed,74100.0,21900.0,3.38,Residential,43,1.0,3,13,0.016,0,1,2,0.0,0,0,0
+HLG-PROP-01133,KwaZulu-Natal,29,Employed,11900.0,5000.0,2.38,Residential,78,1.0,2,9,0.048,0,3,0,11800.0,0,0,0
+HLG-PROP-01134,Mpumalanga,61,Unemployed,13600.0,2800.0,4.86,Residential,51,0.0,3,5,0.08,0,0,1,0.0,0,0,0
+HLG-PROP-01135,Gauteng,45,Employed,15200.0,5800.0,2.62,Residential,2,1.0,1,10,0.048,0,2,1,0.0,1,0,0
+HLG-PROP-01136,Western Cape,49,Self-employed,13700.0,5300.0,2.58,Residential,1,0.0,1,7,0.024,0,2,1,0.0,1,0,0
+HLG-PROP-01137,Western Cape,44,Employed,11000.0,3400.0,3.24,Residential,38,0.0,3,4,0.06,0,1,1,0.0,1,0,0
+HLG-PROP-01138,Gauteng,55,Employed,3900.0,1500.0,2.6,Residential,27,1.0,3,1,0.094,0,1,1,0.0,1,0,1
+HLG-PROP-01139,KwaZulu-Natal,28,Employed,14200.0,4300.0,3.3,Residential,2,1.5,3,2,0.011,0,1,0,0.0,1,0,0
+HLG-PROP-01140,Gauteng,18,Pensioner,22100.0,5500.0,4.02,Residential,3,1.0,3,24,0.035,1,3,2,4300.0,0,0,1
+HLG-PROP-01141,Eastern Cape,32,Employed,13700.0,5100.0,2.69,Residential,23,1.5,4,7,0.058,0,1,1,0.0,1,0,0
+HLG-PROP-01142,Eastern Cape,42,Employed,52200.0,15600.0,3.35,Residential,11,2.0,4,4,0.027,0,0,1,0.0,1,0,1
+HLG-PROP-01143,Eastern Cape,38,Self-employed,18100.0,7300.0,2.48,Residential,25,1.5,3,9,0.057,0,1,2,0.0,1,0,0
+HLG-PROP-01144,Western Cape,39,Pensioner,36600.0,12100.0,3.02,Residential,8,1.5,2,14,0.163,0,2,0,0.0,0,1,1
+HLG-PROP-01145,Gauteng,49,Student,20800.0,6300.0,3.3,Residential,5,1.5,1,12,0.176,0,4,2,7900.0,1,0,0
+HLG-PROP-01146,KwaZulu-Natal,40,Self-employed,28400.0,10000.0,2.84,Commercial,59,1.0,3,4,0.082,0,0,1,0.0,1,0,0
+HLG-PROP-01147,Eastern Cape,44,Employed,21000.0,6300.0,3.33,Mixed-use,7,1.0,2,59,0.056,0,2,1,0.0,0,0,1
+HLG-PROP-01148,Western Cape,27,Self-employed,38200.0,15200.0,2.51,Residential,43,2.0,1,4,0.115,0,2,0,0.0,1,0,0
+HLG-PROP-01149,Limpopo,25,Unemployed,18600.0,4200.0,4.43,Commercial,7,1.5,2,4,0.06,0,2,2,0.0,0,0,0
+HLG-PROP-01150,Gauteng,52,Student,23600.0,9800.0,2.41,Residential,1,1.5,4,6,0.061,0,0,1,0.0,0,0,0
+HLG-PROP-01151,Eastern Cape,37,Unemployed,22000.0,8200.0,2.68,Residential,1,2.0,1,28,0.005,0,4,0,13600.0,0,1,0
+HLG-PROP-01152,Gauteng,30,Employed,15400.0,6000.0,2.57,Residential,13,1.0,3,10,0.101,0,2,3,0.0,1,0,0
+HLG-PROP-01153,Gauteng,30,Employed,22500.0,6700.0,3.36,Residential,22,1.0,4,3,0.03,0,1,0,0.0,0,0,0
+HLG-PROP-01154,Western Cape,30,Self-employed,61500.0,23400.0,2.63,Residential,2,1.0,3,6,0.114,0,2,0,0.0,1,0,0
+HLG-PROP-01155,Gauteng,29,Employed,15500.0,3900.0,3.97,Mixed-use,9,0.0,1,3,0.028,0,3,0,11300.0,1,1,0
+HLG-PROP-01156,Gauteng,23,Employed,22700.0,8200.0,2.77,Residential,10,1.0,3,7,0.041,0,1,1,0.0,1,1,0
+HLG-PROP-01157,Gauteng,21,Employed,36000.0,7700.0,4.68,Residential,10,1.5,3,6,0.026,0,2,1,0.0,1,0,0
+HLG-PROP-01158,Western Cape,34,Self-employed,33700.0,8500.0,3.96,Residential,28,1.0,2,1,0.023,0,2,0,0.0,0,0,0
+HLG-PROP-01159,KwaZulu-Natal,30,Student,18100.0,5200.0,3.48,Residential,9,1.0,3,4,0.054,0,2,0,0.0,1,0,0
+HLG-PROP-01160,Gauteng,47,Unemployed,4900.0,1500.0,3.27,Residential,16,1.5,1,14,0.112,0,1,1,0.0,1,0,0
+HLG-PROP-01161,KwaZulu-Natal,39,Student,23900.0,6500.0,3.68,Residential,15,1.0,3,23,0.011,0,1,2,0.0,1,0,0
+HLG-PROP-01162,Eastern Cape,39,Unemployed,5300.0,2000.0,2.65,Residential,9,2.0,4,5,0.051,0,0,1,0.0,0,1,0
+HLG-PROP-01163,Gauteng,29,Self-employed,40400.0,9800.0,4.12,Commercial,2,1.0,2,7,0.072,1,2,0,25000.0,1,0,0
+HLG-PROP-01164,Gauteng,35,Employed,19800.0,7100.0,2.79,Residential,6,2.0,4,21,0.047,0,2,0,0.0,1,1,0
+HLG-PROP-01165,Eastern Cape,40,Self-employed,31200.0,6200.0,5.03,Residential,1,1.0,2,15,0.062,1,3,2,3600.0,1,0,1
+HLG-PROP-01166,Eastern Cape,43,Employed,11000.0,4000.0,2.75,Commercial,10,1.0,3,32,0.079,0,1,2,0.0,1,1,0
+HLG-PROP-01167,Western Cape,35,Employed,7700.0,2800.0,2.75,Residential,21,1.0,3,7,0.03,0,0,1,0.0,0,0,0
+HLG-PROP-01168,Eastern Cape,47,Employed,20800.0,5700.0,3.65,Residential,17,1.0,1,2,0.014,1,3,2,2200.0,0,0,1
+HLG-PROP-01169,Gauteng,36,Unemployed,17700.0,6300.0,2.81,Residential,38,1.0,4,2,0.08,0,2,1,0.0,0,0,0
+HLG-PROP-01170,Western Cape,44,Unemployed,13700.0,5500.0,2.49,Residential,15,1.5,4,6,0.096,0,2,2,0.0,1,0,1
+HLG-PROP-01171,KwaZulu-Natal,31,Pensioner,18900.0,7000.0,2.7,Residential,5,1.5,2,19,0.011,0,2,0,0.0,0,1,1
+HLG-PROP-01172,Gauteng,18,Pensioner,82500.0,22600.0,3.65,Residential,5,1.0,3,20,0.024,0,2,3,0.0,0,0,0
+HLG-PROP-01173,KwaZulu-Natal,39,Student,28500.0,8400.0,3.39,Residential,23,1.5,2,4,0.052,0,2,0,0.0,0,1,0
+HLG-PROP-01174,Western Cape,43,Employed,32100.0,11800.0,2.72,Residential,2,2.0,1,3,0.058,1,2,2,3600.0,0,1,1
+HLG-PROP-01175,KwaZulu-Natal,42,Student,28600.0,7200.0,3.97,Residential,2,1.5,2,23,0.015,0,0,1,0.0,1,0,1
+HLG-PROP-01176,Western Cape,40,Unemployed,40600.0,15100.0,2.69,Residential,57,1.0,2,14,0.104,0,1,1,0.0,1,0,0
+HLG-PROP-01177,Gauteng,33,Student,16200.0,4200.0,3.86,Residential,12,0.0,1,1,0.022,0,0,0,0.0,1,0,0
+HLG-PROP-01178,Gauteng,28,Employed,5800.0,2200.0,2.64,Residential,11,2.0,1,7,0.013,0,0,1,0.0,1,0,0
+HLG-PROP-01179,Gauteng,42,Employed,16200.0,3300.0,4.91,Residential,18,1.0,4,11,0.03,0,2,1,0.0,1,0,0
+HLG-PROP-01180,KwaZulu-Natal,40,Student,28100.0,5400.0,5.2,Residential,42,1.0,2,24,0.046,0,0,1,0.0,1,0,0
+HLG-PROP-01181,Gauteng,30,Employed,10600.0,4400.0,2.41,Mixed-use,33,1.5,3,2,0.082,0,3,2,7500.0,1,0,0
+HLG-PROP-01182,Gauteng,47,Employed,16300.0,6300.0,2.59,Residential,12,1.0,2,24,0.097,0,2,1,0.0,1,0,1
+HLG-PROP-01183,Gauteng,27,Employed,12300.0,4800.0,2.56,Residential,24,1.5,1,2,0.102,0,0,1,0.0,1,0,0
+HLG-PROP-01184,Gauteng,30,Employed,41100.0,16800.0,2.45,Residential,12,0.0,3,4,0.059,0,1,0,0.0,1,1,1
+HLG-PROP-01185,Eastern Cape,52,Employed,27200.0,7800.0,3.49,Residential,41,1.5,2,18,0.06,0,0,1,0.0,1,1,0
+HLG-PROP-01186,Western Cape,45,Pensioner,25800.0,6400.0,4.03,Residential,20,2.0,2,44,0.063,0,3,0,13300.0,1,0,0
+HLG-PROP-01187,Mpumalanga,32,Student,25300.0,5300.0,4.77,Commercial,17,2.0,4,1,0.052,0,3,1,14600.0,1,0,1
+HLG-PROP-01188,Gauteng,39,Student,17600.0,5300.0,3.32,Residential,17,2.0,2,36,0.032,0,1,1,0.0,1,0,0
+HLG-PROP-01189,KwaZulu-Natal,38,Employed,20100.0,4700.0,4.28,Residential,2,2.0,2,4,0.006,1,4,1,7600.0,0,0,1
+HLG-PROP-01190,Western Cape,18,Employed,9400.0,3800.0,2.47,Residential,42,1.0,3,12,0.124,0,2,0,0.0,1,0,1
+HLG-PROP-01191,Western Cape,27,Employed,5400.0,1500.0,3.6,Commercial,55,2.0,1,6,0.027,0,0,0,0.0,1,0,0
+HLG-PROP-01192,Eastern Cape,35,Employed,19500.0,4200.0,4.64,Residential,4,2.0,3,11,0.065,1,6,0,5100.0,1,0,1
+HLG-PROP-01193,Mpumalanga,32,Employed,21500.0,5100.0,4.22,Residential,1,1.0,2,13,0.052,0,1,0,0.0,0,0,0
+HLG-PROP-01194,Eastern Cape,38,Unemployed,35000.0,8000.0,4.38,Residential,10,1.0,1,17,0.052,1,0,1,7800.0,1,0,0
+HLG-PROP-01195,Gauteng,47,Pensioner,42700.0,10000.0,4.27,Commercial,9,1.0,2,0,0.041,0,0,0,0.0,0,0,0
+HLG-PROP-01196,Gauteng,33,Employed,42700.0,14400.0,2.97,Residential,17,1.0,2,12,0.061,0,0,0,0.0,1,0,0
+HLG-PROP-01197,KwaZulu-Natal,25,Employed,10400.0,2700.0,3.85,Mixed-use,4,1.5,3,5,0.121,0,1,0,0.0,1,0,1
+HLG-PROP-01198,Gauteng,39,Employed,14800.0,4800.0,3.08,Commercial,7,1.0,4,8,0.065,0,0,0,0.0,1,1,0
+HLG-PROP-01199,KwaZulu-Natal,33,Employed,23400.0,9200.0,2.54,Residential,13,1.0,3,34,0.078,0,1,0,0.0,1,0,0
