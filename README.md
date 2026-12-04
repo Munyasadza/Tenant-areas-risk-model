@@ -1,12 +1,15 @@
 # Tenant-areas-risk-model
 A machine learning pipeline that predicts which tenants are likely to fall into rent arrears within 12 months, using payment history, lease terms and tenant profile. Built to give property teams a prioritised, actionable collections worklist instead of reacting to debt after the fact.
+
 🎯 Problem Statement
 Rent arrears are one of the biggest operational and cash-flow risks in residential property management. By the time a tenant reaches 2+ months in arrears, recovery is slow and costly. If we can flag at-risk tenants early, the collections team can intervene with payment plans, reminders, or restructuring — before the debt compounds.
 Goal: Build a calibrated, interpretable classifier that scores every active lease monthly and returns a risk band + recommended action, optimised for recall on the arrears class (missing a future defaulter is costlier than a false alarm).
+
 📂 Dataset
 File: `tenant_arrears.csv` — 1,200 lease records from a South African residential portfolio.
 Class balance: 27.2% arrears / 72.8% paid (moderate imbalance).
 > ⚠️ This dataset is synthetic for pipeline development and validation. To use with real data, replace `tenant_arrears.csv` with a live export from your property-management system using the same schema, and re-populate `default_next_12m` from actual arrears records.
+> 
 🛠️ Methodology
 1.	Feature Engineering
 Feature	Logic
@@ -70,6 +73,7 @@ The model catches 80% of future defaulters— exactly what an early-warning syst
 9. `has_guarantor` (protective)
 10. `area_vacancy_rate` (risk ↑)
 These align with TPN / PayProp's published drivers of tenant payment behaviour — a key defensibility point for property stakeholders.
+
 🎯 Collections Worklist — Operational Layer
 The `score_tenants ()` function returns a risk band + recommended action per lease:
 | Risk band	Probability	Recommended action
