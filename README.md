@@ -2,6 +2,7 @@
 A machine learning pipeline that predicts which tenants are likely to fall into rent arrears within 12 months, using payment history, lease terms and tenant profile. Built to give property teams a prioritised, actionable collections worklist instead of reacting to debt after the fact.
 
 🎯 Problem Statement
+
 Rent arrears are one of the biggest operational and cash-flow risks in residential property management. By the time a tenant reaches 2+ months in arrears, recovery is slow and costly. If we can flag at-risk tenants early, the collections team can intervene with payment plans, reminders, or restructuring — before the debt compounds.
 Goal: Build a calibrated, interpretable classifier that scores every active lease monthly and returns a risk band + recommended action, optimised for recall on the arrears class (missing a future defaulter is costlier than a false alarm).
 
